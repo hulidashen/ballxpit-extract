@@ -1,0 +1,253 @@
+{
+  "m_Name": "ArcherEffigy",
+  "_meta": {
+    "path_id": 25518,
+    "file": "sharedassets1.assets",
+    "assembly": "Assembly-CSharp",
+    "namespace": "",
+    "class": "PassiveInfo",
+    "odin_bytes": 2815,
+    "odin_consumed": 2815
+  },
+  "odin": {
+    "MergeComponents": {
+      "$type": "UpgradeInfo[][], Assembly-CSharp",
+      "$id": 0,
+      "$items": [
+        []
+      ]
+    },
+    "Properties": {
+      "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+      "$id": 1,
+      "comparer": {
+        "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+        "$id": 2,
+        "$items": [
+          []
+        ]
+      },
+      "$items": [
+        [
+          {
+            "$k": 70,
+            "$v": 7,
+            "$k_name": "kMinBlockSpawnCycle"
+          },
+          {
+            "$k": 71,
+            "$v": 12,
+            "$k_name": "kMaxBlockSpawnCycle"
+          },
+          {
+            "$k": 81,
+            "$v": 160,
+            "$k_name": "kAllyHealth"
+          },
+          {
+            "$k": 84,
+            "$v": 10,
+            "$k_name": "kMinAllyDamage"
+          },
+          {
+            "$k": 85,
+            "$v": 20,
+            "$k_name": "kMaxAllyDamage"
+          }
+        ]
+      ]
+    },
+    "PropertiesByLvl": {
+      "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]][], mscorlib",
+      "$id": 3,
+      "$items": [
+        [
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 4,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 5,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 70,
+                  "$v": 7,
+                  "$k_name": "kMinBlockSpawnCycle"
+                },
+                {
+                  "$k": 71,
+                  "$v": 12,
+                  "$k_name": "kMaxBlockSpawnCycle"
+                },
+                {
+                  "$k": 81,
+                  "$v": 160,
+                  "$k_name": "kAllyHealth"
+                },
+                {
+                  "$k": 84,
+                  "$v": 10,
+                  "$k_name": "kMinAllyDamage"
+                },
+                {
+                  "$k": 85,
+                  "$v": 20,
+                  "$k_name": "kMaxAllyDamage"
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 6,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 5,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 70,
+                  "$v": 7,
+                  "$k_name": "kMinBlockSpawnCycle"
+                },
+                {
+                  "$k": 71,
+                  "$v": 12,
+                  "$k_name": "kMaxBlockSpawnCycle"
+                },
+                {
+                  "$k": 81,
+                  "$v": 200,
+                  "$k_name": "kAllyHealth"
+                },
+                {
+                  "$k": 84,
+                  "$v": 10,
+                  "$k_name": "kMinAllyDamage"
+                },
+                {
+                  "$k": 85,
+                  "$v": 20,
+                  "$k_name": "kMaxAllyDamage"
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 7,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 5,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 70,
+                  "$v": 7,
+                  "$k_name": "kMinBlockSpawnCycle"
+                },
+                {
+                  "$k": 71,
+                  "$v": 12,
+                  "$k_name": "kMaxBlockSpawnCycle"
+                },
+                {
+                  "$k": 81,
+                  "$v": 240,
+                  "$k_name": "kAllyHealth"
+                },
+                {
+                  "$k": 84,
+                  "$v": 10,
+                  "$k_name": "kMinAllyDamage"
+                },
+                {
+                  "$k": 85,
+                  "$v": 20,
+                  "$k_name": "kMaxAllyDamage"
+                }
+              ]
+            ]
+          }
+        ]
+      ]
+    },
+    "Tiers": {
+      "$type": "UpgradeTier[], Assembly-CSharp",
+      "$id": 8,
+      "$items": [
+        [
+          {
+            "$type": "UpgradeTier, Assembly-CSharp",
+            "$id": 9,
+            "NewProperties": {
+              "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[UpgradeChange, Assembly-CSharp]], mscorlib",
+              "$id": 10,
+              "comparer": {
+                "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+                "$id": 11,
+                "$items": [
+                  []
+                ]
+              },
+              "$items": [
+                [
+                  {
+                    "$k": 81,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 40,
+                      "Type": 0
+                    },
+                    "$k_name": "kAllyHealth"
+                  }
+                ]
+              ]
+            }
+          },
+          {
+            "$type": "UpgradeTier, Assembly-CSharp",
+            "$id": 12,
+            "NewProperties": {
+              "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[UpgradeChange, Assembly-CSharp]], mscorlib",
+              "$id": 13,
+              "comparer": {
+                "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+                "$id": 11,
+                "$items": [
+                  []
+                ]
+              },
+              "$items": [
+                [
+                  {
+                    "$k": 81,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 40,
+                      "Type": 0
+                    },
+                    "$k_name": "kAllyHealth"
+                  }
+                ]
+              ]
+            }
+          }
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "m_Name": "Desert",
+  "_meta": {
+    "path_id": 25502,
+    "file": "sharedassets1.assets",
+    "assembly": "Assembly-CSharp",
+    "namespace": "",
+    "class": "LevelInfo",
+    "odin_bytes": 2098,
+    "odin_consumed": 2098
+  },
+  "odin": {
+    "Assets": {
+      "$type": "LevelAssetSet, Assembly-CSharp",
+      "$id": 0,
+      "LabelAll": {
+        "$type": "UnityEngine.AddressableAssets.AssetLabelReference, Unity.Addressables",
+        "$id": 1,
+        "m_LabelString": "level_desert"
+      },
+      "RefOuterTiles": {
+        "$type": "UnityEngine.AddressableAssets.AssetReferenceGameObject, Unity.Addressables",
+        "$id": 2,
+        "m_AssetGUID": "daa221820ee30f14a9426dffb0939553",
+        "m_SubObjectName": null,
+        "m_SubObjectType": null,
+        "m_SubObjectGUID": "",
+        "m_EditorAssetChanged": true
+      },
+      "LabelGridPieceObjs": {
+        "$type": "UnityEngine.AddressableAssets.AssetLabelReference, Unity.Addressables",
+        "$id": 3,
+        "m_LabelString": "level_desert_gridpieceobj"
+      },
+      "LabelMeshControllers": {
+        "$type": "UnityEngine.AddressableAssets.AssetLabelReference, Unity.Addressables",
+        "$id": 4,
+        "m_LabelString": "level_desert_enemymeshcontroller"
+      },
+      "RefExtraObjs": null,
+      "RefTexEnemies": {
+        "$type": "UnityEngine.AddressableAssets.AssetReferenceTexture, Unity.Addressables",
+        "$id": 5,
+        "m_AssetGUID": "1c2a432a7517dcf48aaf213700ca007c",
+        "m_SubObjectName": null,
+        "m_SubObjectType": null,
+        "m_SubObjectGUID": "",
+        "m_EditorAssetChanged": true
+      },
+      "RefParticles": null
+    },
+    "ChantPatterns": {
+      "$type": "System.Boolean[,], mscorlib",
+      "$id": 6,
+      "$items": [
+        [
+          {
+            "ranks": "8|2"
+          },
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "ChantPatterns2": {
+      "$type": "System.Boolean[,], mscorlib",
+      "$id": 7,
+      "$items": [
+        [
+          {
+            "ranks": "8|2"
+          },
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "ChantPatterns3": {
+      "$type": "System.Boolean[,], mscorlib",
+      "$id": 8,
+      "$items": [
+        [
+          {
+            "ranks": "8|2"
+          },
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "ChantPatternsBoss": {
+      "$type": "System.Boolean[,], mscorlib",
+      "$id": 9,
+      "$items": [
+        [
+          {
+            "ranks": "8|2"
+          },
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ]
+    }
+  }
+}

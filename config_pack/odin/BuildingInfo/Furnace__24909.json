@@ -1,0 +1,37 @@
+{
+  "m_Name": "Furnace",
+  "_meta": {
+    "path_id": 24909,
+    "file": "sharedassets1.assets",
+    "assembly": "Assembly-CSharp",
+    "namespace": "",
+    "class": "BuildingInfo",
+    "odin_bytes": 154,
+    "odin_consumed": 154
+  },
+  "odin": {
+    "InnerGrid": {
+      "$type": "System.Boolean[,], mscorlib",
+      "$id": 0,
+      "$items": [
+        [
+          {
+            "ranks": "3|4"
+          },
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      ]
+    }
+  }
+}

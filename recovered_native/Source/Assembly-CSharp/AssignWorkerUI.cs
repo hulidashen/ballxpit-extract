@@ -1,0 +1,1822 @@
+﻿// =====================================================================================
+// BALL x PIT (Unity 6000.0.62f1, Windows x64 IL2CPP) —— 反编译伪代码
+// 程序集: Assembly-CSharp    本文件类型: AssignWorkerUI
+//
+// 说明:
+//  * 类型/字段/方法签名、字段偏移来自 global-metadata.dat (v31)。本构建无 il2cpp.usym 源码行号表。
+//  * 方法体由 Ghidra 11.0.3 反编译 GameAssembly.dll 机器码得到（伪 C，非原始 C# 源码）。
+//  * 字符串常量、结构字段、虚方法槽、静态构造/元数据初始化样板已整理；未整理原样见 Raw-C/。
+// =====================================================================================
+
+// Namespace: 
+public class AssignWorkerUI : OverlayUI // TypeDefIndex: 953
+{
+	// Fields
+	public static AssignWorkerUI I; // 0x0
+	public Localize LocTitle; // 0x120
+	[NamedArray(typeof(AssignWorkerPage))]
+	public GameObject[] Wrappers; // 0x128
+	public CoolButton BtnClose; // 0x130
+	public Image ImgCurWorker; // 0x138
+	public Localize LocCurWorker; // 0x140
+	public CoolButton BtnCurWorker; // 0x148
+	public GameObject WrapperMainDefault; // 0x150
+	public Localize LocDesc; // 0x158
+	public LocalizationParamsManager ParamsDesc; // 0x160
+	public GameObject WrapperMainWarRoom; // 0x168
+	public Localize LocWarRoomProgress; // 0x170
+	public Image ImgWarRoomLvl; // 0x178
+	public GameObject WrapperWarRoomInProgress; // 0x180
+	public Image WarRoomProgressBar; // 0x188
+	public TextMeshProUGUI TxtWarRoomProgressBar; // 0x190
+	public GameObject WrapperWarRoomComplete; // 0x198
+	public CoolButton BtnWarRoomCollect; // 0x1A0
+	public LocalizationParamsManager ParamsWarRoomCollect; // 0x1A8
+	public CoolButton BtnUpgrade; // 0x1B0
+	public CoolButton BtnAlt; // 0x1B8
+	public Localize LocBtnAlt; // 0x1C0
+	public CoolSelectableWrapper WrapperSelectionGrid; // 0x1C8
+	public GridLayoutGroup SelectionGrid; // 0x1D0
+	public CoolButtonGroup SelectionGrp; // 0x1D8
+	public SerializedObjectPool<AssignWorkerItem> ItemPool; // 0x1E0
+	public CharMetaInst PendingSelectedChar; // 0x1E8
+	public SerializedObjectPool<WarRoomSelectLvlItem> SelectLvlPool; // 0x1F0
+	public CoolSelectableWrapper WrapperSelectLvl; // 0x1F8
+	public GameObject WrapperNoLevels; // 0x200
+	public Image ImgRerollWorker; // 0x208
+	public CoolButton BtnReroll; // 0x210
+	public LocalizationParamsManager ParamsNumToReroll; // 0x218
+	public TextMeshProUGUI TxtRerollCost; // 0x220
+	public LocalizationParamsManager ParamsRerollsRemaining; // 0x228
+	public GameObject WrapperRerollCurUpgrades; // 0x230
+	public GameObject WrapperRerollNewUpgrades; // 0x238
+	private List<HarvestUpgradeType> _availHarvestUpgs; // 0x240
+	private Cost _harvestRerollCost; // 0x248
+	public HarvestDisplayItem[] HarvestDisplayItems; // 0x250
+	[FormerlySerializedAs("HarvestBtns")]
+	public HarvestUpgradeBtn[] HarvestUpgradeBtns; // 0x258
+	private bool _isRerolling; // 0x260
+	private int _numUpgradesToReroll; // 0x264
+	private int _totalUpgradesToReroll; // 0x268
+	public AssignWorkerPage CurPage; // 0x26C
+	public BuildingObj TgtBuilding; // 0x270
+
+	// Methods
+
+	// RVA: 0x4DEAD0 Offset: 0x4DDED0 VA: 0x1804DEAD0
+	private void Awake()
+	{
+		// Ghidra: void AssignWorkerUI__Awake(AssignWorkerUI_o *this, MethodInfo *method)
+		ulonglong *puVar1;
+		ulonglong uVar2;
+		ulonglong uVar3;
+		CoolButton_o *pCVar4;
+		code *pcVar5;
+		System_Action_o *pSVar6;
+		DelegateUtl_NoArgsEvent_o *pDVar7;
+		DelegateUtl_NoArgsEvent_o *pDVar8;
+		DelegateUtl_NoArgsEvent_o *pDVar9;
+		DelegateUtl_NoArgsEvent_o *pDVar10;
+		uint uVar11;
+
+		if (DAT_1834424f4 == '\0') {
+			FUN_1802b54c0(&Method_AssignWorkerUI_OnAltClicked__);
+			FUN_1802b54c0(&Method_AssignWorkerUI_OnCloseClicked__);
+			FUN_1802b54c0(&Method_AssignWorkerUI_OnCurWorkerClicked__);
+			FUN_1802b54c0(&Method_AssignWorkerUI_OnRerollClicked__);
+			FUN_1802b54c0(&Method_AssignWorkerUI_OnUpgradeClicked__);
+			FUN_1802b54c0(&Method_AssignWorkerUI_OnWarRoomCollectClicked__);
+			FUN_1802b54c0(&DelegateUtl_NoArgsEvent_TypeInfo);
+			DAT_1834424f4 = '\x01';
+		}
+		pCVar4 = this->BtnReroll;
+		if (pCVar4 != (CoolButton_o *)0x0) {
+			pDVar8 = pCVar4->OnClicked;
+			pSVar6 = (System_Action_o *)thunk_FUN_1802f0450(DelegateUtl_NoArgsEvent_TypeInfo);
+			System_Action___ctor__ICF34(pSVar6,(Il2CppObject *)this,(intptr_t)Method_AssignWorkerUI_OnRerollClicked__);
+			pDVar7 = (DelegateUtl_NoArgsEvent_o *)System_Delegate__Combine((System_Delegate_o *)pDVar8,(System_Delegate_o *)pSVar6);
+			pDVar10 = (DelegateUtl_NoArgsEvent_o *)0x0;
+			pDVar8 = pDVar10;
+			if (pDVar7 == (DelegateUtl_NoArgsEvent_o *)0x0) {
+				pCVar4->OnClicked = (DelegateUtl_NoArgsEvent_o *)0x0;
+			}
+			else {
+				pDVar9 = pDVar10;
+				if (pDVar7->klass == DelegateUtl_NoArgsEvent_TypeInfo) {
+					pDVar9 = pDVar7;
+				}
+				if (pDVar9 == (DelegateUtl_NoArgsEvent_o *)0x0) {
+					FUN_1802b4830(pDVar7);
+					pcVar5 = (code *)swi(3);
+					(*pcVar5)();
+					return;
+				}
+				pCVar4->OnClicked = pDVar9;
+				if (pDVar7->klass == DelegateUtl_NoArgsEvent_TypeInfo) {
+					pDVar8 = pDVar7;
+				}
+				if (pDVar8 == (DelegateUtl_NoArgsEvent_o *)0x0) {
+					FUN_1802b4830(pDVar7,DelegateUtl_NoArgsEvent_TypeInfo);
+					pcVar5 = (code *)swi(3);
+					(*pcVar5)();
+					return;
+				}
+			}
+			thunk_FUN_180331db0(&pCVar4->OnClicked,pDVar8);
+			pCVar4 = this->BtnCurWorker;
+			if (pCVar4 != (CoolButton_o *)0x0) {
+				pDVar8 = pCVar4->OnClicked;
+				pSVar6 = (System_Action_o *)thunk_FUN_1802f0450(DelegateUtl_NoArgsEvent_TypeInfo);
+				System_Action___ctor__ICF34(pSVar6,(Il2CppObject *)this,(intptr_t)Method_AssignWorkerUI_OnCurWorkerClicked__);
+				pDVar7 = (DelegateUtl_NoArgsEvent_o *)System_Delegate__Combine((System_Delegate_o *)pDVar8,(System_Delegate_o *)pSVar6);
+				pDVar8 = pDVar10;
+				if (pDVar7 == (DelegateUtl_NoArgsEvent_o *)0x0) {
+					pCVar4->OnClicked = (DelegateUtl_NoArgsEvent_o *)0x0;
+				}
+				else {
+					pDVar9 = pDVar10;
+					if (pDVar7->klass == DelegateUtl_NoArgsEvent_TypeInfo) {
+						pDVar9 = pDVar7;
+					}
+					if (pDVar9 == (DelegateUtl_NoArgsEvent_o *)0x0) {
+						FUN_1802b4830(pDVar7);
+						pcVar5 = (code *)swi(3);
+						(*pcVar5)();
+						return;
+					}
+					pCVar4->OnClicked = pDVar9;
+					if (pDVar7->klass == DelegateUtl_NoArgsEvent_TypeInfo) {
+						pDVar8 = pDVar7;
+					}
+					if (pDVar8 == (DelegateUtl_NoArgsEvent_o *)0x0) {
+						FUN_1802b4830(pDVar7,DelegateUtl_NoArgsEvent_TypeInfo);
+						pcVar5 = (code *)swi(3);
+						(*pcVar5)();
+						return;
+					}
+				}
+				thunk_FUN_180331db0(&pCVar4->OnClicked,pDVar8);
+				pCVar4 = this->BtnUpgrade;
+				if (pCVar4 != (CoolButton_o *)0x0) {
+					pDVar8 = pCVar4->OnClicked;
+					pSVar6 = (System_Action_o *)thunk_FUN_1802f0450(DelegateUtl_NoArgsEvent_TypeInfo);
+					System_Action___ctor__ICF34(pSVar6,(Il2CppObject *)this,(intptr_t)Method_AssignWorkerUI_OnUpgradeClicked__);
+					pDVar7 = (DelegateUtl_NoArgsEvent_o *)System_Delegate__Combine((System_Delegate_o *)pDVar8,(System_Delegate_o *)pSVar6);
+					pDVar8 = pDVar10;
+					if (pDVar7 == (DelegateUtl_NoArgsEvent_o *)0x0) {
+						pCVar4->OnClicked = (DelegateUtl_NoArgsEvent_o *)0x0;
+					}
+					else {
+						pDVar9 = pDVar10;
+						if (pDVar7->klass == DelegateUtl_NoArgsEvent_TypeInfo) {
+							pDVar9 = pDVar7;
+						}
+						if (pDVar9 == (DelegateUtl_NoArgsEvent_o *)0x0) {
+							FUN_1802b4830(pDVar7);
+							pcVar5 = (code *)swi(3);
+							(*pcVar5)();
+							return;
+						}
+						pCVar4->OnClicked = pDVar9;
+						if (pDVar7->klass == DelegateUtl_NoArgsEvent_TypeInfo) {
+							pDVar8 = pDVar7;
+						}
+						if (pDVar8 == (DelegateUtl_NoArgsEvent_o *)0x0) {
+							FUN_1802b4830(pDVar7,DelegateUtl_NoArgsEvent_TypeInfo);
+							pcVar5 = (code *)swi(3);
+							(*pcVar5)();
+							return;
+						}
+					}
+					thunk_FUN_180331db0(&pCVar4->OnClicked,pDVar8);
+					pCVar4 = this->BtnClose;
+					if (pCVar4 != (CoolButton_o *)0x0) {
+						pDVar8 = pCVar4->OnClicked;
+						pSVar6 = (System_Action_o *)thunk_FUN_1802f0450(DelegateUtl_NoArgsEvent_TypeInfo);
+						System_Action___ctor__ICF34(pSVar6,(Il2CppObject *)this,(intptr_t)Method_AssignWorkerUI_OnCloseClicked__);
+						pDVar7 = (DelegateUtl_NoArgsEvent_o *)System_Delegate__Combine((System_Delegate_o *)pDVar8,(System_Delegate_o *)pSVar6);
+						pDVar8 = pDVar10;
+						if (pDVar7 == (DelegateUtl_NoArgsEvent_o *)0x0) {
+							pCVar4->OnClicked = (DelegateUtl_NoArgsEvent_o *)0x0;
+						}
+						else {
+							pDVar9 = pDVar10;
+							if (pDVar7->klass == DelegateUtl_NoArgsEvent_TypeInfo) {
+								pDVar9 = pDVar7;
+							}
+							if (pDVar9 == (DelegateUtl_NoArgsEvent_o *)0x0) {
+								FUN_1802b4830(pDVar7);
+								pcVar5 = (code *)swi(3);
+								(*pcVar5)();
+								return;
+							}
+							pCVar4->OnClicked = pDVar9;
+							if (pDVar7->klass == DelegateUtl_NoArgsEvent_TypeInfo) {
+								pDVar8 = pDVar7;
+							}
+							if (pDVar8 == (DelegateUtl_NoArgsEvent_o *)0x0) {
+								FUN_1802b4830(pDVar7,DelegateUtl_NoArgsEvent_TypeInfo);
+								pcVar5 = (code *)swi(3);
+								(*pcVar5)();
+								return;
+							}
+						}
+						thunk_FUN_180331db0(&pCVar4->OnClicked,pDVar8);
+						pCVar4 = this->BtnAlt;
+						if (pCVar4 != (CoolButton_o *)0x0) {
+							pDVar8 = pCVar4->OnClicked;
+							pSVar6 = (System_Action_o *)thunk_FUN_1802f0450(DelegateUtl_NoArgsEvent_TypeInfo);
+							System_Action___ctor__ICF34(pSVar6,(Il2CppObject *)this,(intptr_t)Method_AssignWorkerUI_OnAltClicked__);
+							pDVar7 = (DelegateUtl_NoArgsEvent_o *)System_Delegate__Combine((System_Delegate_o *)pDVar8,(System_Delegate_o *)pSVar6);
+							pDVar8 = pDVar10;
+							if (pDVar7 == (DelegateUtl_NoArgsEvent_o *)0x0) {
+								pCVar4->OnClicked = (DelegateUtl_NoArgsEvent_o *)0x0;
+							}
+							else {
+								pDVar9 = pDVar10;
+								if (pDVar7->klass == DelegateUtl_NoArgsEvent_TypeInfo) {
+									pDVar9 = pDVar7;
+								}
+								if (pDVar9 == (DelegateUtl_NoArgsEvent_o *)0x0) {
+									FUN_1802b4830(pDVar7);
+									pcVar5 = (code *)swi(3);
+									(*pcVar5)();
+									return;
+								}
+								pCVar4->OnClicked = pDVar9;
+								if (pDVar7->klass == DelegateUtl_NoArgsEvent_TypeInfo) {
+									pDVar8 = pDVar7;
+								}
+								if (pDVar8 == (DelegateUtl_NoArgsEvent_o *)0x0) {
+									FUN_1802b4830(pDVar7,DelegateUtl_NoArgsEvent_TypeInfo);
+									pcVar5 = (code *)swi(3);
+									(*pcVar5)();
+									return;
+								}
+							}
+							thunk_FUN_180331db0(&pCVar4->OnClicked,pDVar8);
+							pCVar4 = this->BtnWarRoomCollect;
+							if (pCVar4 != (CoolButton_o *)0x0) {
+								pDVar8 = pCVar4->OnClicked;
+								pSVar6 = (System_Action_o *)thunk_FUN_1802f0450(DelegateUtl_NoArgsEvent_TypeInfo);
+								System_Action___ctor__ICF34(pSVar6,(Il2CppObject *)this,(intptr_t)Method_AssignWorkerUI_OnWarRoomCollectClicked__);
+								pDVar8 = (DelegateUtl_NoArgsEvent_o *)System_Delegate__Combine((System_Delegate_o *)pDVar8,(System_Delegate_o *)pSVar6);
+								if (pDVar8 == (DelegateUtl_NoArgsEvent_o *)0x0) {
+									pCVar4->OnClicked = (DelegateUtl_NoArgsEvent_o *)0x0;
+								}
+								else {
+									pDVar7 = pDVar10;
+									if (pDVar8->klass == DelegateUtl_NoArgsEvent_TypeInfo) {
+										pDVar7 = pDVar8;
+									}
+									if (pDVar7 == (DelegateUtl_NoArgsEvent_o *)0x0) {
+										FUN_1802b4830(pDVar8);
+										pcVar5 = (code *)swi(3);
+										(*pcVar5)();
+										return;
+									}
+									pCVar4->OnClicked = pDVar7;
+									if (pDVar8->klass == DelegateUtl_NoArgsEvent_TypeInfo) {
+										pDVar10 = pDVar8;
+									}
+									if (pDVar10 == (DelegateUtl_NoArgsEvent_o *)0x0) {
+										FUN_1802b4830(pDVar8);
+										pcVar5 = (code *)swi(3);
+										(*pcVar5)();
+										return;
+									}
+								}
+								if (_DAT_183459b48 != 0) {
+									uVar11 = (uint)((ulonglong)&pCVar4->OnClicked >> 0xc);
+									puVar1 = (ulonglong *)((ulonglong)((uVar11 & 0x1fffff) >> 6) * 8 + 0x1834a2320);
+									do {
+										uVar3 = *puVar1;
+										LOCK();
+										uVar2 = *puVar1;
+										if (uVar3 == uVar2) {
+											*puVar1 = uVar3 | 1L << (uVar11 & 0x3f);
+										}
+										UNLOCK();
+									} while (uVar3 != uVar2);
+								}
+								return;
+							}
+						}
+					}
+				}
+			}
+		}
+		FUN_1802b5710();
+		pcVar5 = (code *)swi(3);
+		(*pcVar5)();
+		return;
+	}
+
+	// RVA: 0x4E1390 Offset: 0x4E0790 VA: 0x1804E1390 Slot: 14
+	protected override void Start()
+	{
+		// Ghidra: void AssignWorkerUI__Start(AssignWorkerUI_o *this, MethodInfo *method)
+		code *pcVar1;
+		System_Action_o *__this_00;
+		DelegateUtl_NoArgsEvent_o *pDVar2;
+		DelegateUtl_NoArgsEvent_o *pDVar3;
+
+		if (DAT_1834424f5 == '\0') {
+			FUN_1802b54c0(&Method_AssignWorkerUI_OnResolutionChanged__);
+			FUN_1802b54c0(&DelegateUtl_NoArgsEvent_TypeInfo);
+			FUN_1802b54c0(&PlayerPrefsMgr_TypeInfo);
+			DAT_1834424f5 = '\x01';
+		}
+		CoolSelectable__Start((CoolSelectable_o *)this);
+		pDVar2 = PlayerPrefsMgr_TypeInfo->static_fields->OnResolutionChanged;
+		__this_00 = (System_Action_o *)thunk_FUN_1802f0450(DelegateUtl_NoArgsEvent_TypeInfo);
+		System_Action___ctor__ICF34(__this_00,(Il2CppObject *)this,(intptr_t)Method_AssignWorkerUI_OnResolutionChanged__);
+		pDVar2 = (DelegateUtl_NoArgsEvent_o *)System_Delegate__Combine((System_Delegate_o *)pDVar2,(System_Delegate_o *)__this_00);
+		if (pDVar2 == (DelegateUtl_NoArgsEvent_o *)0x0) {
+			PlayerPrefsMgr_TypeInfo->static_fields->OnResolutionChanged = (DelegateUtl_NoArgsEvent_o *)0x0;
+		}
+		else {
+			pDVar3 = (DelegateUtl_NoArgsEvent_o *)0x0;
+			if (pDVar2->klass == DelegateUtl_NoArgsEvent_TypeInfo) {
+				pDVar3 = pDVar2;
+			}
+			if (pDVar3 == (DelegateUtl_NoArgsEvent_o *)0x0) {
+				FUN_1802b4830(pDVar2,DelegateUtl_NoArgsEvent_TypeInfo);
+				pcVar1 = (code *)swi(3);
+				(*pcVar1)();
+				return;
+			}
+			PlayerPrefsMgr_TypeInfo->static_fields->OnResolutionChanged = pDVar3;
+			pDVar3 = (DelegateUtl_NoArgsEvent_o *)0x0;
+			if (pDVar2->klass == DelegateUtl_NoArgsEvent_TypeInfo) {
+				pDVar3 = pDVar2;
+			}
+			if (pDVar3 == (DelegateUtl_NoArgsEvent_o *)0x0) {
+				FUN_1802b4830(pDVar2,DelegateUtl_NoArgsEvent_TypeInfo);
+				pcVar1 = (code *)swi(3);
+				(*pcVar1)();
+				return;
+			}
+		}
+		thunk_FUN_180331db0(&PlayerPrefsMgr_TypeInfo->static_fields->OnResolutionChanged);
+		AssignWorkerUI__OnResolutionChanged(this);
+		return;
+	}
+
+	// RVA: 0x4DF290 Offset: 0x4DE690 VA: 0x1804DF290
+	private void OnDestroy()
+	{
+		// Ghidra: void AssignWorkerUI__OnDestroy(AssignWorkerUI_o *this, MethodInfo *method)
+		ulonglong *puVar1;
+		ulonglong uVar2;
+		ulonglong uVar3;
+		code *pcVar4;
+		System_Action_o *__this_00;
+		DelegateUtl_NoArgsEvent_o *pDVar5;
+		DelegateUtl_NoArgsEvent_o *pDVar6;
+		uint uVar7;
+
+		if (DAT_1834424f6 == '\0') {
+			FUN_1802b54c0(&Method_AssignWorkerUI_OnResolutionChanged__);
+			FUN_1802b54c0(&DelegateUtl_NoArgsEvent_TypeInfo);
+			FUN_1802b54c0(&PlayerPrefsMgr_TypeInfo);
+			DAT_1834424f6 = '\x01';
+		}
+		pDVar5 = PlayerPrefsMgr_TypeInfo->static_fields->OnResolutionChanged;
+		__this_00 = (System_Action_o *)thunk_FUN_1802f0450(DelegateUtl_NoArgsEvent_TypeInfo);
+		System_Action___ctor__ICF34(__this_00,(Il2CppObject *)this,(intptr_t)Method_AssignWorkerUI_OnResolutionChanged__);
+		pDVar5 = (DelegateUtl_NoArgsEvent_o *)System_Delegate__Remove((System_Delegate_o *)pDVar5,(System_Delegate_o *)__this_00);
+		if (pDVar5 == (DelegateUtl_NoArgsEvent_o *)0x0) {
+			PlayerPrefsMgr_TypeInfo->static_fields->OnResolutionChanged = (DelegateUtl_NoArgsEvent_o *)0x0;
+		}
+		else {
+			pDVar6 = (DelegateUtl_NoArgsEvent_o *)0x0;
+			if (pDVar5->klass == DelegateUtl_NoArgsEvent_TypeInfo) {
+				pDVar6 = pDVar5;
+			}
+			if (pDVar6 == (DelegateUtl_NoArgsEvent_o *)0x0) {
+				FUN_1802b4830(pDVar5,DelegateUtl_NoArgsEvent_TypeInfo);
+				pcVar4 = (code *)swi(3);
+				(*pcVar4)();
+				return;
+			}
+			PlayerPrefsMgr_TypeInfo->static_fields->OnResolutionChanged = pDVar6;
+			pDVar6 = (DelegateUtl_NoArgsEvent_o *)0x0;
+			if (pDVar5->klass == DelegateUtl_NoArgsEvent_TypeInfo) {
+				pDVar6 = pDVar5;
+			}
+			if (pDVar6 == (DelegateUtl_NoArgsEvent_o *)0x0) {
+				FUN_1802b4830(pDVar5,DelegateUtl_NoArgsEvent_TypeInfo);
+				pcVar4 = (code *)swi(3);
+				(*pcVar4)();
+				return;
+			}
+		}
+		if (_DAT_183459b48 != 0) {
+			uVar7 = (uint)((ulonglong)&PlayerPrefsMgr_TypeInfo->static_fields->OnResolutionChanged >> 0xc);
+			puVar1 = (ulonglong *)((ulonglong)((uVar7 & 0x1fffff) >> 6) * 8 + 0x1834a2320);
+			do {
+				uVar3 = *puVar1;
+				LOCK();
+				uVar2 = *puVar1;
+				if (uVar3 == uVar2) {
+					*puVar1 = uVar3 | 1L << (uVar7 & 0x3f);
+				}
+				UNLOCK();
+			} while (uVar3 != uVar2);
+		}
+		return;
+	}
+
+	// RVA: 0x4DE8A0 Offset: 0x4DDCA0 VA: 0x1804DE8A0
+	public void Activate(BuildingObj tgt)
+	{
+		// Ghidra: void AssignWorkerUI__Activate(AssignWorkerUI_o *this, BuildingObj_o *tgt, MethodInfo *method)
+		BuildingObj_o *pBVar1;
+		BuildingInst_o *__this_00;
+		BaseMgr_o *__this_01;
+		code *pcVar2;
+		CharMetaInst_o *pCVar3;
+
+		if (DAT_1834424f7 == '\0') {
+			FUN_1802b54c0(&BaseMgr_TypeInfo);
+			DAT_1834424f7 = '\x01';
+		}
+		this->TgtBuilding = tgt;
+		thunk_FUN_180331db0(&this->TgtBuilding);
+		pBVar1 = this->TgtBuilding;
+		if ((pBVar1 != (BuildingObj_o *)0x0) && (__this_00 = pBVar1->Inst, __this_00 != (BuildingInst_o *)0x0)) {
+			pCVar3 = BuildingInst__GetWorker(__this_00);
+			this->PendingSelectedChar = pCVar3;
+			thunk_FUN_180331db0(&this->PendingSelectedChar,pCVar3);
+			__this_01 = BaseMgr_TypeInfo->static_fields->I;
+			if (__this_01 != (BaseMgr_o *)0x0) {
+				BaseMgr__SetState(__this_01,0x10,false);
+				return;
+			}
+		}
+		FUN_1802b5710();
+		pcVar2 = (code *)swi(3);
+		(*pcVar2)();
+		return;
+	}
+
+	// RVA: 0x4DE950 Offset: 0x4DDD50 VA: 0x1804DE950 Slot: 24
+	public override void Activate()
+	{
+		// Ghidra: void AssignWorkerUI__Activate(AssignWorkerUI_o *this, MethodInfo *method)
+		BuildingObj_o *pBVar1;
+		BuildingInst_o *pBVar2;
+		I2_Loc_Localize_o *pIVar3;
+		CoolButton_o *pCVar4;
+		code *pcVar5;
+		bool value;
+		BuildingInfo_o *__this_00;
+		UnityEngine_GameObject_o *__this_01;
+		System_String_o *primary;
+
+		if (DAT_1834424f8 == '\0') {
+			FUN_1802b54c0(&StringLiteral_2078/*"Assigned Worker"*/);
+			FUN_1802b54c0(&StringLiteral_13236/*"harvest_reroll_desc"*/);
+			DAT_1834424f8 = '\x01';
+		}
+		OverlayUI__Activate((OverlayUI_o *)this);
+		pBVar1 = this->TgtBuilding;
+		if ((pBVar1 != (BuildingObj_o *)0x0) && (pBVar2 = pBVar1->Inst, pBVar2 != (BuildingInst_o *)0x0)) {
+			__this_00 = BuildingInst__GetInfo(pBVar2);
+			pBVar1 = this->TgtBuilding;
+			if ((pBVar1 != (BuildingObj_o *)0x0) && (pBVar2 = pBVar1->Inst, pBVar2 != (BuildingInst_o *)0x0)) {
+				pIVar3 = this->LocCurWorker;
+				if (pIVar3 != (I2_Loc_Localize_o *)0x0) {
+					if (pBVar2->Type == 0x67) {
+						I2_Loc_Localize__SetTerm__ICF2(pIVar3,"harvest_reroll_desc");
+						pCVar4 = this->BtnUpgrade;
+						if ((pCVar4 == (CoolButton_o *)0x0) || (__this_01 = UnityEngine_Component__get_gameObject((UnityEngine_Component_o *)pCVar4),__this_01 == (UnityEngine_GameObject_o *)0x0)) goto LAB_1804deac1;
+						value = false;
+					}
+					else {
+						I2_Loc_Localize__SetTerm__ICF2(pIVar3,"Assigned Worker");
+						pCVar4 = this->BtnUpgrade;
+						if (pCVar4 == (CoolButton_o *)0x0) goto LAB_1804deac1;
+						__this_01 = UnityEngine_Component__get_gameObject((UnityEngine_Component_o *)pCVar4);
+						pBVar1 = this->TgtBuilding;
+						if (((pBVar1 == (BuildingObj_o *)0x0) || (pBVar2 = pBVar1->Inst, pBVar2 == (BuildingInst_o *)0x0)) || (value = BuildingInst__CanBeUpgraded(pBVar2),__this_01 == (UnityEngine_GameObject_o *)0x0)) goto LAB_1804deac1;
+					}
+					UnityEngine_GameObject__SetActive(__this_01,value);
+					pIVar3 = this->LocTitle;
+					if ((__this_00 != (BuildingInfo_o *)0x0) && (primary = BuildingInfo__GetNameSlug(__this_00),pIVar3 != (I2_Loc_Localize_o *)0x0)) {
+						I2_Loc_Localize__SetTerm__ICF2(pIVar3,primary);
+						AssignWorkerUI__SetPage(this,0);
+						return;
+					}
+				}
+			}
+		}
+	LAB_1804deac1:
+		FUN_1802b5710();
+		pcVar5 = (code *)swi(3);
+		(*pcVar5)();
+		return;
+	}
+
+	// RVA: 0x4DEFB0 Offset: 0x4DE3B0 VA: 0x1804DEFB0 Slot: 38
+	protected override void MyUpdate()
+	{
+		// Ghidra: void AssignWorkerUI__MyUpdate(AssignWorkerUI_o *this, MethodInfo *method)
+		int iVar1;
+		BuildingObj_o *pBVar2;
+		BuildingInst_o *pBVar3;
+		UnityEngine_GameObject_o *__this_00;
+		code *pcVar4;
+		bool bVar5;
+		int32_t iVar6;
+
+		if (DAT_1834424f9 == '\0') {
+			FUN_1802b54c0(&UnityEngine_Object_TypeInfo);
+			DAT_1834424f9 = '\x01';
+		}
+		OverlayUI__MyUpdate((OverlayUI_o *)this);
+		if (this->CurPage == 0) {
+			pBVar2 = this->TgtBuilding;
+			bVar5 = UnityEngine_Object__op_Inequality((UnityEngine_Object_o *)pBVar2,(UnityEngine_Object_o *)0x0);
+			if (bVar5) {
+				pBVar2 = this->TgtBuilding;
+				if ((pBVar2 == (BuildingObj_o *)0x0) || (pBVar3 = pBVar2->Inst, pBVar3 == (BuildingInst_o *)0x0)) {
+	LAB_1804df099:
+					FUN_1802b5710();
+					pcVar4 = (code *)swi(3);
+					(*pcVar4)();
+					return;
+				}
+				if (pBVar3->Type == 0x4b) {
+					__this_00 = this->WrapperWarRoomInProgress;
+					if (__this_00 == (UnityEngine_GameObject_o *)0x0) goto LAB_1804df099;
+					bVar5 = UnityEngine_GameObject__get_activeSelf(__this_00);
+					if (bVar5) {
+						AssignWorkerUI__RefreshWarRoomProgress(this);
+						pBVar2 = this->TgtBuilding;
+						if ((pBVar2 == (BuildingObj_o *)0x0) || (pBVar3 = pBVar2->Inst, pBVar3 == (BuildingInst_o *)0x0)) goto LAB_1804df099;
+						iVar1 = pBVar3->CurTaskSecs;
+						iVar6 = BuildingInst__GetTaskTgtSecs(pBVar2->Inst);
+						if (iVar6 <= iVar1) {
+							AssignWorkerUI__SetPage(this,0);
+						}
+					}
+				}
+			}
+		}
+		return;
+	}
+
+	// RVA: 0x4E0050 Offset: 0x4DF450 VA: 0x1804E0050
+	public void SetPage(AssignWorkerPage pg)
+	{
+		// Ghidra: void AssignWorkerUI__SetPage(AssignWorkerUI_o *this, int32_t pg, MethodInfo *method)
+		float fVar1;
+		uint uVar2;
+		UnityEngine_UI_Image_o *pUVar3;
+		SerializedObjectPool_T__o *pSVar4;
+		LevelType_array *pLVar5;
+		LevelData_array *pLVar6;
+		LevelData_o *__this_00;
+		System_Collections_Generic_List_LevelData____o *pSVar7;
+		LevelData_o *__this_01;
+		CoolSelectableWrapper_o *__this_02;
+		SerializedObjectPool_WarRoomSelectLvlItem__o *__this_03;
+		BuildingObj_o *pBVar8;
+		BuildingInst_o *pBVar9;
+		CoolButtonGroup_o *pCVar10;
+		System_Collections_Generic_List_CharType__o *pSVar11;
+		System_Collections_Generic_List_int__o *pSVar12;
+		CharMetaInst_array *pCVar13;
+		System_Collections_Generic_List_HarvestUpgradeInst__o *pSVar14;
+		SerializedObjectPool_AssignWorkerItem__o *pSVar15;
+		I2_Loc_Localize_o *pIVar16;
+		InfoDB_o *pIVar17;
+		LevelInfo_array *pLVar18;
+		LevelInfo_o *__this_04;
+		I2_Loc_LocalizationParamsManager_o *__this_05;
+		CoolSelectable_o *pCVar19;
+		code *pcVar20;
+		bool bVar21;
+		int32_t iVar22;
+		uint uVar23;
+		UnityEngine_GameObject_array *pUVar24;
+		CharInfo_o *pCVar25;
+		int64_t iVar26;
+		UnityEngine_Transform_o *pUVar27;
+		WarRoomSelectLvlItem_o *__this_06;
+		UnityEngine_Object_o *pUVar28;
+		UnityEngine_GameObject_o *pUVar29;
+		UnityEngine_Transform_o *pUVar30;
+		UnityEngine_Vector3_o *pUVar31;
+		AssignWorkerItem_o *__this_07;
+		Il2CppObject *pIVar32;
+		CharMetaInst_o *pCVar33;
+		Cost_o *pCVar34;
+		System_String_o *ParamValue;
+		MetaSaveData_o *pMVar35;
+		CoolButton_o *pCVar36;
+		int iVar37;
+		longlong lVar38;
+		int index;
+		longlong lVar39;
+		UnityEngine_Object_o *pUVar40;
+		UnityEngine_Vector3_o aUStack_48 [2];
+
+		if (DAT_1834424fa == '\0') {
+			FUN_1802b54c0(&BuildingUtl_TypeInfo);
+			FUN_1802b54c0(&InfoDB_TypeInfo);
+			FUN_1802b54c0(&LevelMgr_TypeInfo);
+			FUN_1802b54c0(&Method_System_Collections_Generic_List<CharType>_get_Count__);
+			FUN_1802b54c0(&Method_System_Collections_Generic_List<LevelData[]>_get_Count__);
+			FUN_1802b54c0(&Method_System_Collections_Generic_List<HarvestUpgradeInst>_get_Count__);
+			FUN_1802b54c0(&Method_System_Collections_Generic_List<LevelData[]>_get_Item__);
+			FUN_1802b54c0(&Method_System_Collections_Generic_List<CharType>_get_Item__);
+			FUN_1802b54c0(&MetaSaveData_TypeInfo);
+			FUN_1802b54c0(&UnityEngine_Object_TypeInfo);
+			FUN_1802b54c0(&Method_SerializedObjectPool<AssignWorkerItem>_DisableAll__);
+			FUN_1802b54c0(&Method_SerializedObjectPool<WarRoomSelectLvlItem>_DisableAll__);
+			FUN_1802b54c0(&Method_SerializedObjectPool<AssignWorkerItem>_Get__);
+			FUN_1802b54c0(&Method_SerializedObjectPool<WarRoomSelectLvlItem>_Get__);
+			FUN_1802b54c0(&Method_SerializedObjectPool<WarRoomSelectLvlItem>_get_Count__);
+			FUN_1802b54c0(&Method_SerializedObjectPool<AssignWorkerItem>_get_Count__);
+			FUN_1802b54c0(&Method_SerializedObjectPool<AssignWorkerItem>_get_Item__);
+			FUN_1802b54c0(&StringLiteral_3504/*" "*/);
+			FUN_1802b54c0(&StringLiteral_2347/*"num"*/);
+			FUN_1802b54c0(&StringLiteral_225/*"Exploring..."*/);
+			FUN_1802b54c0(&StringLiteral_10083/*"Set Aim"*/);
+			FUN_1802b54c0(&StringLiteral_3054/*"Back from Expedition"*/);
+			DAT_1834424fa = '\x01';
+		}
+		pUVar24 = this->Wrappers;
+		pUVar40 = (UnityEngine_Object_o *)0x0;
+		this->CurPage = pg;
+		if (pUVar24 != (UnityEngine_GameObject_array *)0x0) {
+			lVar39 = 0x20;
+			lVar38 = 0x20;
+			pUVar28 = pUVar40;
+			do {
+				uVar23 = (uint)pUVar28;
+				if (*(int *)&pUVar24->max_length <= (int)uVar23) {
+					if (pg != 0) {
+						if (pg != 1) {
+							if (pg == 2) {
+								pSVar4 = (SerializedObjectPool_T__o *)this->SelectLvlPool;
+								if (pSVar4 != (SerializedObjectPool_T__o *)0x0) {
+									SerializedObjectPool<object>__DisableAll(pSVar4,(MethodInfo_BEAB70 *)Method_SerializedObjectPool<WarRoomSelectLvlItem>_DisableAll__);
+									pUVar28 = pUVar40;
+									goto LAB_1804e02c0;
+								}
+							}
+							else {
+								if (pg != 3) goto LAB_1804e0d69;
+								pCVar33 = this->PendingSelectedChar;
+								pUVar3 = this->ImgRerollWorker;
+								if (((pCVar33 != (CharMetaInst_o *)0x0) && (pCVar25 = CharMetaInst__GetInfo(pCVar33),pCVar25 != (CharInfo_o *)0x0)) && (pUVar3 != (UnityEngine_UI_Image_o *)0x0)) {
+									UnityEngine_UI_Image__set_sprite(pUVar3,pCVar25->Icon);
+									AssignWorkerUI__SetRerollingActive(this,false);
+									pCVar36 = this->BtnReroll;
+									goto LAB_1804e0289;
+								}
+							}
+							break;
+						}
+						pSVar4 = (SerializedObjectPool_T__o *)this->ItemPool;
+						if (pSVar4 == (SerializedObjectPool_T__o *)0x0) break;
+						SerializedObjectPool<object>__DisableAll(pSVar4,(MethodInfo_BEAB70 *)Method_SerializedObjectPool<AssignWorkerItem>_DisableAll__);
+						pBVar8 = this->TgtBuilding;
+						if ((pBVar8 == (BuildingObj_o *)0x0) || (pBVar9 = pBVar8->Inst, pBVar9 == (BuildingInst_o *)0x0)) break;
+						iVar37 = pBVar9->Type;
+						pUVar28 = pUVar40;
+						if (iVar37 != 0x67) {
+							pCVar10 = this->SelectionGrp;
+							pSVar4 = (SerializedObjectPool_T__o *)this->ItemPool;
+							if (((pCVar10 == (CoolButtonGroup_o *)0x0) || (pUVar27 = UnityEngine_Component__get_transform((UnityEngine_Component_o *)pCVar10),pSVar4 == (SerializedObjectPool_T__o *)0x0)) || (pUVar28 = (UnityEngine_Object_o *)SerializedObjectPool<object>__Get(pSVar4,pUVar27,(MethodInfo_BEB120 *)Method_SerializedObjectPool<AssignWorkerItem>_Get__),pUVar28 == (UnityEngine_Object_o *)0x0)) break;
+							*(undefined4 *)&pUVar28[3].klass = 0xffffffff;
+							pUVar28[3].monitor = (void *)0x0;
+							thunk_FUN_180331db0(&pUVar28[3].monitor);
+							if ((pUVar28[2].klass == (UnityEngine_Object_c *)0x0) || (pUVar29 = UnityEngine_Component__get_gameObject((UnityEngine_Component_o *)pUVar28[2].klass),pUVar29 == (UnityEngine_GameObject_o *)0x0)) break;
+							UnityEngine_GameObject__SetActive(pUVar29,false);
+							if (((UnityEngine_Component_o *)pUVar28[2].monitor == (UnityEngine_Component_o *)0x0) || (pUVar29 = UnityEngine_Component__get_gameObject((UnityEngine_Component_o *)pUVar28[2].monitor), pUVar29 == (UnityEngine_GameObject_o *)0x0)) break;
+							UnityEngine_GameObject__SetActive(pUVar29,false);
+							pUVar27 = UnityEngine_Component__get_transform((UnityEngine_Component_o *)pUVar28);
+							pUVar30 = UnityEngine_Component__get_transform((UnityEngine_Component_o *)pUVar28);
+							if (pUVar30 == (UnityEngine_Transform_o *)0x0) break;
+							pUVar31 = UnityEngine_Transform__get_localPosition(aUStack_48,pUVar30);
+							fVar1 = pUVar31->x;
+							pUVar30 = UnityEngine_Component__get_transform((UnityEngine_Component_o *)pUVar28);
+							if (pUVar30 == (UnityEngine_Transform_o *)0x0) break;
+							pUVar31 = UnityEngine_Transform__get_localPosition(aUStack_48,pUVar30);
+							if (pUVar27 == (UnityEngine_Transform_o *)0x0) break;
+							aUStack_48[0].z = 0.0;
+							aUStack_48[0].y = pUVar31->y;
+							aUStack_48[0].x = fVar1;
+							UnityEngine_Transform__set_localPosition(pUVar27,aUStack_48);
+							this->super.DefaultFocus = (CoolSelectable_o *)((UnityEngine_Object_Fields *)&pUVar28[1].m_CachedPtr)->m_CachedPtr;
+							thunk_FUN_180331db0(&this->super.DefaultFocus);
+						}
+						pMVar35 = MetaSaveData_TypeInfo->static_fields->I;
+						if (pMVar35 != (MetaSaveData_o *)0x0) goto LAB_1804e06e0;
+						break;
+					}
+					this->super.DefaultFocus = (CoolSelectable_o *)this->BtnCurWorker;
+					thunk_FUN_180331db0(&this->super.DefaultFocus);
+					pBVar8 = this->TgtBuilding;
+					if ((pBVar8 == (BuildingObj_o *)0x0) || (pBVar9 = pBVar8->Inst, pBVar9 == (BuildingInst_o *)0x0)) break;
+					BuildingInst__ApplyDesc(pBVar9,this->LocDesc,this->ParamsDesc,false);
+					pBVar8 = this->TgtBuilding;
+					if ((pBVar8 == (BuildingObj_o *)0x0) || (pBVar9 = pBVar8->Inst, pBVar9 == (BuildingInst_o *)0x0)) break;
+					pCVar33 = BuildingInst__GetWorker(pBVar9);
+					pUVar3 = this->ImgCurWorker;
+					if (pUVar3 == (UnityEngine_UI_Image_o *)0x0) break;
+					pUVar29 = UnityEngine_Component__get_gameObject((UnityEngine_Component_o *)pUVar3);
+					if (pCVar33 == (CharMetaInst_o *)0x0) {
+						if (pUVar29 == (UnityEngine_GameObject_o *)0x0) break;
+						UnityEngine_GameObject__SetActive(pUVar29,false);
+					}
+					else {
+						if (pUVar29 == (UnityEngine_GameObject_o *)0x0) break;
+						UnityEngine_GameObject__SetActive(pUVar29,true);
+						CharMetaInst__ApplyIcon(pCVar33,this->ImgCurWorker);
+					}
+					pCVar36 = this->BtnAlt;
+					if ((pCVar36 == (CoolButton_o *)0x0) || (pUVar29 = UnityEngine_Component__get_gameObject((UnityEngine_Component_o *)pCVar36),pUVar29 == (UnityEngine_GameObject_o *)0x0)) break;
+					UnityEngine_GameObject__SetActive(pUVar29,false);
+					pBVar8 = this->TgtBuilding;
+					if ((pBVar8 == (BuildingObj_o *)0x0) || (pBVar9 = pBVar8->Inst, pBVar9 == (BuildingInst_o *)0x0)) break;
+					iVar22 = pBVar9->Type;
+					bVar21 = BuildingUtl__CanAim(iVar22);
+					if (bVar21) {
+						pBVar8 = this->TgtBuilding;
+						if ((pBVar8 == (BuildingObj_o *)0x0) || (pBVar9 = pBVar8->Inst, pBVar9 == (BuildingInst_o *)0x0)) break;
+						pCVar33 = BuildingInst__GetWorker(pBVar9);
+						if (pCVar33 != (CharMetaInst_o *)0x0) {
+							pCVar36 = this->BtnAlt;
+							if ((pCVar36 == (CoolButton_o *)0x0) || (pUVar29 = UnityEngine_Component__get_gameObject((UnityEngine_Component_o *)pCVar36),pUVar29 == (UnityEngine_GameObject_o *)0x0)) break;
+							UnityEngine_GameObject__SetActive(pUVar29,true);
+							this->super.DefaultFocus = (CoolSelectable_o *)this->BtnAlt;
+							thunk_FUN_180331db0(&this->super.DefaultFocus);
+							pIVar16 = this->LocBtnAlt;
+							if (pIVar16 == (I2_Loc_Localize_o *)0x0) break;
+							I2_Loc_Localize__SetTerm__ICF2(pIVar16,"Set Aim");
+						}
+					}
+					pUVar29 = this->WrapperMainDefault;
+					if (pUVar29 != (UnityEngine_GameObject_o *)0x0) {
+						UnityEngine_GameObject__SetActive(pUVar29,false);
+						pUVar29 = this->WrapperMainWarRoom;
+						if (pUVar29 != (UnityEngine_GameObject_o *)0x0) {
+							UnityEngine_GameObject__SetActive(pUVar29,false);
+							pBVar8 = this->TgtBuilding;
+							if ((pBVar8 != (BuildingObj_o *)0x0) && (pBVar9 = pBVar8->Inst, pBVar9 != (BuildingInst_o *)0x0)) {
+								if ((pBVar9->Type == 0x4b) && (bVar21 = BuildingInst__HasWorker(((this->TgtBuilding)->fields).Inst), bVar21)) {
+									pUVar29 = this->WrapperMainWarRoom;
+									if (pUVar29 != (UnityEngine_GameObject_o *)0x0) {
+										UnityEngine_GameObject__SetActive(pUVar29,true);
+										pUVar29 = this->WrapperWarRoomInProgress;
+										if (pUVar29 != (UnityEngine_GameObject_o *)0x0) {
+											UnityEngine_GameObject__SetActive(pUVar29,false);
+											pUVar29 = this->WrapperWarRoomComplete;
+											if (pUVar29 != (UnityEngine_GameObject_o *)0x0) {
+												UnityEngine_GameObject__SetActive(pUVar29,false);
+												pIVar17 = InfoDB_TypeInfo->static_fields->I;
+												if (((pIVar17 != (InfoDB_o *)0x0) && (pMVar35 = MetaSaveData_TypeInfo->static_fields->I,pMVar35 != (MetaSaveData_o *)0x0)) && (pLVar18 = pIVar17->Levels, pLVar18 != (LevelInfo_array *)0x0)) {
+													uVar23 = pMVar35->WarRoomLevel;
+													if (*(uint *)&pLVar18->max_length <= uVar23) goto LAB_1804e0dbf;
+													__this_04 = pLVar18->m_Items[(int)uVar23];
+													if ((__this_04 != (LevelInfo_o *)0x0) && (pUVar3 = this->ImgWarRoomLvl,pUVar3 != (UnityEngine_UI_Image_o *)0x0)) {
+														UnityEngine_UI_Image__set_sprite(pUVar3,__this_04->SprIcon);
+														pBVar8 = this->TgtBuilding;
+														if ((pBVar8 != (BuildingObj_o *)0x0) && (pBVar9 = pBVar8->Inst, pBVar9 != (BuildingInst_o *)0x0)) {
+															iVar37 = pBVar9->CurTaskSecs;
+															iVar22 = BuildingInst__GetTaskTgtSecs(((this->TgtBuilding)->fields).Inst);
+															if (iVar37 < iVar22) {
+																pUVar29 = this->WrapperWarRoomInProgress;
+																if (pUVar29 != (UnityEngine_GameObject_o *)0x0) {
+																	UnityEngine_GameObject__SetActive(pUVar29,true);
+																	pIVar16 = this->LocWarRoomProgress;
+																	if (pIVar16 != (I2_Loc_Localize_o *)0x0) {
+																		I2_Loc_Localize__SetTerm__ICF2(pIVar16,"Exploring...");
+																		AssignWorkerUI__RefreshWarRoomProgress(this);
+																		goto LAB_1804e0d69;
+																	}
+																}
+															}
+															else {
+																pIVar16 = this->LocWarRoomProgress;
+																if (pIVar16 != (I2_Loc_Localize_o *)0x0) {
+																	I2_Loc_Localize__SetTerm__ICF2(pIVar16,"Back from Expedition");
+																	pUVar29 = this->WrapperWarRoomComplete;
+																	if (pUVar29 != (UnityEngine_GameObject_o *)0x0) {
+																		UnityEngine_GameObject__SetActive(pUVar29,true);
+																		pBVar8 = this->TgtBuilding;
+																		if ((pBVar8 != (BuildingObj_o *)0x0) && (pBVar9 = pBVar8->Inst,pBVar9 != (BuildingInst_o *)0x0)) {
+																			pCVar34 = LevelInfo__GetWarRoomReward(__this_04,pBVar9->WorkerChar);
+																			__this_05 = this->ParamsWarRoomCollect;
+																			if ((pCVar34 != (Cost_o *)0x0) && (ParamValue = Cost__ToString(pCVar34->Num," "),__this_05 != (I2_Loc_LocalizationParamsManager_o *)0x0)) {
+																				I2_Loc_LocalizationParamsManager__SetParameterValue(__this_05,"num",ParamValue,true);
+																				AssignWorkerUI__RefreshWarRoomProgress(this);
+																				goto LAB_1804e0d69;
+																			}
+																		}
+																	}
+																}
+															}
+														}
+													}
+												}
+											}
+										}
+									}
+								}
+								else {
+									pUVar29 = this->WrapperMainDefault;
+									if (pUVar29 != (UnityEngine_GameObject_o *)0x0) {
+										UnityEngine_GameObject__SetActive(pUVar29,true);
+										goto LAB_1804e0d69;
+									}
+								}
+							}
+						}
+					}
+					break;
+				}
+				pUVar24 = this->Wrappers;
+				if (pUVar24 == (UnityEngine_GameObject_array *)0x0) break;
+				if (*(uint *)&pUVar24->max_length <= uVar23) goto LAB_1804e0dbf;
+				pUVar29 = *(UnityEngine_GameObject_o **)((longlong)pUVar24->m_Items + lVar38 + -0x20);
+				if (pUVar29 == (UnityEngine_GameObject_o *)0x0) break;
+				UnityEngine_GameObject__SetActive(pUVar29,pg == uVar23);
+				pUVar24 = this->Wrappers;
+				pUVar28 = (UnityEngine_Object_o *)(ulonglong)(uVar23 + 1);
+				lVar38 = lVar38 + 8;
+			} while (pUVar24 != (UnityEngine_GameObject_array *)0x0);
+		}
+	LAB_1804e0db9:
+		FUN_1802b5710();
+		pcVar20 = (code *)swi(3);
+		(*pcVar20)();
+		return;
+	LAB_1804e06e0:
+		pSVar11 = pMVar35->CharUnlockOrder;
+		if (pSVar11 == (System_Collections_Generic_List_CharType__o *)0x0) goto LAB_1804e0db9;
+		index = (int)pUVar40;
+		if (pSVar11->_size <= index) {
+			bVar21 = UnityEngine_Object__op_Inequality(pUVar28,(UnityEngine_Object_o *)0x0);
+			if (bVar21) {
+				if (pUVar28 != (UnityEngine_Object_o *)0x0) {
+					pCVar36 = (CoolButton_o *)pUVar28[1].m_CachedPtr;
+					goto LAB_1804e0289;
+				}
+			}
+			else {
+				pSVar15 = this->ItemPool;
+				if (pSVar15 != (SerializedObjectPool_AssignWorkerItem__o *)0x0) {
+					iVar22 = FastPool<object>__get_Count__ICF9((FastPool_T__o *)pSVar15,(MethodInfo_AEC120 *)Method_SerializedObjectPool<AssignWorkerItem>_get_Count__);
+					if (iVar22 < 1) goto LAB_1804e0d69;
+					pSVar15 = this->ItemPool;
+					if ((pSVar15 != (SerializedObjectPool_AssignWorkerItem__o *)0x0) && (pIVar32 = FastPool<object>__get_Item__ICF3((FastPool_T__o *)pSVar15,0,(MethodInfo_AEC140 *)Method_SerializedObjectPool<AssignWorkerItem>_get_Item__),pIVar32 != (Il2CppObject *)0x0)) {
+						pCVar36 = (CoolButton_o *)pIVar32[2].monitor;
+						goto LAB_1804e0289;
+					}
+				}
+			}
+			goto LAB_1804e0db9;
+		}
+		pMVar35 = MetaSaveData_TypeInfo->static_fields->I;
+		if ((pMVar35 == (MetaSaveData_o *)0x0) || (pSVar12 = (System_Collections_Generic_List_int__o *)pMVar35->CharUnlockOrder,pSVar12 == (System_Collections_Generic_List_int__o *)0x0)) goto LAB_1804e0db9;
+		iVar22 = System_Collections_Generic_List<int>__get_Item(pSVar12,index,(MethodInfo_1382E30 *)Method_System_Collections_Generic_List<CharType>_get_Item__);
+		if (iVar22 < 0x1f) {
+			pMVar35 = MetaSaveData_TypeInfo->static_fields->I;
+			if (pMVar35 == (MetaSaveData_o *)0x0) goto LAB_1804e0db9;
+			pCVar13 = pMVar35->Chars;
+			pSVar12 = (System_Collections_Generic_List_int__o *)(MetaSaveData_TypeInfo->static_fields->I->fields).CharUnlockOrder;
+			if ((pSVar12 == (System_Collections_Generic_List_int__o *)0x0) || (uVar23 = System_Collections_Generic_List<int>__get_Item(pSVar12,index,(MethodInfo_1382E30 *)Method_System_Collections_Generic_List<CharType>_get_Item__),pCVar13 == (CharMetaInst_array *)0x0)) goto LAB_1804e0db9;
+			if (*(uint *)&pCVar13->max_length <= uVar23) goto LAB_1804e0dbf;
+			pCVar33 = pCVar13->m_Items[(int)uVar23];
+			if (pCVar33 == (CharMetaInst_o *)0x0) goto LAB_1804e0db9;
+			if ((pCVar33->IsUnlocked != false) && (pCVar33->Type != 0x16)) {
+				pCVar25 = CharMetaInst__GetInfo(pCVar33);
+				if (pCVar25 == (CharInfo_o *)0x0) goto LAB_1804e0db9;
+				bVar21 = CharInfo__IncludeInGame(pCVar25);
+				if (bVar21) {
+					if (iVar37 == 0x67) {
+						pSVar14 = pCVar33->HarvestUpgrades;
+						if (pSVar14 == (System_Collections_Generic_List_HarvestUpgradeInst__o *)0x0) goto LAB_1804e0db9;
+						if (pSVar14->_size == 0) goto LAB_1804e0856;
+					}
+					pCVar10 = this->SelectionGrp;
+					pSVar4 = (SerializedObjectPool_T__o *)this->ItemPool;
+					if (((pCVar10 == (CoolButtonGroup_o *)0x0) || (pUVar27 = UnityEngine_Component__get_transform((UnityEngine_Component_o *)pCVar10),pSVar4 == (SerializedObjectPool_T__o *)0x0)) || (__this_07 = (AssignWorkerItem_o *)SerializedObjectPool<object>__Get(pSVar4,pUVar27,(MethodInfo_BEB120 *)Method_SerializedObjectPool<AssignWorkerItem>_Get__),__this_07 == (AssignWorkerItem_o *)0x0)) goto LAB_1804e0db9;
+					AssignWorkerItem__Init(__this_07,index,pCVar33);
+					pUVar27 = UnityEngine_Component__get_transform((UnityEngine_Component_o *)__this_07);
+					if (pUVar27 == (UnityEngine_Transform_o *)0x0) goto LAB_1804e0db9;
+					UnityEngine_Transform__SetAsLastSibling(pUVar27);
+				}
+			}
+		}
+	LAB_1804e0856:
+		pUVar40 = (UnityEngine_Object_o *)(ulonglong)(index + 1);
+		pMVar35 = MetaSaveData_TypeInfo->static_fields->I;
+		if (pMVar35 == (MetaSaveData_o *)0x0) goto LAB_1804e0db9;
+		goto LAB_1804e06e0;
+	LAB_1804e02c0:
+		pLVar5 = LevelMgr_TypeInfo->static_fields->kLevelOrder;
+		if (pLVar5 == (LevelType_array *)0x0) goto LAB_1804e0db9;
+		uVar23 = (uint)pUVar28;
+		if (*(int *)&pLVar5->max_length <= (int)uVar23) {
+			__this_03 = this->SelectLvlPool;
+			pUVar29 = this->WrapperNoLevels;
+			if ((__this_03 != (SerializedObjectPool_WarRoomSelectLvlItem__o *)0x0) && (iVar22 = FastPool<object>__get_Count__ICF9((FastPool_T__o *)__this_03,(MethodInfo_AEC120 *)Method_SerializedObjectPool<WarRoomSelectLvlItem>_get_Count__),pUVar29 != (UnityEngine_GameObject_o *)0x0)) {
+				UnityEngine_GameObject__SetActive(pUVar29,iVar22 == 0);
+				pCVar36 = (CoolButton_o *)this->WrapperSelectLvl;
+	LAB_1804e0289:
+				this->super.DefaultFocus = (CoolSelectable_o *)pCVar36;
+				thunk_FUN_180331db0(&this->super.DefaultFocus);
+	LAB_1804e0d69:
+				pCVar19 = this->super.DefaultFocus;
+				if (pCVar19 != (CoolSelectable_o *)0x0) {
+					/* Ghidra: 间接跳转（多为虚方法/委托尾调用，未恢复跳转表） */
+					pCVar19->Select(4) /*virtual slot 15*/;
+					return;
+				}
+			}
+			goto LAB_1804e0db9;
+		}
+		pLVar5 = LevelMgr_TypeInfo->static_fields->kLevelOrder;
+		if (pLVar5 == (LevelType_array *)0x0) goto LAB_1804e0db9;
+		if (*(uint *)&pLVar5->max_length <= uVar23) {
+	LAB_1804e0dbf:
+			FUN_1802b5700();
+			pcVar20 = (code *)swi(3);
+			(*pcVar20)();
+			return;
+		}
+		uVar2 = *(uint *)((longlong)pLVar5->m_Items + lVar39 + -0x20);
+		pMVar35 = MetaSaveData_TypeInfo->static_fields->I;
+		if ((pMVar35 == (MetaSaveData_o *)0x0) || (pLVar6 = pMVar35->LvlData, pLVar6 == (LevelData_array *)0x0)) goto LAB_1804e0db9;
+		if (*(uint *)&pLVar6->max_length <= uVar2) goto LAB_1804e0dbf;
+		pCVar33 = this->PendingSelectedChar;
+		if ((pCVar33 == (CharMetaInst_o *)0x0) || (__this_00 = pLVar6->m_Items[(int)uVar2], __this_00 == (LevelData_o *)0x0)) goto LAB_1804e0db9;
+		bVar21 = LevelData__DidCompleteWithChar(__this_00,pCVar33->Type,1);
+		if (bVar21) {
+	LAB_1804e047e:
+			__this_02 = this->WrapperSelectLvl;
+			pSVar4 = (SerializedObjectPool_T__o *)this->SelectLvlPool;
+			if (((__this_02 == (CoolSelectableWrapper_o *)0x0) || (pUVar27 = UnityEngine_Component__get_transform((UnityEngine_Component_o *)__this_02),pSVar4 == (SerializedObjectPool_T__o *)0x0)) || (__this_06 = (WarRoomSelectLvlItem_o *)SerializedObjectPool<object>__Get(pSVar4,pUVar27,(MethodInfo_BEB120 *)Method_SerializedObjectPool<WarRoomSelectLvlItem>_Get__),__this_06 == (WarRoomSelectLvlItem_o *)0x0)) goto LAB_1804e0db9;
+			WarRoomSelectLvlItem__Init(__this_06,this->PendingSelectedChar,__this_00);
+		}
+		else {
+			pMVar35 = MetaSaveData_TypeInfo->static_fields->I;
+			if ((pMVar35 == (MetaSaveData_o *)0x0) || (pSVar7 = pMVar35->NGPlusLvlData,pSVar7 == (System_Collections_Generic_List_LevelData____o *)0x0)) goto LAB_1804e0db9;
+			pUVar28 = pUVar40;
+			if (0 < pSVar7->_size) {
+				while( true ) {
+					pMVar35 = MetaSaveData_TypeInfo->static_fields->I;
+					if ((pMVar35 == (MetaSaveData_o *)0x0) || (pSVar7 = pMVar35->NGPlusLvlData,pSVar7 == (System_Collections_Generic_List_LevelData____o *)0x0)) goto LAB_1804e0db9;
+					iVar37 = (int)pUVar28;
+					if (pSVar7->_size <= iVar37) goto LAB_1804e04d5;
+					iVar26 = System_Collections_Generic_List<long>__get_Item__ICF2((System_Collections_Generic_List_long__o *)(MetaSaveData_TypeInfo->static_fields->I->fields).NGPlusLvlData,iVar37,(MethodInfo_1370710 *)Method_System_Collections_Generic_List<LevelData[]>_get_Item__);
+					if (iVar26 == 0) goto LAB_1804e0db9;
+					if (*(uint *)(iVar26 + 0x18) <= uVar2) goto LAB_1804e0dbf;
+					pCVar33 = this->PendingSelectedChar;
+					if ((pCVar33 == (CharMetaInst_o *)0x0) || (__this_01 = *(LevelData_o **)(iVar26 + 0x20 + (longlong)(int)uVar2 * 8),__this_01 == (LevelData_o *)0x0)) goto LAB_1804e0db9;
+					bVar21 = LevelData__DidCompleteWithChar(__this_01,pCVar33->Type,1);
+					if (bVar21) break;
+					pUVar28 = (UnityEngine_Object_o *)(ulonglong)(iVar37 + 1);
+				}
+				goto LAB_1804e047e;
+			}
+		}
+	LAB_1804e04d5:
+		pUVar28 = (UnityEngine_Object_o *)(ulonglong)(uVar23 + 1);
+		lVar39 = lVar39 + 4;
+		goto LAB_1804e02c0;
+	}
+
+	// RVA: 0x4DFBE0 Offset: 0x4DEFE0 VA: 0x1804DFBE0
+	public void SelectItem(AssignWorkerItem item)
+	{
+		// Ghidra: void AssignWorkerUI__SelectItem(AssignWorkerUI_o *this, AssignWorkerItem_o *item, MethodInfo *method)
+		uint uVar1;
+		int iVar2;
+		BuildingObj_o *pBVar3;
+		BuildingInst_o *pBVar4;
+		CharMetaInst_o *__this_00;
+		BaseMgr_o *__this_01;
+		SaveMgr_o *__this_02;
+		InfoDB_o *pIVar5;
+		MetaSaveData_o *pMVar6;
+		LevelInfo_array *pLVar7;
+		LevelInfo_o *__this_03;
+		UnityEngine_UI_Image_o *__this_04;
+		code *pcVar8;
+		bool bVar9;
+		int32_t iVar10;
+		Cost_o *__this_05;
+
+		if (DAT_1834424fb == '\0') {
+			FUN_1802b54c0(&BaseMgr_TypeInfo);
+			FUN_1802b54c0(&BuildingUtl_TypeInfo);
+			FUN_1802b54c0(&SaveMgr_TypeInfo);
+			DAT_1834424fb = '\x01';
+		}
+		if (((item == (AssignWorkerItem_o *)0x0) || (pBVar3 = this->TgtBuilding, pBVar3 == (BuildingObj_o *)0x0)) || (pBVar4 = pBVar3->Inst, pBVar4 == (BuildingInst_o *)0x0)) goto LAB_1804dff25;
+		if (pBVar4->Type == 0x4b) {
+			if (pBVar4 == (BuildingInst_o *)0x0) goto LAB_1804dff25;
+			bVar9 = BuildingInst__HasWorker(pBVar4);
+			if (bVar9) {
+				if (DAT_183442504 == '\0') {
+					FUN_1802b54c0(&InfoDB_TypeInfo);
+					FUN_1802b54c0(&MetaSaveData_TypeInfo);
+					DAT_183442504 = '\x01';
+				}
+				pIVar5 = InfoDB_TypeInfo->static_fields->I;
+				if (((pIVar5 == (InfoDB_o *)0x0) || (pMVar6 = MetaSaveData_TypeInfo->static_fields->I, pMVar6 == (MetaSaveData_o *)0x0)) || (pLVar7 = pIVar5->Levels, pLVar7 == (LevelInfo_array *)0x0)) goto LAB_1804dff25;
+				uVar1 = pMVar6->WarRoomLevel;
+				if (*(uint *)&pLVar7->max_length <= uVar1) {
+					FUN_1802b5700();
+					pcVar8 = (code *)swi(3);
+					(*pcVar8)();
+					return;
+				}
+				__this_03 = pLVar7->m_Items[(int)uVar1];
+				if ((__this_03 == (LevelInfo_o *)0x0) || (__this_04 = this->ImgWarRoomLvl, __this_04 == (UnityEngine_UI_Image_o *)0x0)) goto LAB_1804dff25;
+				UnityEngine_UI_Image__set_sprite(__this_04,__this_03->SprIcon);
+				pBVar3 = this->TgtBuilding;
+				if ((pBVar3 == (BuildingObj_o *)0x0) || (pBVar4 = pBVar3->Inst, pBVar4 == (BuildingInst_o *)0x0)) goto LAB_1804dff25;
+				iVar2 = pBVar4->CurTaskSecs;
+				iVar10 = BuildingInst__GetTaskTgtSecs(((this->TgtBuilding)->fields).Inst);
+				if (iVar10 <= iVar2) {
+					pBVar3 = this->TgtBuilding;
+					if ((pBVar3 == (BuildingObj_o *)0x0) || (pBVar4 = pBVar3->Inst, pBVar4 == (BuildingInst_o *)0x0)) goto LAB_1804dff25;
+					__this_05 = LevelInfo__GetWarRoomReward(__this_03,pBVar4->WorkerChar);
+					if (__this_05 == (Cost_o *)0x0) goto LAB_1804dff25;
+					Cost__Refund(__this_05);
+					pBVar3 = this->TgtBuilding;
+					if ((pBVar3 == (BuildingObj_o *)0x0) || (pBVar4 = pBVar3->Inst, pBVar4 == (BuildingInst_o *)0x0)) goto LAB_1804dff25;
+					BuildingInst__RemoveWorker(pBVar4);
+					AssignWorkerUI__SetPage(this,0);
+				}
+			}
+			if (-1 < item->Idx) {
+				this->PendingSelectedChar = item->_char;
+				thunk_FUN_180331db0(&this->PendingSelectedChar);
+				iVar10 = 2;
+				goto LAB_1804dfd46;
+			}
+			pBVar3 = this->TgtBuilding;
+			if ((pBVar3 == (BuildingObj_o *)0x0) || (pBVar4 = pBVar3->Inst, pBVar4 == (BuildingInst_o *)0x0)) {
+	LAB_1804dff25:
+				FUN_1802b5710();
+				pcVar8 = (code *)swi(3);
+				(*pcVar8)();
+				return;
+			}
+			BuildingInst__RemoveWorker(pBVar4);
+		}
+		else {
+			if (pBVar4->Type == 0x67) {
+				this->PendingSelectedChar = item->_char;
+				thunk_FUN_180331db0(&this->PendingSelectedChar);
+				iVar10 = 3;
+				goto LAB_1804dfd46;
+			}
+			BuildingInst__RemoveWorker(pBVar4);
+			if (-1 < item->Idx) {
+				this->PendingSelectedChar = item->_char;
+				thunk_FUN_180331db0(&this->PendingSelectedChar);
+				pBVar3 = this->TgtBuilding;
+				if ((pBVar3 == (BuildingObj_o *)0x0) || (pBVar4 = pBVar3->Inst, pBVar4 == (BuildingInst_o *)0x0)) goto LAB_1804dff25;
+				iVar10 = pBVar4->Type;
+				bVar9 = BuildingUtl__CanAim(iVar10);
+				if (bVar9) {
+					__this_01 = BaseMgr_TypeInfo->static_fields->I;
+					if (__this_01 == (BaseMgr_o *)0x0) goto LAB_1804dff25;
+					BaseMgr__SetState(__this_01,0x11,false);
+				}
+				else {
+					__this_00 = this->PendingSelectedChar;
+					if (__this_00 == (CharMetaInst_o *)0x0) goto LAB_1804dff25;
+					CharMetaInst__SetWorking(__this_00,this->TgtBuilding);
+				}
+			}
+			__this_02 = SaveMgr_TypeInfo->static_fields->I;
+			if (__this_02 == (SaveMgr_o *)0x0) goto LAB_1804dff25;
+			SaveMgr__MarkMetaDirty(__this_02);
+		}
+		iVar10 = 0;
+	LAB_1804dfd46:
+		AssignWorkerUI__SetPage(this,iVar10);
+		return;
+	}
+
+	// RVA: 0x4E0DD0 Offset: 0x4E01D0 VA: 0x1804E0DD0
+	private void SetRerollingActive(bool isOn)
+	{
+		// Ghidra: void AssignWorkerUI__SetRerollingActive(AssignWorkerUI_o *this, bool isOn, MethodInfo *method)
+		int32_t *piVar1;
+		System_Collections_Generic_List_HarvestUpgradeInst__o *pSVar2;
+		UnityEngine_Component_o *pUVar3;
+		HarvestDisplayItem_o *__this_00;
+		TMPro_TextMeshProUGUI_o *pTVar4;
+		System_Collections_Generic_List_HarvestUpgradeType__o *pSVar5;
+		System_Collections_Generic_List_T__o *ts;
+		System_Collections_Generic_List_int__o *__this_01;
+		HarvestUpgradeBtn_o *__this_02;
+		CoolSelectable_o *pCVar6;
+		code *pcVar7;
+		bool bVar8;
+		UnityEngine_GameObject_o *pUVar9;
+		HarvestDisplayItem_array *pHVar10;
+		HarvestUpgradeInst_o *inst;
+		Cost_o *pCVar11;
+		System_String_o *pSVar12;
+		CharMetaInst_o *pCVar13;
+		int64_t iVar14;
+		System_Random_o *__this_03;
+		HarvestUpgradeBtn_array *pHVar15;
+		CoolButton_o *pCVar16;
+		uint uVar17;
+		int index;
+		int32_t iVar18;
+		int value;
+		longlong lVar19;
+
+		if (DAT_1834424fc == '\0') {
+			FUN_1802b54c0(&Method_ListUtl_Shuffle<HarvestUpgradeType>__);
+			FUN_1802b54c0(&Method_System_Collections_Generic_List<HarvestUpgradeType>_Add__);
+			FUN_1802b54c0(&Method_System_Collections_Generic_List<HarvestUpgradeType>_Clear__);
+			FUN_1802b54c0(&Method_System_Collections_Generic_List<HarvestUpgradeInst>_get_Count__);
+			FUN_1802b54c0(&Method_System_Collections_Generic_List<HarvestUpgradeType>_get_Count__);
+			FUN_1802b54c0(&Method_System_Collections_Generic_List<HarvestUpgradeInst>_get_Item__);
+			FUN_1802b54c0(&Method_System_Collections_Generic_List<HarvestUpgradeType>_get_Item__);
+			FUN_1802b54c0(&System_Random_TypeInfo);
+			FUN_1802b54c0(&StringLiteral_3525/*"   "*/);
+			FUN_1802b54c0(&StringLiteral_2347/*"num"*/);
+			DAT_1834424fc = '\x01';
+		}
+		pUVar9 = this->WrapperRerollCurUpgrades;
+		this->_isRerolling = isOn;
+		if (pUVar9 != (UnityEngine_GameObject_o *)0x0) {
+			UnityEngine_GameObject__SetActive(pUVar9,!isOn);
+			pUVar9 = this->WrapperRerollNewUpgrades;
+			if (pUVar9 != (UnityEngine_GameObject_o *)0x0) {
+				UnityEngine_GameObject__SetActive(pUVar9,isOn);
+				pCVar16 = this->BtnClose;
+				if ((pCVar16 != (CoolButton_o *)0x0) && (pUVar9 = UnityEngine_Component__get_gameObject((UnityEngine_Component_o *)pCVar16),pUVar9 != (UnityEngine_GameObject_o *)0x0)) {
+					UnityEngine_GameObject__SetActive(pUVar9,!isOn);
+					if (isOn) {
+						pSVar5 = this->_availHarvestUpgs;
+						if (pSVar5 != (System_Collections_Generic_List_HarvestUpgradeType__o *)0x0) {
+							piVar1 = &pSVar5->_version;
+							*piVar1 = *piVar1 + 1;
+							uVar17 = 0;
+							pSVar5->_size = 0;
+							iVar18 = 0;
+							do {
+								pCVar13 = this->PendingSelectedChar;
+								if (pCVar13 == (CharMetaInst_o *)0x0) goto LAB_1804e137b;
+								bVar8 = CharMetaInst__CanAddHarvestUpgrade(pCVar13,iVar18);
+								if (bVar8) {
+									if (this->_availHarvestUpgs == (System_Collections_Generic_List_HarvestUpgradeType__o *)0x0) goto LAB_1804e137b;
+									FUN_1800039a0();
+								}
+								iVar18 = iVar18 + 1;
+							} while (iVar18 < 0x15);
+							ts = (System_Collections_Generic_List_T__o *)this->_availHarvestUpgs;
+							__this_03 = (System_Random_o *)thunk_FUN_1802f0450(System_Random_TypeInfo);
+							System_Random___ctor(__this_03);
+							ListUtl__Shuffle<Int32Enum> (ts,__this_03,(MethodInfo_94AF80 *)Method_ListUtl_Shuffle<HarvestUpgradeType>__);
+							pHVar15 = this->HarvestUpgradeBtns;
+							if (pHVar15 != (HarvestUpgradeBtn_array *)0x0) {
+								lVar19 = 0x20;
+								do {
+									if (*(int *)&pHVar15->max_length <= (int)uVar17) {
+										pHVar15 = this->HarvestUpgradeBtns;
+										if (pHVar15 != (HarvestUpgradeBtn_array *)0x0) {
+											if (*(int *)&pHVar15->max_length == 0) goto LAB_1804e1381;
+											if (pHVar15->m_Items[0] != (HarvestUpgradeBtn_o *)0x0) {
+												pCVar16 = (pHVar15->m_Items[0]->fields).Btn;
+												goto LAB_1804e1327;
+											}
+										}
+										break;
+									}
+									pSVar5 = this->_availHarvestUpgs;
+									if (pSVar5 == (System_Collections_Generic_List_HarvestUpgradeType__o *)0x0) break;
+									pHVar15 = this->HarvestUpgradeBtns;
+									if ((int)uVar17 < pSVar5->_size) {
+										if (pHVar15 == (HarvestUpgradeBtn_array *)0x0) break;
+										if (*(uint *)&pHVar15->max_length <= uVar17) goto LAB_1804e1381;
+										pUVar3 = *(UnityEngine_Component_o **)((longlong)pHVar15->m_Items + lVar19 + -0x20);
+										if ((pUVar3 == (UnityEngine_Component_o *)0x0) || (pUVar9 = UnityEngine_Component__get_gameObject(pUVar3),pUVar9 == (UnityEngine_GameObject_o *)0x0)) break;
+										UnityEngine_GameObject__SetActive(pUVar9,true);
+										pHVar15 = this->HarvestUpgradeBtns;
+										if (pHVar15 == (HarvestUpgradeBtn_array *)0x0) break;
+										if (*(uint *)&pHVar15->max_length <= uVar17) goto LAB_1804e1381;
+										__this_01 = (System_Collections_Generic_List_int__o *)this->_availHarvestUpgs;
+										__this_02 = *(HarvestUpgradeBtn_o **)((longlong)pHVar15->m_Items + lVar19 + -0x20);
+										pCVar13 = this->PendingSelectedChar;
+										if ((__this_01 == (System_Collections_Generic_List_int__o *)0x0) || (iVar18 = System_Collections_Generic_List<int>__get_Item(__this_01,uVar17,(MethodInfo_1382E30 *)Method_System_Collections_Generic_List<HarvestUpgradeType>_get_Item__), __this_02 == (HarvestUpgradeBtn_o *)0x0)) break;
+										HarvestUpgradeBtn__Init(__this_02,pCVar13,iVar18);
+									}
+									else {
+										if (pHVar15 == (HarvestUpgradeBtn_array *)0x0) break;
+										if (*(uint *)&pHVar15->max_length <= uVar17) goto LAB_1804e1381;
+										pUVar3 = *(UnityEngine_Component_o **)((longlong)pHVar15->m_Items + lVar19 + -0x20);
+										if ((pUVar3 == (UnityEngine_Component_o *)0x0) || (pUVar9 = UnityEngine_Component__get_gameObject(pUVar3),pUVar9 == (UnityEngine_GameObject_o *)0x0)) break;
+										UnityEngine_GameObject__SetActive(pUVar9,false);
+									}
+									pHVar15 = this->HarvestUpgradeBtns;
+									uVar17 = uVar17 + 1;
+									lVar19 = lVar19 + 8;
+								} while (pHVar15 != (HarvestUpgradeBtn_array *)0x0);
+							}
+						}
+					}
+					else {
+						pHVar10 = this->HarvestDisplayItems;
+						value = 0;
+						uVar17 = 0;
+						if (pHVar10 != (HarvestDisplayItem_array *)0x0) {
+							lVar19 = 0x20;
+							do {
+								pCVar13 = this->PendingSelectedChar;
+								if (*(int *)&pHVar10->max_length <= (int)uVar17) {
+									if (pCVar13 != (CharMetaInst_o *)0x0) {
+										pCVar11 = CharMetaInst__GetHarvestRerollCost(pCVar13);
+										this->_harvestRerollCost = pCVar11;
+										thunk_FUN_180331db0(&this->_harvestRerollCost,pCVar11);
+										pCVar11 = this->_harvestRerollCost;
+										pTVar4 = this->TxtRerollCost;
+										if ((pCVar11 != (Cost_o *)0x0) && (pSVar12 = Cost__GetColorizedStr(pCVar11,"   "),pTVar4 != (TMPro_TextMeshProUGUI_o *)0x0)) {
+											pTVar4->set_text(pSVar12) /*virtual slot 66*/;
+											pCVar13 = this->PendingSelectedChar;
+											index = 0;
+											if (pCVar13 != (CharMetaInst_o *)0x0) goto LAB_1804e10c0;
+										}
+									}
+									break;
+								}
+								if ((pCVar13 == (CharMetaInst_o *)0x0) || (pSVar2 = pCVar13->HarvestUpgrades,pSVar2 == (System_Collections_Generic_List_HarvestUpgradeInst__o *)0x0)) break;
+								pHVar10 = this->HarvestDisplayItems;
+								if ((int)uVar17 < pSVar2->_size) {
+									if (pHVar10 == (HarvestDisplayItem_array *)0x0) break;
+									if (*(uint *)&pHVar10->max_length <= uVar17) {
+	LAB_1804e1381:
+										FUN_1802b5700();
+										pcVar7 = (code *)swi(3);
+										(*pcVar7)();
+										return;
+									}
+									pUVar3 = *(UnityEngine_Component_o **)((longlong)pHVar10->m_Items + lVar19 + -0x20);
+									if ((pUVar3 == (UnityEngine_Component_o *)0x0) || (pUVar9 = UnityEngine_Component__get_gameObject(pUVar3),pUVar9 == (UnityEngine_GameObject_o *)0x0)) break;
+									UnityEngine_GameObject__SetActive(pUVar9,true);
+									pHVar10 = this->HarvestDisplayItems;
+									if (pHVar10 == (HarvestDisplayItem_array *)0x0) break;
+									if (*(uint *)&pHVar10->max_length <= uVar17) goto LAB_1804e1381;
+									__this_00 = *(HarvestDisplayItem_o **)((longlong)pHVar10->m_Items + lVar19 + -0x20);
+									pCVar13 = this->PendingSelectedChar;
+									if (((pCVar13 == (CharMetaInst_o *)0x0) || (pSVar2 = pCVar13->HarvestUpgrades,pSVar2 == (System_Collections_Generic_List_HarvestUpgradeInst__o *)0x0)) || (inst = (HarvestUpgradeInst_o *)System_Collections_Generic_List<long>__get_Item__ICF2((System_Collections_Generic_List_long__o *)pSVar2,uVar17,(MethodInfo_1370710 *)Method_System_Collections_Generic_List<HarvestUpgradeInst>_get_Item__), __this_00 == (HarvestDisplayItem_o *)0x0)) break;
+									HarvestDisplayItem__Init(__this_00,inst);
+								}
+								else {
+									if (pHVar10 == (HarvestDisplayItem_array *)0x0) break;
+									if (*(uint *)&pHVar10->max_length <= uVar17) goto LAB_1804e1381;
+									pUVar3 = *(UnityEngine_Component_o **)((longlong)pHVar10->m_Items + lVar19 + -0x20);
+									if ((pUVar3 == (UnityEngine_Component_o *)0x0) || (pUVar9 = UnityEngine_Component__get_gameObject(pUVar3),pUVar9 == (UnityEngine_GameObject_o *)0x0)) break;
+									UnityEngine_GameObject__SetActive(pUVar9,false);
+								}
+								pHVar10 = this->HarvestDisplayItems;
+								uVar17 = uVar17 + 1;
+								lVar19 = lVar19 + 8;
+							} while (pHVar10 != (HarvestDisplayItem_array *)0x0);
+						}
+					}
+				}
+			}
+		}
+	LAB_1804e137b:
+		FUN_1802b5710();
+		pcVar7 = (code *)swi(3);
+		(*pcVar7)();
+		return;
+	LAB_1804e10c0:
+		pSVar2 = pCVar13->HarvestUpgrades;
+		if (pSVar2 == (System_Collections_Generic_List_HarvestUpgradeInst__o *)0x0) goto LAB_1804e137b;
+		if (pSVar2->_size <= index) {
+			I2_Loc_LocUtl__SetParameterValue(this->ParamsNumToReroll,"num",value);
+			pCVar16 = this->BtnReroll;
+	LAB_1804e1327:
+			this->super.DefaultFocus = (CoolSelectable_o *)pCVar16;
+			thunk_FUN_180331db0(&this->super.DefaultFocus);
+			pCVar6 = this->super.DefaultFocus;
+			if (pCVar6 != (CoolSelectable_o *)0x0) {
+				/* Ghidra: 间接跳转（多为虚方法/委托尾调用，未恢复跳转表） */
+				pCVar6->Select(4) /*virtual slot 15*/;
+				return;
+			}
+			goto LAB_1804e137b;
+		}
+		pCVar13 = this->PendingSelectedChar;
+		if (((pCVar13 == (CharMetaInst_o *)0x0) || (pSVar2 = pCVar13->HarvestUpgrades,pSVar2 == (System_Collections_Generic_List_HarvestUpgradeInst__o *)0x0)) || (iVar14 = System_Collections_Generic_List<long>__get_Item__ICF2((System_Collections_Generic_List_long__o *)pSVar2,index,(MethodInfo_1370710 *)Method_System_Collections_Generic_List<HarvestUpgradeInst>_get_Item__),iVar14 == 0)) goto LAB_1804e137b;
+		value = value + *(int *)(iVar14 + 0x14);
+		index = index + 1;
+		pCVar13 = this->PendingSelectedChar;
+		if (pCVar13 == (CharMetaInst_o *)0x0) goto LAB_1804e137b;
+		goto LAB_1804e10c0;
+	}
+
+	// RVA: 0x4DFF40 Offset: 0x4DF340 VA: 0x1804DFF40
+	public void SelectLevel(WarRoomSelectLvlItem lvlItem)
+	{
+		// Ghidra: void AssignWorkerUI__SelectLevel(AssignWorkerUI_o *this, WarRoomSelectLvlItem_o *lvlItem, MethodInfo *method)
+		BuildingObj_o *pBVar1;
+		BuildingInst_o *pBVar2;
+		LevelInfo_o *pLVar3;
+		MetaSaveData_o *pMVar4;
+		CharMetaInst_o *__this_00;
+		SaveMgr_o *__this_01;
+		code *pcVar5;
+
+		if (DAT_1834424fd == '\0') {
+			FUN_1802b54c0(&MetaSaveData_TypeInfo);
+			FUN_1802b54c0(&SaveMgr_TypeInfo);
+			DAT_1834424fd = '\x01';
+		}
+		pBVar1 = this->TgtBuilding;
+		if ((pBVar1 != (BuildingObj_o *)0x0) && (pBVar2 = pBVar1->Inst, pBVar2 != (BuildingInst_o *)0x0)) {
+			BuildingInst__RemoveWorker(pBVar2);
+			if ((lvlItem != (WarRoomSelectLvlItem_o *)0x0) && ((pLVar3 = lvlItem->TgtLvl, pLVar3 != (LevelInfo_o *)0x0 && (pMVar4 = MetaSaveData_TypeInfo->static_fields->I, pMVar4 != (MetaSaveData_o *)0x0)))) {
+				pMVar4->WarRoomLevel = pLVar3->Type;
+				__this_00 = this->PendingSelectedChar;
+				if (__this_00 != (CharMetaInst_o *)0x0) {
+					CharMetaInst__SetWorking(__this_00,this->TgtBuilding);
+					__this_01 = SaveMgr_TypeInfo->static_fields->I;
+					if (__this_01 != (SaveMgr_o *)0x0) {
+						SaveMgr__MarkMetaDirty(__this_01);
+						pBVar1 = this->TgtBuilding;
+						if ((pBVar1 != (BuildingObj_o *)0x0) && (pBVar2 = pBVar1->Inst, pBVar2 != (BuildingInst_o *)0x0)) {
+							pBVar2->CurTaskSecs = 0;
+							AssignWorkerUI__SetPage(this,0);
+							return;
+						}
+					}
+				}
+			}
+		}
+		FUN_1802b5710();
+		pcVar5 = (code *)swi(3);
+		(*pcVar5)();
+		return;
+	}
+
+	// RVA: 0x4DF9B0 Offset: 0x4DEDB0 VA: 0x1804DF9B0
+	private void RefreshWarRoomProgress()
+	{
+		// Ghidra: void AssignWorkerUI__RefreshWarRoomProgress(AssignWorkerUI_o *this, MethodInfo *method)
+		UnityEngine_GameObject_o *__this_00;
+		BuildingObj_o *pBVar1;
+		BuildingInst_o *pBVar2;
+		UnityEngine_UI_Image_o *__this_01;
+		TMPro_TextMeshProUGUI_o *pTVar3;
+		code *pcVar4;
+		bool bVar5;
+		int32_t iVar6;
+		System_String_o *pSVar7;
+		System_String_o *str2;
+		float value;
+		int aiStackX_8 [2];
+		int aiStackX_18 [4];
+
+		if (DAT_1834424fe == '\0') {
+			FUN_1802b54c0(&StringLiteral_12645/*"D2"*/);
+			FUN_1802b54c0(&StringLiteral_14875/*":"*/);
+			DAT_1834424fe = '\x01';
+		}
+		__this_00 = this->WrapperWarRoomInProgress;
+		if (__this_00 != (UnityEngine_GameObject_o *)0x0) {
+			bVar5 = UnityEngine_GameObject__get_activeSelf(__this_00);
+			if (!bVar5) {
+				return;
+			}
+			pBVar1 = this->TgtBuilding;
+			if ((pBVar1 != (BuildingObj_o *)0x0) && (pBVar2 = pBVar1->Inst, pBVar2 != (BuildingInst_o *)0x0)) {
+				iVar6 = BuildingInst__GetTaskTgtSecs(pBVar2);
+				pBVar1 = this->TgtBuilding;
+				if ((pBVar1 != (BuildingObj_o *)0x0) && ((pBVar2 = pBVar1->Inst, pBVar2 != (BuildingInst_o *)0x0 && (__this_01 = this->WarRoomProgressBar,__this_01 != (UnityEngine_UI_Image_o *)0x0)))) {
+					value = (float)pBVar2->CurTaskSecs / (float)iVar6;
+					UnityEngine_UI_Image__set_fillAmount(__this_01,value);
+					pTVar3 = this->TxtWarRoomProgressBar;
+					aiStackX_18[0] = (int)((1.0 - value) * (float)iVar6);
+					aiStackX_8[0] = aiStackX_18[0] / 0x3c;
+					aiStackX_18[0] = aiStackX_18[0] % 0x3c;
+					pSVar7 = System_Int32__ToString((int32_t)aiStackX_8);
+					str2 = System_Int32__ToString((int32_t)aiStackX_18,"D2");
+					pSVar7 = System_String__Concat(pSVar7,":",str2);
+					if (pTVar3 != (TMPro_TextMeshProUGUI_o *)0x0) {
+						pTVar3->set_text(pSVar7) /*virtual slot 66*/;
+						return;
+					}
+				}
+			}
+		}
+		FUN_1802b5710();
+		pcVar4 = (code *)swi(3);
+		(*pcVar4)();
+		return;
+	}
+
+	// RVA: 0x4DF280 Offset: 0x4DE680 VA: 0x1804DF280
+	private void OnCurWorkerClicked()
+	{
+		// Ghidra: void AssignWorkerUI__OnCurWorkerClicked(AssignWorkerUI_o *this, MethodInfo *method)
+		AssignWorkerUI__SetPage(this,1);
+		return;
+	}
+
+	// RVA: 0x4DF7E0 Offset: 0x4DEBE0 VA: 0x1804DF7E0
+	private void OnUpgradeClicked()
+	{
+		// Ghidra: void AssignWorkerUI__OnUpgradeClicked(AssignWorkerUI_o *this, MethodInfo *method)
+		UpgradeBuildingUI_o *__this_00;
+		code *pcVar1;
+
+		if (DAT_1834424ff == '\0') {
+			FUN_1802b54c0(&UpgradeBuildingUI_TypeInfo);
+			DAT_1834424ff = '\x01';
+		}
+		__this_00 = UpgradeBuildingUI_TypeInfo->static_fields->I;
+		if (__this_00 != (UpgradeBuildingUI_o *)0x0) {
+			UpgradeBuildingUI__Activate(__this_00,this->TgtBuilding);
+			return;
+		}
+		FUN_1802b5710();
+		pcVar1 = (code *)swi(3);
+		(*pcVar1)();
+		return;
+	}
+
+	// RVA: 0x4DF1D0 Offset: 0x4DE5D0 VA: 0x1804DF1D0
+	private void OnCloseClicked()
+	{
+		// Ghidra: void AssignWorkerUI__OnCloseClicked(AssignWorkerUI_o *this, MethodInfo *method)
+		BaseMgr_o *__this_00;
+		code *pcVar1;
+
+		if (DAT_183442500 == '\0') {
+			FUN_1802b54c0(&BaseMgr_TypeInfo);
+			DAT_183442500 = '\x01';
+		}
+		if (this->CurPage != 1) {
+			if (this->CurPage != 2) {
+				if (this->CurPage != 3) {
+					__this_00 = BaseMgr_TypeInfo->static_fields->I;
+					if (__this_00 != (BaseMgr_o *)0x0) {
+						BaseMgr__SetState(__this_00,0,false);
+						return;
+					}
+					FUN_1802b5710();
+					pcVar1 = (code *)swi(3);
+					(*pcVar1)();
+					return;
+				}
+				if (this->_isRerolling != false) {
+					return;
+				}
+			}
+			AssignWorkerUI__SetPage(this,1);
+			return;
+		}
+		AssignWorkerUI__SetPage(this,0);
+		return;
+	}
+
+	// RVA: 0x4DF7D0 Offset: 0x4DEBD0 VA: 0x1804DF7D0 Slot: 26
+	public override void OnUnderlayClicked()
+	{
+		// Ghidra: void AssignWorkerUI__OnUnderlayClicked(AssignWorkerUI_o *this, MethodInfo *method)
+		AssignWorkerUI__OnCloseClicked(this);
+		return;
+	}
+
+	// RVA: 0x4DF150 Offset: 0x4DE550 VA: 0x1804DF150 Slot: 37
+	public override bool OnBPressed()
+	{
+		// Ghidra: bool AssignWorkerUI__OnBPressed(AssignWorkerUI_o *this, MethodInfo *method)
+		InputMgr_o *__this_00;
+		code *pcVar1;
+		undefined uVar2;
+
+		if (DAT_183442501 == '\0') {
+			FUN_1802b54c0(&InputMgr_TypeInfo);
+			DAT_183442501 = '\x01';
+		}
+		AssignWorkerUI__OnCloseClicked(this);
+		__this_00 = InputMgr_TypeInfo->static_fields->I;
+		if (__this_00 != (InputMgr_o *)0x0) {
+			InputMgr__ConsumeInputB(__this_00);
+			return true;
+		}
+		FUN_1802b5710();
+		pcVar1 = (code *)swi(3);
+		uVar2 = (*pcVar1)();
+		return (bool)uVar2;
+	}
+
+	// RVA: 0x4DF0A0 Offset: 0x4DE4A0 VA: 0x1804DF0A0
+	private void OnAltClicked()
+	{
+		// Ghidra: void AssignWorkerUI__OnAltClicked(AssignWorkerUI_o *this, MethodInfo *method)
+		int32_t rt;
+		BuildingObj_o *pBVar1;
+		BuildingInst_o *pBVar2;
+		BaseMgr_o *__this_00;
+		code *pcVar3;
+		bool bVar4;
+
+		if (DAT_183442502 == '\0') {
+			FUN_1802b54c0(&BaseMgr_TypeInfo);
+			FUN_1802b54c0(&BuildingUtl_TypeInfo);
+			DAT_183442502 = '\x01';
+		}
+		pBVar1 = this->TgtBuilding;
+		if ((pBVar1 != (BuildingObj_o *)0x0) && (pBVar2 = pBVar1->Inst, pBVar2 != (BuildingInst_o *)0x0)) {
+			rt = pBVar2->Type;
+			bVar4 = BuildingUtl__CanAim(rt);
+			if (!bVar4) {
+				return;
+			}
+			__this_00 = BaseMgr_TypeInfo->static_fields->I;
+			if (__this_00 != (BaseMgr_o *)0x0) {
+				BaseMgr__SetState(__this_00,0x11,false);
+				return;
+			}
+		}
+		FUN_1802b5710();
+		pcVar3 = (code *)swi(3);
+		(*pcVar3)();
+		return;
+	}
+
+	// RVA: 0x4DF600 Offset: 0x4DEA00 VA: 0x1804DF600
+	private void OnResolutionChanged()
+	{
+		// Ghidra: void AssignWorkerUI__OnResolutionChanged(AssignWorkerUI_o *this, MethodInfo *method)
+		float fVar1;
+		float fVar2;
+		UnityEngine_UI_GridLayoutGroup_o *pUVar3;
+		CoolSelectableWrapper_o *pCVar4;
+		UnityEngine_RectOffset_o *pUVar5;
+		code *pcVar6;
+		UnityEngine_Vector2_o value;
+		float fVar7;
+		int32_t iVar8;
+		int32_t iVar9;
+		UnityEngine_RectTransform_o *__this_00;
+		UnityEngine_Rect_o *pUVar10;
+		double dVar11;
+		UnityEngine_Rect_o aUStack_28 [2];
+
+		if (DAT_183442503 == '\0') {
+			FUN_1802b54c0(&Method_UnityEngine_Component_GetComponent<RectTransform>__);
+			FUN_1802b54c0(&PlayerPrefsMgr_TypeInfo);
+			DAT_183442503 = '\x01';
+		}
+		pUVar3 = this->SelectionGrid;
+		if (pUVar3 != (UnityEngine_UI_GridLayoutGroup_o *)0x0) {
+			value.y = PlayerPrefsMgr_TypeInfo->static_fields->sSmallestPixelScale * 108.0 + 2.0 + 8.0;
+			value.x = PlayerPrefsMgr_TypeInfo->static_fields->sSmallestPixelScale * 100.0 + 8.0;
+			UnityEngine_UI_GridLayoutGroup__set_cellSize(pUVar3,value);
+			pCVar4 = this->WrapperSelectionGrid;
+			if (pCVar4 != (CoolSelectableWrapper_o *)0x0) {
+				__this_00 = (UnityEngine_RectTransform_o *)UnityEngine_Component__GetComponent<object> ((UnityEngine_Component_o *)pCVar4,(MethodInfo_8B6A30 *)Method_UnityEngine_Component_GetComponent<RectTransform>__);
+				if (__this_00 != (UnityEngine_RectTransform_o *)0x0) {
+					pUVar10 = UnityEngine_RectTransform__get_rect(aUStack_28,__this_00);
+					fVar7 = pUVar10->m_Width;
+					pUVar3 = this->SelectionGrid;
+					if ((pUVar3 != (UnityEngine_UI_GridLayoutGroup_o *)0x0) && (pUVar5 = pUVar3->super.m_Padding, pUVar5 != (UnityEngine_RectOffset_o *)0x0)) {
+						iVar8 = UnityEngine_RectOffset__get_left(pUVar5);
+						pUVar3 = this->SelectionGrid;
+						if ((pUVar3 != (UnityEngine_UI_GridLayoutGroup_o *)0x0) && (pUVar5 = pUVar3->super.m_Padding, pUVar5 != (UnityEngine_RectOffset_o *)0x0)) {
+							iVar9 = UnityEngine_RectOffset__get_right(pUVar5);
+							pCVar4 = this->WrapperSelectionGrid;
+							if ((pCVar4 != (CoolSelectableWrapper_o *)0x0) && (pUVar3 = this->SelectionGrid,pUVar3 != (UnityEngine_UI_GridLayoutGroup_o *)0x0)) {
+								fVar1 = (float)pUVar3->m_Constraint;
+								fVar2 = pUVar3->m_Spacing.x;
+								if (DAT_183441c97 == '\0') {
+									FUN_1802b54c0(&System_Math_TypeInfo);
+									DAT_183441c97 = '\x01';
+								}
+								dVar11 = (double)FUN_18034a680((double)(((fVar7 - (float)iVar8) - (float)iVar9) / (fVar1 + fVar2)));
+								pCVar4->GridSize.m_X = (int)dVar11;
+								return;
+							}
+						}
+					}
+				}
+			}
+		}
+		FUN_1802b5710();
+		pcVar6 = (code *)swi(3);
+		(*pcVar6)();
+		return;
+	}
+
+	// RVA: 0x4DF840 Offset: 0x4DEC40 VA: 0x1804DF840
+	private void OnWarRoomCollectClicked()
+	{
+		// Ghidra: void AssignWorkerUI__OnWarRoomCollectClicked(AssignWorkerUI_o *this, MethodInfo *method)
+		uint uVar1;
+		int iVar2;
+		InfoDB_o *pIVar3;
+		MetaSaveData_o *pMVar4;
+		LevelInfo_array *pLVar5;
+		LevelInfo_o *__this_00;
+		UnityEngine_UI_Image_o *__this_01;
+		BuildingObj_o *pBVar6;
+		BuildingInst_o *pBVar7;
+		code *pcVar8;
+		int32_t iVar9;
+		Cost_o *__this_02;
+
+		if (DAT_183442504 == '\0') {
+			FUN_1802b54c0(&InfoDB_TypeInfo);
+			FUN_1802b54c0(&MetaSaveData_TypeInfo);
+			DAT_183442504 = '\x01';
+		}
+		pIVar3 = InfoDB_TypeInfo->static_fields->I;
+		if (((pIVar3 != (InfoDB_o *)0x0) && (pMVar4 = MetaSaveData_TypeInfo->static_fields->I, pMVar4 != (MetaSaveData_o *)0x0)) && (pLVar5 = pIVar3->Levels, pLVar5 != (LevelInfo_array *)0x0)) {
+			uVar1 = pMVar4->WarRoomLevel;
+			if (*(uint *)&pLVar5->max_length <= uVar1) {
+				FUN_1802b5700();
+				pcVar8 = (code *)swi(3);
+				(*pcVar8)();
+				return;
+			}
+			__this_00 = pLVar5->m_Items[(int)uVar1];
+			if ((__this_00 != (LevelInfo_o *)0x0) && (__this_01 = this->ImgWarRoomLvl, __this_01 != (UnityEngine_UI_Image_o *)0x0)) {
+				UnityEngine_UI_Image__set_sprite(__this_01,__this_00->SprIcon);
+				pBVar6 = this->TgtBuilding;
+				if ((pBVar6 != (BuildingObj_o *)0x0) && (pBVar7 = pBVar6->Inst, pBVar7 != (BuildingInst_o *)0x0)) {
+					iVar2 = pBVar7->CurTaskSecs;
+					iVar9 = BuildingInst__GetTaskTgtSecs(((this->TgtBuilding)->fields).Inst);
+					if (iVar2 < iVar9) {
+						return;
+					}
+					pBVar6 = this->TgtBuilding;
+					if (((pBVar6 != (BuildingObj_o *)0x0) && (pBVar7 = pBVar6->Inst, pBVar7 != (BuildingInst_o *)0x0)) && (__this_02 = LevelInfo__GetWarRoomReward(__this_00,pBVar7->WorkerChar),__this_02 != (Cost_o *)0x0)) {
+						Cost__Refund(__this_02);
+						pBVar6 = this->TgtBuilding;
+						if ((pBVar6 != (BuildingObj_o *)0x0) && (pBVar7 = pBVar6->Inst, pBVar7 != (BuildingInst_o *)0x0)) {
+							BuildingInst__RemoveWorker(pBVar7);
+							AssignWorkerUI__SetPage(this,0);
+							return;
+						}
+					}
+				}
+			}
+		}
+		FUN_1802b5710();
+		pcVar8 = (code *)swi(3);
+		(*pcVar8)();
+		return;
+	}
+
+	// RVA: 0x4DF3E0 Offset: 0x4DE7E0 VA: 0x1804DF3E0
+	private void OnRerollClicked()
+	{
+		// Ghidra: void AssignWorkerUI__OnRerollClicked(AssignWorkerUI_o *this, MethodInfo *method)
+		int32_t *piVar1;
+		int iVar2;
+		int32_t length;
+		Cost_o *pCVar3;
+		System_Collections_Generic_List_HarvestUpgradeInst__o *pSVar4;
+		DialogUI_o *__this_00;
+		code *pcVar5;
+		bool bVar6;
+		CharMetaInst_o *pCVar7;
+		int64_t iVar8;
+		int index;
+
+		if (DAT_183442505 == '\0') {
+			FUN_1802b54c0(&DialogUI_TypeInfo);
+			FUN_1802b54c0(&Method_System_Collections_Generic_List<HarvestUpgradeInst>_Clear__);
+			FUN_1802b54c0(&Method_System_Collections_Generic_List<HarvestUpgradeInst>_get_Count__);
+			FUN_1802b54c0(&Method_System_Collections_Generic_List<HarvestUpgradeInst>_get_Item__);
+			FUN_1802b54c0(&StringLiteral_11587/*"total"*/);
+			FUN_1802b54c0(&StringLiteral_2347/*"num"*/);
+			DAT_183442505 = '\x01';
+		}
+		pCVar3 = this->_harvestRerollCost;
+		if (pCVar3 != (Cost_o *)0x0) {
+			bVar6 = Cost__CanAfford(pCVar3);
+			if (bVar6) {
+				pCVar3 = this->_harvestRerollCost;
+				if (pCVar3 != (Cost_o *)0x0) {
+					Cost__Spend(pCVar3);
+					pCVar7 = this->PendingSelectedChar;
+					index = 0;
+					this->_numUpgradesToReroll = 0;
+					if (pCVar7 != (CharMetaInst_o *)0x0) {
+						while (pSVar4 = pCVar7->HarvestUpgrades,pSVar4 != (System_Collections_Generic_List_HarvestUpgradeInst__o *)0x0) {
+							iVar2 = this->_numUpgradesToReroll;
+							pCVar7 = this->PendingSelectedChar;
+							if (pSVar4->_size <= index) {
+								this->_totalUpgradesToReroll = iVar2;
+								if ((pCVar7 != (CharMetaInst_o *)0x0) && (pSVar4 = pCVar7->HarvestUpgrades,pSVar4 != (System_Collections_Generic_List_HarvestUpgradeInst__o *)0x0)) {
+									length = pSVar4->_size;
+									piVar1 = &pSVar4->_version;
+									*piVar1 = *piVar1 + 1;
+									pSVar4->_size = 0;
+									if (0 < length) {
+										System_Array__Clear((System_Array_o *)pSVar4->_items,0,length);
+									}
+									I2_Loc_LocUtl__SetParameterValue(this->ParamsRerollsRemaining,"num",(this->_totalUpgradesToReroll - this->_numUpgradesToReroll) + 1);
+									I2_Loc_LocUtl__SetParameterValue(this->ParamsRerollsRemaining,"total",this->_totalUpgradesToReroll);
+									pCVar7 = this->PendingSelectedChar;
+									if (pCVar7 != (CharMetaInst_o *)0x0) {
+										piVar1 = &pCVar7->NumTimesRerolled;
+										*piVar1 = *piVar1 + 1;
+										AssignWorkerUI__SetRerollingActive(this,true);
+										return;
+									}
+								}
+								break;
+							}
+							if (((pCVar7 == (CharMetaInst_o *)0x0) || (pSVar4 = pCVar7->HarvestUpgrades,pSVar4 == (System_Collections_Generic_List_HarvestUpgradeInst__o *)0x0)) || (iVar8 = System_Collections_Generic_List<long>__get_Item__ICF2((System_Collections_Generic_List_long__o *)pSVar4,index,(MethodInfo_1370710 *)Method_System_Collections_Generic_List<HarvestUpgradeInst>_get_Item__), iVar8 == 0)) break;
+							index = index + 1;
+							this->_numUpgradesToReroll = *(int *)(iVar8 + 0x14) + iVar2;
+							pCVar7 = this->PendingSelectedChar;
+							if (pCVar7 == (CharMetaInst_o *)0x0) break;
+						}
+					}
+				}
+			}
+			else {
+				__this_00 = DialogUI_TypeInfo->static_fields->I;
+				if (__this_00 != (DialogUI_o *)0x0) {
+					DialogUI__ShowCantAffordCost(__this_00,this->_harvestRerollCost);
+					return;
+				}
+			}
+		}
+		FUN_1802b5710();
+		pcVar5 = (code *)swi(3);
+		(*pcVar5)();
+		return;
+	}
+
+	// RVA: 0x4DFB30 Offset: 0x4DEF30 VA: 0x1804DFB30
+	public void SelectHarvestUpgrade(HarvestUpgradeType ht)
+	{
+		// Ghidra: void AssignWorkerUI__SelectHarvestUpgrade(AssignWorkerUI_o *this, int32_t ht, MethodInfo *method)
+		CharMetaInst_o *__this_00;
+		code *pcVar1;
+		int iVar2;
+
+		if (DAT_183442506 == '\0') {
+			FUN_1802b54c0(&StringLiteral_2347/*"num"*/);
+			DAT_183442506 = '\x01';
+		}
+		__this_00 = this->PendingSelectedChar;
+		if (__this_00 != (CharMetaInst_o *)0x0) {
+			CharMetaInst__AddHarvestUpgrade(__this_00,ht);
+			iVar2 = this->_numUpgradesToReroll + -1;
+			this->_numUpgradesToReroll = iVar2;
+			if (iVar2 < 1) {
+				AssignWorkerUI__SetRerollingActive(this,false);
+				return;
+			}
+			I2_Loc_LocUtl__SetParameterValue(this->ParamsRerollsRemaining,"num",(this->_totalUpgradesToReroll - iVar2) + 1);
+			AssignWorkerUI__SetRerollingActive(this,true);
+			return;
+		}
+		FUN_1802b5710();
+		pcVar1 = (code *)swi(3);
+		(*pcVar1)();
+		return;
+	}
+
+	// RVA: 0x4E14F0 Offset: 0x4E08F0 VA: 0x1804E14F0
+	public void .ctor()
+	{
+		// Ghidra: void AssignWorkerUI___ctor(AssignWorkerUI_o *this, MethodInfo *method)
+		System_Collections_Generic_List_int__o *__this_00;
+
+		if (DAT_183442507 == '\0') {
+			FUN_1802b54c0(&Method_System_Collections_Generic_List<HarvestUpgradeType>__ctor__);
+			FUN_1802b54c0(&System_Collections_Generic_List<HarvestUpgradeType>_TypeInfo);
+			FUN_1802b54c0(&OverlayUI_TypeInfo);
+			DAT_183442507 = '\x01';
+		}
+		__this_00 = (System_Collections_Generic_List_int__o *)thunk_FUN_1802f0450(System_Collections_Generic_List<HarvestUpgradeType>_TypeInfo);
+		System_Collections_Generic_List<int>___ctor__ICF2(__this_00,(MethodInfo_1351510 *)Method_System_Collections_Generic_List<HarvestUpgradeType>__ctor__);
+		this->_availHarvestUpgs = (System_Collections_Generic_List_HarvestUpgradeType__o *)__this_00;
+		thunk_FUN_180331db0(&this->_availHarvestUpgs);
+		OverlayUI___ctor((OverlayUI_o *)this);
+		return;
+	}
+}

@@ -1,0 +1,40 @@
+{
+  "m_Name": "IntelligenceStatue",
+  "_meta": {
+    "path_id": 25002,
+    "file": "sharedassets1.assets",
+    "assembly": "Assembly-CSharp",
+    "namespace": "",
+    "class": "BuildingInfo",
+    "odin_bytes": 160,
+    "odin_consumed": 160
+  },
+  "odin": {
+    "InnerGrid": {
+      "$type": "System.Boolean[,], mscorlib",
+      "$id": 0,
+      "$items": [
+        [
+          {
+            "ranks": "5|3"
+          },
+          false,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true
+        ]
+      ]
+    }
+  }
+}

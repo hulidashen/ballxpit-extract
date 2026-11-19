@@ -1,0 +1,3 @@
+﻿_path_id,_file,m_Name,active,enabled,focusDistance,aperture,focalLength,kernelSize,_odin
+627,resources.assets,DepthOfField,0,"{""overrideState"": 1, ""value"": 1}","{""overrideState"": 1, ""value"": 15.0}","{""overrideState"": 1, ""value"": 0.8999999761581421}","{""overrideState"": 1, ""value"": 49.0}","{""overrideState"": 0, ""value"": 1}",
+628,resources.assets,DepthOfField,0,"{""overrideState"": 1, ""value"": 1}","{""overrideState"": 1, ""value"": 15.0}","{""overrideState"": 1, ""value"": 0.8999999761581421}","{""overrideState"": 1, ""value"": 49.0}","{""overrideState"": 0, ""value"": 1}",

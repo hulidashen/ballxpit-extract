@@ -1,0 +1,126 @@
+﻿name,path_id,file,InnerGrid
+Abbey,24877,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""3|3""}, false, false, true, true, true, true, true, true, false]]}"
+AdventurersGuild,24878,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""5|3""}, true, false, false, true, true, true, true, true, false, true, true, true, true, false, false]]}"
+Aerodrome,24960,sharedassets1.assets,
+Alchemist,24994,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""3|2""}, true, false, true, true, true, false]]}"
+AlleysIdol,24897,sharedassets1.assets,
+AnimalDoctor,24879,sharedassets1.assets,
+AntiqueShop,24880,sharedassets1.assets,
+ArcheryRange,24995,sharedassets1.assets,
+BabyWorkerCross,25009,sharedassets1.assets,
+BabyWorkerX,25010,sharedassets1.assets,
+BagMaker,24881,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""4|3""}, true, true, false, true, false, false, true, true, true, true, true, true]]}"
+Bank,24882,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""4|2""}, false, true, true, true, true, true, false, true]]}"
+Barracks,24988,sharedassets1.assets,
+BattlefieldIdol,24952,sharedassets1.assets,
+BeastMaster,24965,sharedassets1.assets,
+Boulder,24920,sharedassets1.assets,
+BrickHouse,24931,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""3|3""}, false, true, false, true, true, true, false, true, false]]}"
+Campground,24932,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""2|2""}, true, false, true, true]]}"
+CandleMaker,24883,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""3|2""}, true, false, true, true, true, true]]}"
+CaptainQuarters,24933,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""2|3""}, true, true, false, true, true, true]]}"
+Carpenter,24884,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""4|3""}, true, true, false, true, true, false, true, true, true, true, true, true]]}"
+Casino,24885,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""4|2""}, true, true, true, true, true, false, true, false]]}"
+CastleIdol,24898,sharedassets1.assets,
+ChiseledDwelling,24899,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""3|2""}, true, true, true, true, true, false]]}"
+Clinic,24989,sharedassets1.assets,
+Cobbler,24926,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""2|4""}, false, false, false, true, true, true, true, true]]}"
+Consulate,24990,sharedassets1.assets,
+CopperCottage,24900,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""2|2""}, true, true, true, false]]}"
+CozyHome,24934,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""3|2""}, true, false, true, true, true, false]]}"
+CrystalCavern,24901,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""3|3""}, true, true, true, true, true, true, true, true, true]]}"
+CrystalMonolith,24902,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""3|3""}, true, true, true, true, true, true, true, true, true]]}"
+DenseWheat,24921,sharedassets1.assets,
+DesertIdol,24953,sharedassets1.assets,
+DexterityStatue,25000,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""3|4""}, false, true, true, true, false, true, true, true, true, true, true, false]]}"
+DiplomacyHall,24996,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""4|2""}, true, false, true, true, true, true, true, false]]}"
+DisheveledStudio,24903,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""3|3""}, false, true, false, true, true, true, false, true, false]]}"
+EnduranceStatue,25001,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""4|4""}, true, true, true, true, true, true, false, false, true, true, false, false, true, true, false, false]]}"
+EvolutionChamber,24886,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""5|3""}, true, false, false, true, true, true, true, true, false, true, true, true, true, false, false]]}"
+Exorcist,24887,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""3|3""}, false, true, false, true, true, true, false, true, false]]}"
+FalconryHut,24935,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""4|2""}, true, true, true, true, true, false, true, false]]}"
+Farm,25011,sharedassets1.assets,
+Fertilizer,24917,sharedassets1.assets,
+FissionChamber,24904,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""4|3""}, true, true, true, true, true, true, true, true, false, true, true, false]]}"
+FloatingFortress,24905,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""5|3""}, false, true, false, true, true, false, true, true, true, false, true, false, false, true, false]]}"
+FloatingFortress2,24906,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""4|3""}, false, false, true, true, false, true, true, true, true, true, true, true]]}"
+FloatingFortress3,24907,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""4|3""}, false, true, false, true, true, true, false, true, false, false, true, false]]}"
+FloatingFortress4,24908,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""2|4""}, true, true, true, true, false, true, false, true]]}"
+Forest,24922,sharedassets1.assets,
+Furnace,24909,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""3|4""}, true, true, true, false, true, true, true, false, true, true, true, true]]}"
+GamblersDen,24888,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""3|2""}, true, true, true, true, true, false]]}"
+GatherersHut,25012,sharedassets1.assets,
+Gemsmith,24889,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""3|4""}, true, true, true, false, false, true, true, true, false, true, true, true]]}"
+GlassHouse,24910,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""3|3""}, false, true, false, true, true, true, false, true, false]]}"
+GoldMine,25013,sharedassets1.assets,
+Granary,25006,sharedassets1.assets,
+GrandTree,24923,sharedassets1.assets,
+GraniteSlab,24924,sharedassets1.assets,
+GraveyardIdol,24954,sharedassets1.assets,
+GuardHouse,24911,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""2|2""}, true, false, true, true]]}"
+GuildHall,24927,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""3|3""}, false, true, false, true, true, true, false, true, false]]}"
+Gunsmith,24991,sharedassets1.assets,
+Hatchery,24966,sharedassets1.assets,
+HauntedHouse,24936,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""2|2""}, true, false, true, true]]}"
+HeavenIdol,24955,sharedassets1.assets,
+HellIdol,24956,sharedassets1.assets,
+HiddenTemple,24937,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""3|3""}, true, true, true, true, true, false, true, true, true]]}"
+Home,24961,sharedassets1.assets,
+Hovel,24938,sharedassets1.assets,
+IdleFarm,25014,sharedassets1.assets,
+IdleLauncher,25015,sharedassets1.assets,
+IdleLumberyard,25016,sharedassets1.assets,
+IdleManagement,24928,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""4|3""}, true, true, true, true, true, true, true, true, false, true, true, false]]}"
+IdleStoneMine,25017,sharedassets1.assets,
+IntelligenceStatue,25002,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""5|3""}, false, true, true, true, true, false, true, true, false, true, true, false, false, true, true]]}"
+Jeweler,24890,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""2|3""}, true, true, true, true, true, false]]}"
+Lab,24939,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""3|3""}, false, true, false, false, true, true, true, true, false]]}"
+LeadershipStatue,25003,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""3|4""}, true, true, true, false, true, true, true, true, true, true, true, false]]}"
+LogCabin,24940,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""3|3""}, false, true, false, true, true, true, false, true, false]]}"
+Lumberyard,25018,sharedassets1.assets,
+MagnetFactory,24891,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""3|2""}, true, true, false, true, true, true]]}"
+Mansion,24941,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""5|3""}, true, false, false, true, true, false, true, true, true, true, true, false, true, false, false]]}"
+Market,24962,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""3|2""}, true, true, true, false, true, true]]}"
+Masseuse,24963,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""3|3""}, false, true, true, true, true, false, false, true, true]]}"
+MatchMaker,24892,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""3|3""}, true, true, false, false, true, true, true, true, false]]}"
+Mausoleum,24942,sharedassets1.assets,
+MeditationTent,24893,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""4|3""}, true, true, false, true, true, true, true, true, true, true, true, false]]}"
+MilitaryAcademy,24997,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""3|2""}, true, true, true, false, true, true]]}"
+Monastery,24943,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""3|4""}, false, true, false, false, true, true, true, true, false, true, false, false]]}"
+MoonIdol,24957,sharedassets1.assets,
+Necromancer,24894,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""3|3""}, false, true, false, true, true, true, false, true, false]]}"
+PartyHouse,24944,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""2|3""}, true, true, false, true, true, true]]}"
+PetLab,24967,sharedassets1.assets,
+Refinery,24929,sharedassets1.assets,
+RelicCollector,24895,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""4|3""}, true, true, true, true, true, false, true, true, false, true, true, true]]}"
+RocketSilo,24964,sharedassets1.assets,
+RockyHill,24945,sharedassets1.assets,
+SavannaIdol,24958,sharedassets1.assets,
+Schoolhouse,24992,sharedassets1.assets,
+SewersIdol,24912,sharedassets1.assets,
+SheriffOffice,24946,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""2|2""}, true, true, true, false]]}"
+Shoemaker,24993,sharedassets1.assets,
+ShroomIdol,24959,sharedassets1.assets,
+SingleFamilyHome,24947,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""2|2""}, false, true, true, true]]}"
+SoupKitchen,24913,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""3|3""}, false, true, false, true, true, true, false, true, false]]}"
+SpeedStatue,25004,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""4|3""}, true, true, true, true, true, true, true, true, false, true, true, false]]}"
+SpireIdol,24914,sharedassets1.assets,
+StaffsQuarters,24915,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""3|2""}, false, false, false, false, false, false]]}"
+StoneDomain,24948,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""4|3""}, true, true, true, false, true, false, false, true, false, true, true, true]]}"
+StoneMine,25019,sharedassets1.assets,
+StonePile,24918,sharedassets1.assets,
+StoneRoad,24968,sharedassets1.assets,
+StoneStorage,25007,sharedassets1.assets,
+StrengthStatue,25005,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""4|3""}, true, true, false, true, true, true, true, true, true, true, true, false]]}"
+TreeFertilizer,24919,sharedassets1.assets,
+University,24998,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""4|2""}, true, false, true, true, true, true, true, false]]}"
+UnstableTower,24949,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""3|3""}, false, true, false, true, true, true, false, true, false]]}"
+UnwalledGarden,24916,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""3|3""}, false, true, false, true, true, true, false, true, false]]}"
+VeteranHut,24950,sharedassets1.assets,
+Villa,24951,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""3|2""}, true, true, false, true, true, true]]}"
+WarRoom,25020,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""3|4""}, false, true, true, true, true, true, true, false, false, true, true, true]]}"
+WatchTower,24930,sharedassets1.assets,
+WheatField,24925,sharedassets1.assets,
+Wheelwright,24999,sharedassets1.assets,
+WishingWell,24896,sharedassets1.assets,"{""$type"": ""System.Boolean[,], mscorlib"", ""$id"": 0, ""$items"": [[{""ranks"": ""1|1""}, true]]}"
+WoodShed,25008,sharedassets1.assets,

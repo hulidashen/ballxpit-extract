@@ -1,0 +1,406 @@
+{
+  "m_Name": "Heavy",
+  "_meta": {
+    "path_id": 25436,
+    "file": "sharedassets1.assets",
+    "assembly": "Assembly-CSharp",
+    "namespace": "",
+    "class": "HeroInfo",
+    "odin_bytes": 5378,
+    "odin_consumed": 5378
+  },
+  "odin": {
+    "MergeComponents": {
+      "$type": "UpgradeInfo[][], Assembly-CSharp",
+      "$id": 0,
+      "$items": [
+        []
+      ]
+    },
+    "Properties": {
+      "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+      "$id": 1,
+      "comparer": {
+        "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+        "$id": 2,
+        "$items": [
+          []
+        ]
+      },
+      "$items": [
+        [
+          {
+            "$k": 36,
+            "$v": 200,
+            "$k_name": "kDamageMultiplier"
+          },
+          {
+            "$k": 31,
+            "$v": 40,
+            "$k_name": "kReduceSpeedPct"
+          }
+        ]
+      ]
+    },
+    "PropertiesByLvl": {
+      "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]][], mscorlib",
+      "$id": 3,
+      "$items": [
+        [
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 4,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 5,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 36,
+                  "$v": 200,
+                  "$k_name": "kDamageMultiplier"
+                },
+                {
+                  "$k": 31,
+                  "$v": 40,
+                  "$k_name": "kReduceSpeedPct"
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 6,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 5,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 36,
+                  "$v": 200,
+                  "$k_name": "kDamageMultiplier"
+                },
+                {
+                  "$k": 31,
+                  "$v": 40,
+                  "$k_name": "kReduceSpeedPct"
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 7,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 5,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 36,
+                  "$v": 200,
+                  "$k_name": "kDamageMultiplier"
+                },
+                {
+                  "$k": 31,
+                  "$v": 30,
+                  "$k_name": "kReduceSpeedPct"
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 8,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 5,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 36,
+                  "$v": 200,
+                  "$k_name": "kDamageMultiplier"
+                },
+                {
+                  "$k": 31,
+                  "$v": 30,
+                  "$k_name": "kReduceSpeedPct"
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 9,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 5,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 36,
+                  "$v": 200,
+                  "$k_name": "kDamageMultiplier"
+                },
+                {
+                  "$k": 31,
+                  "$v": 20,
+                  "$k_name": "kReduceSpeedPct"
+                }
+              ]
+            ]
+          }
+        ]
+      ]
+    },
+    "Tiers": {
+      "$type": "UpgradeTier[], Assembly-CSharp",
+      "$id": 10,
+      "$items": [
+        [
+          {
+            "$type": "UpgradeTier, Assembly-CSharp",
+            "$id": 11,
+            "NewProperties": {
+              "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[UpgradeChange, Assembly-CSharp]], mscorlib",
+              "$id": 12,
+              "comparer": {
+                "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+                "$id": 13,
+                "$items": [
+                  []
+                ]
+              },
+              "$items": [
+                []
+              ]
+            }
+          },
+          {
+            "$type": "UpgradeTier, Assembly-CSharp",
+            "$id": 14,
+            "NewProperties": {
+              "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[UpgradeChange, Assembly-CSharp]], mscorlib",
+              "$id": 15,
+              "comparer": {
+                "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+                "$id": 13,
+                "$items": [
+                  []
+                ]
+              },
+              "$items": [
+                [
+                  {
+                    "$k": 31,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": -10,
+                      "Type": 0
+                    },
+                    "$k_name": "kReduceSpeedPct"
+                  }
+                ]
+              ]
+            }
+          },
+          {
+            "$type": "UpgradeTier, Assembly-CSharp",
+            "$id": 16,
+            "NewProperties": {
+              "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[UpgradeChange, Assembly-CSharp]], mscorlib",
+              "$id": 17,
+              "comparer": {
+                "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+                "$id": 13,
+                "$items": [
+                  []
+                ]
+              },
+              "$items": [
+                []
+              ]
+            }
+          },
+          {
+            "$type": "UpgradeTier, Assembly-CSharp",
+            "$id": 18,
+            "NewProperties": {
+              "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[UpgradeChange, Assembly-CSharp]], mscorlib",
+              "$id": 19,
+              "comparer": {
+                "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+                "$id": 13,
+                "$items": [
+                  []
+                ]
+              },
+              "$items": [
+                [
+                  {
+                    "$k": 31,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": -10,
+                      "Type": 0
+                    },
+                    "$k_name": "kReduceSpeedPct"
+                  }
+                ]
+              ]
+            }
+          }
+        ]
+      ]
+    },
+    "DefaultMatColors": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[HDRColor, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]][], mscorlib",
+      "$id": 20,
+      "$items": [
+        [
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[HDRColor, Assembly-CSharp]], mscorlib",
+            "$id": 21,
+            "comparer": {
+              "$type": "System.Collections.Generic.GenericEqualityComparer`1[[System.String, mscorlib]], mscorlib",
+              "$id": 22
+            },
+            "$items": [
+              []
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[HDRColor, Assembly-CSharp]], mscorlib",
+            "$id": 23,
+            "comparer": {
+              "$type": "System.Collections.Generic.GenericEqualityComparer`1[[System.String, mscorlib]], mscorlib",
+              "$id": 22
+            },
+            "$items": [
+              [
+                {
+                  "$k": "_Color",
+                  "$v": {
+                    "$type": "HDRColor, Assembly-CSharp",
+                    "BaseColor": {
+                      "$type": "UnityEngine.Color, UnityEngine.CoreModule",
+                      "$items": [
+                        0.9215686321258545,
+                        0.3803921639919281,
+                        1.0,
+                        0.0
+                      ]
+                    },
+                    "Intensity": 0.0
+                  }
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[HDRColor, Assembly-CSharp]], mscorlib",
+            "$id": 24,
+            "comparer": {
+              "$type": "System.Collections.Generic.GenericEqualityComparer`1[[System.String, mscorlib]], mscorlib",
+              "$id": 22
+            },
+            "$items": [
+              [
+                {
+                  "$k": "_Color3",
+                  "$v": {
+                    "$type": "HDRColor, Assembly-CSharp",
+                    "BaseColor": {
+                      "$type": "UnityEngine.Color, UnityEngine.CoreModule",
+                      "$items": [
+                        0.929411768913269,
+                        0.9333333373069763,
+                        0.8156862854957581,
+                        1.0
+                      ]
+                    },
+                    "Intensity": 0.0
+                  }
+                },
+                {
+                  "$k": "_Color5",
+                  "$v": {
+                    "$type": "HDRColor, Assembly-CSharp",
+                    "BaseColor": {
+                      "$type": "UnityEngine.Color, UnityEngine.CoreModule",
+                      "$items": [
+                        1.0,
+                        0.6666666865348816,
+                        0.8901960849761963,
+                        0.9647058844566345
+                      ]
+                    },
+                    "Intensity": 0.0
+                  }
+                }
+              ]
+            ]
+          }
+        ]
+      ]
+    },
+    "DefaultMatTextures": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[UnityEngine.Texture2D, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]][], mscorlib",
+      "$id": 25,
+      "$items": [
+        [
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[UnityEngine.Texture2D, UnityEngine.CoreModule]], mscorlib",
+            "$id": 26,
+            "comparer": {
+              "$type": "System.Collections.Generic.GenericEqualityComparer`1[[System.String, mscorlib]], mscorlib",
+              "$id": 22
+            },
+            "$items": [
+              [
+                {
+                  "$k": "_TextureSample0",
+                  "$v": {
+                    "_ref_idx": 0,
+                    "_name": "IronColorRamp",
+                    "_file": "sharedassets1.assets",
+                    "_pid": 998
+                  }
+                }
+              ]
+            ]
+          }
+        ]
+      ]
+    },
+    "DefaultTrailTextures": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[UnityEngine.Texture2D, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]][], mscorlib",
+      "$id": 27,
+      "$items": [
+        []
+      ]
+    }
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "m_Name": "Castle",
+  "_meta": {
+    "path_id": 25500,
+    "file": "sharedassets1.assets",
+    "assembly": "Assembly-CSharp",
+    "namespace": "",
+    "class": "LevelInfo",
+    "odin_bytes": 2027,
+    "odin_consumed": 2027
+  },
+  "odin": {
+    "Assets": {
+      "$type": "LevelAssetSet, Assembly-CSharp",
+      "$id": 0,
+      "LabelAll": null,
+      "RefOuterTiles": {
+        "$type": "UnityEngine.AddressableAssets.AssetReferenceGameObject, Unity.Addressables",
+        "$id": 1,
+        "m_AssetGUID": "c740a8450e32cfc48a9cc15b14192a5a",
+        "m_SubObjectName": null,
+        "m_SubObjectType": null,
+        "m_SubObjectGUID": "",
+        "m_EditorAssetChanged": true
+      },
+      "LabelGridPieceObjs": {
+        "$type": "UnityEngine.AddressableAssets.AssetLabelReference, Unity.Addressables",
+        "$id": 2,
+        "m_LabelString": "level_castle_gridpieceobj"
+      },
+      "LabelMeshControllers": {
+        "$type": "UnityEngine.AddressableAssets.AssetLabelReference, Unity.Addressables",
+        "$id": 3,
+        "m_LabelString": "level_castle_enemymeshcontroller"
+      },
+      "RefExtraObjs": null,
+      "RefTexEnemies": {
+        "$type": "UnityEngine.AddressableAssets.AssetReferenceTexture, Unity.Addressables",
+        "$id": 4,
+        "m_AssetGUID": "9e5b2f3975a829e488cfe62884ec7f4d",
+        "m_SubObjectName": null,
+        "m_SubObjectType": null,
+        "m_SubObjectGUID": "",
+        "m_EditorAssetChanged": true
+      },
+      "RefParticles": null
+    },
+    "ChantPatterns": {
+      "$type": "System.Boolean[,], mscorlib",
+      "$id": 5,
+      "$items": [
+        [
+          {
+            "ranks": "8|2"
+          },
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "ChantPatterns2": {
+      "$type": "System.Boolean[,], mscorlib",
+      "$id": 6,
+      "$items": [
+        [
+          {
+            "ranks": "8|2"
+          },
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "ChantPatterns3": {
+      "$type": "System.Boolean[,], mscorlib",
+      "$id": 7,
+      "$items": [
+        [
+          {
+            "ranks": "8|2"
+          },
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "ChantPatternsBoss": {
+      "$type": "System.Boolean[,], mscorlib",
+      "$id": 8,
+      "$items": [
+        [
+          {
+            "ranks": "8|2"
+          },
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true,
+          false,
+          false
+        ]
+      ]
+    }
+  }
+}

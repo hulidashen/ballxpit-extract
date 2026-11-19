@@ -1,0 +1,225 @@
+{
+  "m_Name": "Shroom",
+  "_meta": {
+    "path_id": 25508,
+    "file": "sharedassets1.assets",
+    "assembly": "Assembly-CSharp",
+    "namespace": "",
+    "class": "LevelInfo",
+    "odin_bytes": 2226,
+    "odin_consumed": 2226
+  },
+  "odin": {
+    "Assets": {
+      "$type": "LevelAssetSet, Assembly-CSharp",
+      "$id": 0,
+      "LabelAll": {
+        "$type": "UnityEngine.AddressableAssets.AssetLabelReference, Unity.Addressables",
+        "$id": 1,
+        "m_LabelString": "level_shroom"
+      },
+      "RefOuterTiles": {
+        "$type": "UnityEngine.AddressableAssets.AssetReferenceGameObject, Unity.Addressables",
+        "$id": 2,
+        "m_AssetGUID": "32fe6d279ad58a241a00b2bb0499c21c",
+        "m_SubObjectName": null,
+        "m_SubObjectType": null,
+        "m_SubObjectGUID": "",
+        "m_EditorAssetChanged": true
+      },
+      "LabelGridPieceObjs": {
+        "$type": "UnityEngine.AddressableAssets.AssetLabelReference, Unity.Addressables",
+        "$id": 3,
+        "m_LabelString": "level_shroom_gridpieceobj"
+      },
+      "LabelMeshControllers": {
+        "$type": "UnityEngine.AddressableAssets.AssetLabelReference, Unity.Addressables",
+        "$id": 4,
+        "m_LabelString": "level_shroom_enemymeshcontroller"
+      },
+      "RefExtraObjs": null,
+      "RefTexEnemies": {
+        "$type": "UnityEngine.AddressableAssets.AssetReferenceTexture, Unity.Addressables",
+        "$id": 5,
+        "m_AssetGUID": "18dc8941a907e354584c99cc2711c36a",
+        "m_SubObjectName": null,
+        "m_SubObjectType": null,
+        "m_SubObjectGUID": "",
+        "m_EditorAssetChanged": true
+      },
+      "RefParticles": null
+    },
+    "ChantPatterns": {
+      "$type": "System.Boolean[,], mscorlib",
+      "$id": 6,
+      "$items": [
+        [
+          {
+            "ranks": "8|4"
+          },
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "ChantPatterns2": {
+      "$type": "System.Boolean[,], mscorlib",
+      "$id": 7,
+      "$items": [
+        [
+          {
+            "ranks": "8|4"
+          },
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "ChantPatterns3": {
+      "$type": "System.Boolean[,], mscorlib",
+      "$id": 8,
+      "$items": [
+        [
+          {
+            "ranks": "8|4"
+          },
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false,
+          true
+        ]
+      ]
+    },
+    "ChantPatternsBoss": {
+      "$type": "System.Boolean[,], mscorlib",
+      "$id": 9,
+      "$items": [
+        [
+          {
+            "ranks": "8|4"
+          },
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ]
+    }
+  }
+}

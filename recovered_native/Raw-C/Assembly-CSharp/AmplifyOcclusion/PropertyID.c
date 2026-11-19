@@ -1,0 +1,136 @@
+﻿/* Ghidra 11.0.3 对 BALL x PIT GameAssembly.dll 的原始反编译输出。整理版见 Source/ 目录。 */
+
+/* ==================== AmplifyOcclusion.PropertyID :: private static void .cctor() { } | RVA 0x6EDFD0 | VA 0x1806EDFD0 | Ghidra 函数: AmplifyOcclusion.PropertyID$$.cctor ==================== */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void AmplifyOcclusion_PropertyID___cctor(MethodInfo *method)
+
+{
+  int32_t iVar1;
+  
+  if (DAT_183443421 == '\0') {
+    FUN_1802b54c0(&AmplifyOcclusion_PropertyID_TypeInfo);
+    FUN_1802b54c0(&StringLiteral_13703);
+    FUN_1802b54c0(&StringLiteral_13696);
+    FUN_1802b54c0(&StringLiteral_13542);
+    FUN_1802b54c0(&StringLiteral_13577);
+    FUN_1802b54c0(&StringLiteral_13535);
+    FUN_1802b54c0(&StringLiteral_13626);
+    FUN_1802b54c0(&StringLiteral_13612);
+    FUN_1802b54c0(&StringLiteral_13619);
+    FUN_1802b54c0(&StringLiteral_13731);
+    FUN_1802b54c0(&StringLiteral_13584);
+    FUN_1802b54c0(&StringLiteral_13507);
+    FUN_1802b54c0(&StringLiteral_15040);
+    FUN_1802b54c0(&StringLiteral_13682);
+    FUN_1802b54c0(&StringLiteral_13437);
+    FUN_1802b54c0(&StringLiteral_13591);
+    FUN_1802b54c0(&StringLiteral_13675);
+    FUN_1802b54c0(&StringLiteral_13668);
+    FUN_1802b54c0(&StringLiteral_13724);
+    FUN_1802b54c0(&StringLiteral_13521);
+    FUN_1802b54c0(&StringLiteral_13486);
+    FUN_1802b54c0(&StringLiteral_13745);
+    FUN_1802b54c0(&StringLiteral_13479);
+    FUN_1802b54c0(&StringLiteral_13423);
+    FUN_1802b54c0(&StringLiteral_13549);
+    FUN_1802b54c0(&StringLiteral_13710);
+    FUN_1802b54c0(&StringLiteral_13528);
+    FUN_1802b54c0(&StringLiteral_13451);
+    FUN_1802b54c0(&StringLiteral_13458);
+    FUN_1802b54c0(&StringLiteral_13472);
+    FUN_1802b54c0(&StringLiteral_13500);
+    FUN_1802b54c0(&StringLiteral_13605);
+    FUN_1802b54c0(&StringLiteral_13717);
+    FUN_1802b54c0(&StringLiteral_13563);
+    FUN_1802b54c0(&StringLiteral_13465);
+    FUN_1802b54c0(&StringLiteral_13633);
+    FUN_1802b54c0(&StringLiteral_13647);
+    FUN_1802b54c0(&StringLiteral_13654);
+    FUN_1802b54c0(&StringLiteral_13493);
+    FUN_1802b54c0(&StringLiteral_13640);
+    FUN_1802b54c0(&StringLiteral_13556);
+    DAT_183443421 = '\x01';
+  }
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_15040,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_MainTex = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13654,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_Radius = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13605,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_PowExponent = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13423,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_Bias = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13591,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_Levels = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13731,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_ThicknessDecay = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13437,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_BlurSharpness = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13451,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_BufDepthToLinearEye = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13458,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_CameraViewLeft = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13465,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_CameraViewRight = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13640,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_ProjMatrixLeft = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13647,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_ProjMatrixRight = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13577,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_InvViewProjMatrixLeft = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13626,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_PrevViewProjMatrixLeft = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13612,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_PrevInvViewProjMatrixLeft = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13584,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_InvViewProjMatrixRight = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13633,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_PrevViewProjMatrixRight = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13619,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_PrevInvViewProjMatrixRight = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13556,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_GBufferNormals = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13682,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_Target_TexelSize = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13703,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_TemporalCurveAdj = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13717,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_TemporalMotionSensibility = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13500,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_CurrOcclusionDepth = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13507,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_CurrOcclusionDepth_TexelSize = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13696,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_TemporalAccumm = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13710,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_TemporalDirections = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13724,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_TemporalOffsets = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13542,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_GBufferAlbedo = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13549,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_GBufferEmission = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13745,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_UVToView = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13563,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_HalfProjScale = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13521,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_FadeParams = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13535,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_FadeValues = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13528,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_FadeToTint = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13486,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_CurrMotionIntensity = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13479,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_CurrDepthSource_TexelSize = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13472,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_CurrDepthSource = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13493,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_CurrMotionIntensity_TexelSize = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13668,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_SourceDepthMipmap = iVar1;
+  iVar1 = UnityEngine_Shader__PropertyToID(StringLiteral_13675,(MethodInfo *)0x0);
+  AmplifyOcclusion_PropertyID_TypeInfo->static_fields->_AO_Source_TexelSize = iVar1;
+  return;
+}

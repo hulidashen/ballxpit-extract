@@ -1,0 +1,463 @@
+{
+  "m_Name": "Maggot",
+  "_meta": {
+    "path_id": 25449,
+    "file": "sharedassets1.assets",
+    "assembly": "Assembly-CSharp",
+    "namespace": "",
+    "class": "HeroInfo",
+    "odin_bytes": 5751,
+    "odin_consumed": 5751
+  },
+  "odin": {
+    "MergeComponents": {
+      "$type": "UpgradeInfo[][], Assembly-CSharp",
+      "$id": 0,
+      "$items": [
+        [
+          {
+            "$type": "UpgradeInfo[], Assembly-CSharp",
+            "$id": 1,
+            "$items": [
+              [
+                {
+                  "_ref_idx": 0,
+                  "_name": "Cell",
+                  "_file": "sharedassets1.assets",
+                  "_pid": 25393
+                },
+                {
+                  "_ref_idx": 1,
+                  "_name": "BroodMother",
+                  "_file": "sharedassets1.assets",
+                  "_pid": 25391
+                }
+              ]
+            ]
+          }
+        ]
+      ]
+    },
+    "Properties": {
+      "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+      "$id": 2,
+      "comparer": {
+        "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+        "$id": 3,
+        "$items": [
+          []
+        ]
+      },
+      "$items": [
+        [
+          {
+            "$k": 9,
+            "$v": 36,
+            "$k_name": "kBonusDamageMin"
+          },
+          {
+            "$k": 35,
+            "$v": 68,
+            "$k_name": "kBonusDamageMax"
+          },
+          {
+            "$k": 50,
+            "$v": 1,
+            "$k_name": "kMinBabies"
+          },
+          {
+            "$k": 51,
+            "$v": 2,
+            "$k_name": "kMaxBabies"
+          }
+        ]
+      ]
+    },
+    "PropertiesByLvl": {
+      "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]][], mscorlib",
+      "$id": 4,
+      "$items": [
+        [
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 5,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 6,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 9,
+                  "$v": 36,
+                  "$k_name": "kBonusDamageMin"
+                },
+                {
+                  "$k": 35,
+                  "$v": 68,
+                  "$k_name": "kBonusDamageMax"
+                },
+                {
+                  "$k": 50,
+                  "$v": 1,
+                  "$k_name": "kMinBabies"
+                },
+                {
+                  "$k": 51,
+                  "$v": 2,
+                  "$k_name": "kMaxBabies"
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 7,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 6,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 9,
+                  "$v": 36,
+                  "$k_name": "kBonusDamageMin"
+                },
+                {
+                  "$k": 35,
+                  "$v": 68,
+                  "$k_name": "kBonusDamageMax"
+                },
+                {
+                  "$k": 50,
+                  "$v": 1,
+                  "$k_name": "kMinBabies"
+                },
+                {
+                  "$k": 51,
+                  "$v": 3,
+                  "$k_name": "kMaxBabies"
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 8,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 6,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 9,
+                  "$v": 36,
+                  "$k_name": "kBonusDamageMin"
+                },
+                {
+                  "$k": 35,
+                  "$v": 68,
+                  "$k_name": "kBonusDamageMax"
+                },
+                {
+                  "$k": 50,
+                  "$v": 2,
+                  "$k_name": "kMinBabies"
+                },
+                {
+                  "$k": 51,
+                  "$v": 3,
+                  "$k_name": "kMaxBabies"
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 9,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 6,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 9,
+                  "$v": 36,
+                  "$k_name": "kBonusDamageMin"
+                },
+                {
+                  "$k": 35,
+                  "$v": 68,
+                  "$k_name": "kBonusDamageMax"
+                },
+                {
+                  "$k": 50,
+                  "$v": 2,
+                  "$k_name": "kMinBabies"
+                },
+                {
+                  "$k": 51,
+                  "$v": 4,
+                  "$k_name": "kMaxBabies"
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 10,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 6,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 9,
+                  "$v": 36,
+                  "$k_name": "kBonusDamageMin"
+                },
+                {
+                  "$k": 35,
+                  "$v": 68,
+                  "$k_name": "kBonusDamageMax"
+                },
+                {
+                  "$k": 50,
+                  "$v": 3,
+                  "$k_name": "kMinBabies"
+                },
+                {
+                  "$k": 51,
+                  "$v": 4,
+                  "$k_name": "kMaxBabies"
+                }
+              ]
+            ]
+          }
+        ]
+      ]
+    },
+    "Tiers": {
+      "$type": "UpgradeTier[], Assembly-CSharp",
+      "$id": 11,
+      "$items": [
+        [
+          {
+            "$type": "UpgradeTier, Assembly-CSharp",
+            "$id": 12,
+            "NewProperties": {
+              "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[UpgradeChange, Assembly-CSharp]], mscorlib",
+              "$id": 13,
+              "comparer": {
+                "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+                "$id": 14,
+                "$items": [
+                  []
+                ]
+              },
+              "$items": [
+                [
+                  {
+                    "$k": 51,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 1,
+                      "Type": 0
+                    },
+                    "$k_name": "kMaxBabies"
+                  }
+                ]
+              ]
+            }
+          },
+          {
+            "$type": "UpgradeTier, Assembly-CSharp",
+            "$id": 15,
+            "NewProperties": {
+              "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[UpgradeChange, Assembly-CSharp]], mscorlib",
+              "$id": 16,
+              "comparer": {
+                "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+                "$id": 14,
+                "$items": [
+                  []
+                ]
+              },
+              "$items": [
+                [
+                  {
+                    "$k": 50,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 1,
+                      "Type": 0
+                    },
+                    "$k_name": "kMinBabies"
+                  }
+                ]
+              ]
+            }
+          },
+          {
+            "$type": "UpgradeTier, Assembly-CSharp",
+            "$id": 17,
+            "NewProperties": {
+              "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[UpgradeChange, Assembly-CSharp]], mscorlib",
+              "$id": 18,
+              "comparer": {
+                "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+                "$id": 14,
+                "$items": [
+                  []
+                ]
+              },
+              "$items": [
+                [
+                  {
+                    "$k": 51,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 1,
+                      "Type": 0
+                    },
+                    "$k_name": "kMaxBabies"
+                  }
+                ]
+              ]
+            }
+          },
+          {
+            "$type": "UpgradeTier, Assembly-CSharp",
+            "$id": 19,
+            "NewProperties": {
+              "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[UpgradeChange, Assembly-CSharp]], mscorlib",
+              "$id": 20,
+              "comparer": {
+                "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+                "$id": 14,
+                "$items": [
+                  []
+                ]
+              },
+              "$items": [
+                [
+                  {
+                    "$k": 50,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 1,
+                      "Type": 0
+                    },
+                    "$k_name": "kMinBabies"
+                  }
+                ]
+              ]
+            }
+          }
+        ]
+      ]
+    },
+    "DefaultMatColors": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[HDRColor, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]][], mscorlib",
+      "$id": 21,
+      "$items": [
+        [
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[HDRColor, Assembly-CSharp]], mscorlib",
+            "$id": 22,
+            "comparer": {
+              "$type": "System.Collections.Generic.GenericEqualityComparer`1[[System.String, mscorlib]], mscorlib",
+              "$id": 23
+            },
+            "$items": [
+              []
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[HDRColor, Assembly-CSharp]], mscorlib",
+            "$id": 24,
+            "comparer": {
+              "$type": "System.Collections.Generic.GenericEqualityComparer`1[[System.String, mscorlib]], mscorlib",
+              "$id": 23
+            },
+            "$items": [
+              [
+                {
+                  "$k": "_Color",
+                  "$v": {
+                    "$type": "HDRColor, Assembly-CSharp",
+                    "BaseColor": {
+                      "$type": "UnityEngine.Color, UnityEngine.CoreModule",
+                      "$items": [
+                        0.7490196228027344,
+                        0.6117647290229797,
+                        0.2666666805744171,
+                        0.0
+                      ]
+                    },
+                    "Intensity": 1.833849310874939
+                  }
+                }
+              ]
+            ]
+          }
+        ]
+      ]
+    },
+    "DefaultMatTextures": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[UnityEngine.Texture2D, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]][], mscorlib",
+      "$id": 25,
+      "$items": [
+        [
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[UnityEngine.Texture2D, UnityEngine.CoreModule]], mscorlib",
+            "$id": 26,
+            "comparer": {
+              "$type": "System.Collections.Generic.GenericEqualityComparer`1[[System.String, mscorlib]], mscorlib",
+              "$id": 23
+            },
+            "$items": [
+              [
+                {
+                  "$k": "_CellColorRamp",
+                  "$v": {
+                    "_ref_idx": 2,
+                    "_name": "MaggotRamp",
+                    "_file": "sharedassets1.assets",
+                    "_pid": 834
+                  }
+                }
+              ]
+            ]
+          }
+        ]
+      ]
+    },
+    "DefaultTrailTextures": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[UnityEngine.Texture2D, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]][], mscorlib",
+      "$id": 27,
+      "$items": [
+        []
+      ]
+    }
+  }
+}

@@ -1,0 +1,663 @@
+{
+  "m_Name": "RadiationBeam",
+  "_meta": {
+    "path_id": 25483,
+    "file": "sharedassets1.assets",
+    "assembly": "Assembly-CSharp",
+    "namespace": "",
+    "class": "HeroInfo",
+    "odin_bytes": 6925,
+    "odin_consumed": 6925
+  },
+  "odin": {
+    "MergeComponents": {
+      "$type": "UpgradeInfo[][], Assembly-CSharp",
+      "$id": 0,
+      "$items": [
+        [
+          {
+            "$type": "UpgradeInfo[], Assembly-CSharp",
+            "$id": 1,
+            "$items": [
+              [
+                {
+                  "_ref_idx": 0,
+                  "_name": "LaserHorz",
+                  "_file": "sharedassets1.assets",
+                  "_pid": 25442
+                },
+                {
+                  "_ref_idx": 1,
+                  "_name": "Poison",
+                  "_file": "sharedassets1.assets",
+                  "_pid": 25482
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "UpgradeInfo[], Assembly-CSharp",
+            "$id": 2,
+            "$items": [
+              [
+                {
+                  "_ref_idx": 0,
+                  "_name": "LaserHorz",
+                  "_file": "sharedassets1.assets",
+                  "_pid": 25442
+                },
+                {
+                  "_ref_idx": 2,
+                  "_name": "Cell",
+                  "_file": "sharedassets1.assets",
+                  "_pid": 25393
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "UpgradeInfo[], Assembly-CSharp",
+            "$id": 3,
+            "$items": [
+              [
+                {
+                  "_ref_idx": 3,
+                  "_name": "LaserVert",
+                  "_file": "sharedassets1.assets",
+                  "_pid": 25443
+                },
+                {
+                  "_ref_idx": 2,
+                  "_name": "Cell",
+                  "_file": "sharedassets1.assets",
+                  "_pid": 25393
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "UpgradeInfo[], Assembly-CSharp",
+            "$id": 4,
+            "$items": [
+              [
+                {
+                  "_ref_idx": 3,
+                  "_name": "LaserVert",
+                  "_file": "sharedassets1.assets",
+                  "_pid": 25443
+                },
+                {
+                  "_ref_idx": 1,
+                  "_name": "Poison",
+                  "_file": "sharedassets1.assets",
+                  "_pid": 25482
+                }
+              ]
+            ]
+          }
+        ]
+      ]
+    },
+    "Properties": {
+      "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+      "$id": 5,
+      "comparer": {
+        "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+        "$id": 6,
+        "$items": [
+          []
+        ]
+      },
+      "$items": [
+        [
+          {
+            "$k": 9,
+            "$v": 54,
+            "$k_name": "kBonusDamageMin"
+          },
+          {
+            "$k": 35,
+            "$v": 104,
+            "$k_name": "kBonusDamageMax"
+          },
+          {
+            "$k": 6,
+            "$v": 24,
+            "$k_name": "kMinLaserDamage"
+          },
+          {
+            "$k": 12,
+            "$v": 48,
+            "$k_name": "kMaxLaserDamage"
+          },
+          {
+            "$k": 135,
+            "$v": 5,
+            "$k_name": "kMaxRadiationStacks"
+          },
+          {
+            "$k": 136,
+            "$v": 10,
+            "$k_name": "kRadiationPct"
+          },
+          {
+            "$k": 137,
+            "$v": 15,
+            "$k_name": "kRadiationLength"
+          }
+        ]
+      ]
+    },
+    "PropertiesByLvl": {
+      "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]][], mscorlib",
+      "$id": 7,
+      "$items": [
+        [
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 8,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 9,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 9,
+                  "$v": 54,
+                  "$k_name": "kBonusDamageMin"
+                },
+                {
+                  "$k": 35,
+                  "$v": 104,
+                  "$k_name": "kBonusDamageMax"
+                },
+                {
+                  "$k": 6,
+                  "$v": 24,
+                  "$k_name": "kMinLaserDamage"
+                },
+                {
+                  "$k": 12,
+                  "$v": 48,
+                  "$k_name": "kMaxLaserDamage"
+                },
+                {
+                  "$k": 135,
+                  "$v": 5,
+                  "$k_name": "kMaxRadiationStacks"
+                },
+                {
+                  "$k": 136,
+                  "$v": 10,
+                  "$k_name": "kRadiationPct"
+                },
+                {
+                  "$k": 137,
+                  "$v": 15,
+                  "$k_name": "kRadiationLength"
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 10,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 9,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 9,
+                  "$v": 54,
+                  "$k_name": "kBonusDamageMin"
+                },
+                {
+                  "$k": 35,
+                  "$v": 104,
+                  "$k_name": "kBonusDamageMax"
+                },
+                {
+                  "$k": 6,
+                  "$v": 30,
+                  "$k_name": "kMinLaserDamage"
+                },
+                {
+                  "$k": 12,
+                  "$v": 60,
+                  "$k_name": "kMaxLaserDamage"
+                },
+                {
+                  "$k": 135,
+                  "$v": 5,
+                  "$k_name": "kMaxRadiationStacks"
+                },
+                {
+                  "$k": 136,
+                  "$v": 10,
+                  "$k_name": "kRadiationPct"
+                },
+                {
+                  "$k": 137,
+                  "$v": 15,
+                  "$k_name": "kRadiationLength"
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 11,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 9,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 9,
+                  "$v": 54,
+                  "$k_name": "kBonusDamageMin"
+                },
+                {
+                  "$k": 35,
+                  "$v": 104,
+                  "$k_name": "kBonusDamageMax"
+                },
+                {
+                  "$k": 6,
+                  "$v": 36,
+                  "$k_name": "kMinLaserDamage"
+                },
+                {
+                  "$k": 12,
+                  "$v": 72,
+                  "$k_name": "kMaxLaserDamage"
+                },
+                {
+                  "$k": 135,
+                  "$v": 5,
+                  "$k_name": "kMaxRadiationStacks"
+                },
+                {
+                  "$k": 136,
+                  "$v": 10,
+                  "$k_name": "kRadiationPct"
+                },
+                {
+                  "$k": 137,
+                  "$v": 15,
+                  "$k_name": "kRadiationLength"
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 12,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 9,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 9,
+                  "$v": 54,
+                  "$k_name": "kBonusDamageMin"
+                },
+                {
+                  "$k": 35,
+                  "$v": 104,
+                  "$k_name": "kBonusDamageMax"
+                },
+                {
+                  "$k": 6,
+                  "$v": 42,
+                  "$k_name": "kMinLaserDamage"
+                },
+                {
+                  "$k": 12,
+                  "$v": 84,
+                  "$k_name": "kMaxLaserDamage"
+                },
+                {
+                  "$k": 135,
+                  "$v": 5,
+                  "$k_name": "kMaxRadiationStacks"
+                },
+                {
+                  "$k": 136,
+                  "$v": 10,
+                  "$k_name": "kRadiationPct"
+                },
+                {
+                  "$k": 137,
+                  "$v": 15,
+                  "$k_name": "kRadiationLength"
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 13,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 9,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 9,
+                  "$v": 54,
+                  "$k_name": "kBonusDamageMin"
+                },
+                {
+                  "$k": 35,
+                  "$v": 104,
+                  "$k_name": "kBonusDamageMax"
+                },
+                {
+                  "$k": 6,
+                  "$v": 48,
+                  "$k_name": "kMinLaserDamage"
+                },
+                {
+                  "$k": 12,
+                  "$v": 96,
+                  "$k_name": "kMaxLaserDamage"
+                },
+                {
+                  "$k": 135,
+                  "$v": 5,
+                  "$k_name": "kMaxRadiationStacks"
+                },
+                {
+                  "$k": 136,
+                  "$v": 10,
+                  "$k_name": "kRadiationPct"
+                },
+                {
+                  "$k": 137,
+                  "$v": 15,
+                  "$k_name": "kRadiationLength"
+                }
+              ]
+            ]
+          }
+        ]
+      ]
+    },
+    "Tiers": {
+      "$type": "UpgradeTier[], Assembly-CSharp",
+      "$id": 14,
+      "$items": [
+        [
+          {
+            "$type": "UpgradeTier, Assembly-CSharp",
+            "$id": 15,
+            "NewProperties": {
+              "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[UpgradeChange, Assembly-CSharp]], mscorlib",
+              "$id": 16,
+              "comparer": {
+                "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+                "$id": 17,
+                "$items": [
+                  []
+                ]
+              },
+              "$items": [
+                [
+                  {
+                    "$k": 6,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 6,
+                      "Type": 0
+                    },
+                    "$k_name": "kMinLaserDamage"
+                  },
+                  {
+                    "$k": 12,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 12,
+                      "Type": 0
+                    },
+                    "$k_name": "kMaxLaserDamage"
+                  }
+                ]
+              ]
+            }
+          },
+          {
+            "$type": "UpgradeTier, Assembly-CSharp",
+            "$id": 18,
+            "NewProperties": {
+              "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[UpgradeChange, Assembly-CSharp]], mscorlib",
+              "$id": 19,
+              "comparer": {
+                "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+                "$id": 17,
+                "$items": [
+                  []
+                ]
+              },
+              "$items": [
+                [
+                  {
+                    "$k": 6,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 6,
+                      "Type": 0
+                    },
+                    "$k_name": "kMinLaserDamage"
+                  },
+                  {
+                    "$k": 12,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 12,
+                      "Type": 0
+                    },
+                    "$k_name": "kMaxLaserDamage"
+                  }
+                ]
+              ]
+            }
+          },
+          {
+            "$type": "UpgradeTier, Assembly-CSharp",
+            "$id": 20,
+            "NewProperties": {
+              "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[UpgradeChange, Assembly-CSharp]], mscorlib",
+              "$id": 21,
+              "comparer": {
+                "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+                "$id": 17,
+                "$items": [
+                  []
+                ]
+              },
+              "$items": [
+                [
+                  {
+                    "$k": 6,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 6,
+                      "Type": 0
+                    },
+                    "$k_name": "kMinLaserDamage"
+                  },
+                  {
+                    "$k": 12,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 12,
+                      "Type": 0
+                    },
+                    "$k_name": "kMaxLaserDamage"
+                  }
+                ]
+              ]
+            }
+          },
+          {
+            "$type": "UpgradeTier, Assembly-CSharp",
+            "$id": 22,
+            "NewProperties": {
+              "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[UpgradeChange, Assembly-CSharp]], mscorlib",
+              "$id": 23,
+              "comparer": {
+                "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+                "$id": 17,
+                "$items": [
+                  []
+                ]
+              },
+              "$items": [
+                [
+                  {
+                    "$k": 6,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 6,
+                      "Type": 0
+                    },
+                    "$k_name": "kMinLaserDamage"
+                  },
+                  {
+                    "$k": 12,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 12,
+                      "Type": 0
+                    },
+                    "$k_name": "kMaxLaserDamage"
+                  }
+                ]
+              ]
+            }
+          }
+        ]
+      ]
+    },
+    "DefaultMatColors": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[HDRColor, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]][], mscorlib",
+      "$id": 24,
+      "$items": [
+        [
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[HDRColor, Assembly-CSharp]], mscorlib",
+            "$id": 25,
+            "comparer": {
+              "$type": "System.Collections.Generic.GenericEqualityComparer`1[[System.String, mscorlib]], mscorlib",
+              "$id": 26
+            },
+            "$items": [
+              [
+                {
+                  "$k": "_EmissiveColor",
+                  "$v": {
+                    "$type": "HDRColor, Assembly-CSharp",
+                    "BaseColor": {
+                      "$type": "UnityEngine.Color, UnityEngine.CoreModule",
+                      "$items": [
+                        0.11764705926179886,
+                        0.7490196228027344,
+                        0.0,
+                        0.0
+                      ]
+                    },
+                    "Intensity": 4.0
+                  }
+                },
+                {
+                  "$k": "_RimColor",
+                  "$v": {
+                    "$type": "HDRColor, Assembly-CSharp",
+                    "BaseColor": {
+                      "$type": "UnityEngine.Color, UnityEngine.CoreModule",
+                      "$items": [
+                        0.19607843458652496,
+                        0.7490196228027344,
+                        0.0,
+                        0.0
+                      ]
+                    },
+                    "Intensity": 3.416924476623535
+                  }
+                }
+              ]
+            ]
+          }
+        ]
+      ]
+    },
+    "DefaultMatTextures": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[UnityEngine.Texture2D, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]][], mscorlib",
+      "$id": 27,
+      "$items": [
+        [
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[UnityEngine.Texture2D, UnityEngine.CoreModule]], mscorlib",
+            "$id": 28,
+            "comparer": {
+              "$type": "System.Collections.Generic.GenericEqualityComparer`1[[System.String, mscorlib]], mscorlib",
+              "$id": 26
+            },
+            "$items": [
+              [
+                {
+                  "$k": "_Albedo",
+                  "$v": {
+                    "_ref_idx": 4,
+                    "_name": "T_MasterBalls",
+                    "_file": "sharedassets1.assets",
+                    "_pid": 907
+                  }
+                },
+                {
+                  "$k": "_Emissive",
+                  "$v": {
+                    "_ref_idx": 5,
+                    "_name": "T_MasterBalls_Emmisive",
+                    "_file": "sharedassets1.assets",
+                    "_pid": 717
+                  }
+                }
+              ]
+            ]
+          }
+        ]
+      ]
+    },
+    "DefaultTrailTextures": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[UnityEngine.Texture2D, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]][], mscorlib",
+      "$id": 29,
+      "$items": [
+        []
+      ]
+    }
+  }
+}

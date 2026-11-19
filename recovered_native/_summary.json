@@ -1,0 +1,21 @@
+{
+  "files": 1126,
+  "types": 2018,
+  "index_rows": 14843,
+  "by_status": {
+    "ok": 14843
+  },
+  "unique_rvas_emitted": 10780,
+  "game_rvas": 10780,
+  "game_rvas_not_emitted": 0,
+  "emitted_not_in_game_rvas": 0,
+  "cleanup": {
+    "retaddr_stores": 43,
+    "cctor_checks": 10683,
+    "indirect_tailcall_notes": 427
+  },
+  "source_mb": 30.9,
+  "raw_mb": 37.0,
+  "nested_late": 0,
+  "nested_unmatched": 0
+}

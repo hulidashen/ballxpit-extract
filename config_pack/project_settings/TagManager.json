@@ -1,0 +1,99 @@
+{
+  "m_Name": "TagManager",
+  "_file": "globalgamemanagers",
+  "path_id": 3,
+  "data": {
+    "tags": [],
+    "layers": [
+      "Default",
+      "TransparentFX",
+      "Ignore Raycast",
+      "",
+      "Water",
+      "UI",
+      "",
+      "",
+      "Environment",
+      "Piece",
+      "Pickup",
+      "Pixelate",
+      "Light",
+      "PieceMarker",
+      "HighLight",
+      "ProjectileMarker",
+      "UIEffects",
+      "Obstacles",
+      "Projectiles",
+      "ViewPlane",
+      "PlayerObstacles",
+      "CannonMarker",
+      "Player",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "m_SortingLayers": [
+      {
+        "name": "Default",
+        "uniqueID": 0
+      },
+      {
+        "name": "Ground",
+        "uniqueID": 1433667253
+      },
+      {
+        "name": "Corpse",
+        "uniqueID": 4222271965
+      },
+      {
+        "name": "Walls",
+        "uniqueID": 1036259137
+      },
+      {
+        "name": "Shadow",
+        "uniqueID": 3025662357
+      },
+      {
+        "name": "Pickup",
+        "uniqueID": 4149217819
+      },
+      {
+        "name": "Piece",
+        "uniqueID": 3931998343
+      },
+      {
+        "name": "Ball",
+        "uniqueID": 1454034527
+      },
+      {
+        "name": "ImportantPickup",
+        "uniqueID": 1386130271
+      },
+      {
+        "name": "GroundFX",
+        "uniqueID": 3585263783
+      },
+      {
+        "name": "HighPiece",
+        "uniqueID": 4216306091
+      },
+      {
+        "name": "HighFX",
+        "uniqueID": 379790405
+      },
+      {
+        "name": "UI",
+        "uniqueID": 597990415
+      }
+    ],
+    "m_RenderingLayers": [
+      "Default"
+    ]
+  }
+}

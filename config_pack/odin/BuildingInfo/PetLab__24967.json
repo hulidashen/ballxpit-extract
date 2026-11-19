@@ -1,0 +1,15 @@
+{
+  "m_Name": "PetLab",
+  "_meta": {
+    "path_id": 24967,
+    "file": "sharedassets1.assets",
+    "assembly": "Assembly-CSharp",
+    "namespace": "",
+    "class": "BuildingInfo",
+    "odin_bytes": 24,
+    "odin_consumed": 24
+  },
+  "odin": {
+    "InnerGrid": null
+  }
+}

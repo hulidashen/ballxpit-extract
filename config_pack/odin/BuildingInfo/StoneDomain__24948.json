@@ -1,0 +1,37 @@
+{
+  "m_Name": "StoneDomain",
+  "_meta": {
+    "path_id": 24948,
+    "file": "sharedassets1.assets",
+    "assembly": "Assembly-CSharp",
+    "namespace": "",
+    "class": "BuildingInfo",
+    "odin_bytes": 154,
+    "odin_consumed": 154
+  },
+  "odin": {
+    "InnerGrid": {
+      "$type": "System.Boolean[,], mscorlib",
+      "$id": 0,
+      "$items": [
+        [
+          {
+            "ranks": "4|3"
+          },
+          true,
+          true,
+          true,
+          false,
+          true,
+          false,
+          false,
+          true,
+          false,
+          true,
+          true,
+          true
+        ]
+      ]
+    }
+  }
+}

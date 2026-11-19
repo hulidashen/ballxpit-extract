@@ -1,0 +1,33 @@
+{
+  "m_Name": "FloatingFortress4",
+  "_meta": {
+    "path_id": 24908,
+    "file": "sharedassets1.assets",
+    "assembly": "Assembly-CSharp",
+    "namespace": "",
+    "class": "BuildingInfo",
+    "odin_bytes": 146,
+    "odin_consumed": 146
+  },
+  "odin": {
+    "InnerGrid": {
+      "$type": "System.Boolean[,], mscorlib",
+      "$id": 0,
+      "$items": [
+        [
+          {
+            "ranks": "2|4"
+          },
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          false,
+          true
+        ]
+      ]
+    }
+  }
+}

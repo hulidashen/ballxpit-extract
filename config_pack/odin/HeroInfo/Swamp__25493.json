@@ -1,0 +1,802 @@
+{
+  "m_Name": "Swamp",
+  "_meta": {
+    "path_id": 25493,
+    "file": "sharedassets1.assets",
+    "assembly": "Assembly-CSharp",
+    "namespace": "",
+    "class": "HeroInfo",
+    "odin_bytes": 7848,
+    "odin_consumed": 7848
+  },
+  "odin": {
+    "MergeComponents": {
+      "$type": "UpgradeInfo[][], Assembly-CSharp",
+      "$id": 0,
+      "$items": [
+        [
+          {
+            "$type": "UpgradeInfo[], Assembly-CSharp",
+            "$id": 1,
+            "$items": [
+              [
+                {
+                  "_ref_idx": 0,
+                  "_name": "Poison",
+                  "_file": "sharedassets1.assets",
+                  "_pid": 25482
+                },
+                {
+                  "_ref_idx": 1,
+                  "_name": "Earthquake",
+                  "_file": "sharedassets1.assets",
+                  "_pid": 25396
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "UpgradeInfo[], Assembly-CSharp",
+            "$id": 2,
+            "$items": [
+              [
+                {
+                  "_ref_idx": 2,
+                  "_name": "Water",
+                  "_file": "sharedassets1.assets",
+                  "_pid": 25475
+                },
+                {
+                  "_ref_idx": 0,
+                  "_name": "Poison",
+                  "_file": "sharedassets1.assets",
+                  "_pid": 25482
+                }
+              ]
+            ]
+          }
+        ]
+      ]
+    },
+    "Properties": {
+      "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+      "$id": 3,
+      "comparer": {
+        "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+        "$id": 4,
+        "$items": [
+          []
+        ]
+      },
+      "$items": [
+        [
+          {
+            "$k": 9,
+            "$v": 42,
+            "$k_name": "kBonusDamageMin"
+          },
+          {
+            "$k": 35,
+            "$v": 80,
+            "$k_name": "kBonusDamageMax"
+          },
+          {
+            "$k": 53,
+            "$v": 50,
+            "$k_name": "kSlowPct"
+          },
+          {
+            "$k": 54,
+            "$v": 7,
+            "$k_name": "kSlowLen"
+          },
+          {
+            "$k": 19,
+            "$v": 15,
+            "$k_name": "kPoisonLength"
+          },
+          {
+            "$k": 126,
+            "$v": 8,
+            "$k_name": "kMaxPoisonStacks"
+          },
+          {
+            "$k": 17,
+            "$v": 1,
+            "$k_name": "kMinPoisonDamage"
+          },
+          {
+            "$k": 18,
+            "$v": 3,
+            "$k_name": "kMaxPoisonDamage"
+          },
+          {
+            "$k": 151,
+            "$v": 15,
+            "$k_name": "kMinTarDamage"
+          },
+          {
+            "$k": 152,
+            "$v": 30,
+            "$k_name": "kMaxTarDamage"
+          },
+          {
+            "$k": 25,
+            "$v": 6,
+            "$k_name": "kMinEarthquakeDamage"
+          },
+          {
+            "$k": 26,
+            "$v": 12,
+            "$k_name": "kMaxEarthquakeDamage"
+          },
+          {
+            "$k": 22,
+            "$v": 4,
+            "$k_name": "kRange"
+          }
+        ]
+      ]
+    },
+    "PropertiesByLvl": {
+      "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]][], mscorlib",
+      "$id": 5,
+      "$items": [
+        [
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 6,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 7,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 9,
+                  "$v": 42,
+                  "$k_name": "kBonusDamageMin"
+                },
+                {
+                  "$k": 35,
+                  "$v": 80,
+                  "$k_name": "kBonusDamageMax"
+                },
+                {
+                  "$k": 53,
+                  "$v": 50,
+                  "$k_name": "kSlowPct"
+                },
+                {
+                  "$k": 54,
+                  "$v": 7,
+                  "$k_name": "kSlowLen"
+                },
+                {
+                  "$k": 19,
+                  "$v": 15,
+                  "$k_name": "kPoisonLength"
+                },
+                {
+                  "$k": 126,
+                  "$v": 8,
+                  "$k_name": "kMaxPoisonStacks"
+                },
+                {
+                  "$k": 17,
+                  "$v": 1,
+                  "$k_name": "kMinPoisonDamage"
+                },
+                {
+                  "$k": 18,
+                  "$v": 3,
+                  "$k_name": "kMaxPoisonDamage"
+                },
+                {
+                  "$k": 151,
+                  "$v": 15,
+                  "$k_name": "kMinTarDamage"
+                },
+                {
+                  "$k": 152,
+                  "$v": 30,
+                  "$k_name": "kMaxTarDamage"
+                },
+                {
+                  "$k": 25,
+                  "$v": 6,
+                  "$k_name": "kMinEarthquakeDamage"
+                },
+                {
+                  "$k": 26,
+                  "$v": 12,
+                  "$k_name": "kMaxEarthquakeDamage"
+                },
+                {
+                  "$k": 22,
+                  "$v": 4,
+                  "$k_name": "kRange"
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 8,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 7,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 9,
+                  "$v": 42,
+                  "$k_name": "kBonusDamageMin"
+                },
+                {
+                  "$k": 35,
+                  "$v": 80,
+                  "$k_name": "kBonusDamageMax"
+                },
+                {
+                  "$k": 53,
+                  "$v": 50,
+                  "$k_name": "kSlowPct"
+                },
+                {
+                  "$k": 54,
+                  "$v": 7,
+                  "$k_name": "kSlowLen"
+                },
+                {
+                  "$k": 19,
+                  "$v": 15,
+                  "$k_name": "kPoisonLength"
+                },
+                {
+                  "$k": 126,
+                  "$v": 8,
+                  "$k_name": "kMaxPoisonStacks"
+                },
+                {
+                  "$k": 17,
+                  "$v": 2,
+                  "$k_name": "kMinPoisonDamage"
+                },
+                {
+                  "$k": 18,
+                  "$v": 4,
+                  "$k_name": "kMaxPoisonDamage"
+                },
+                {
+                  "$k": 151,
+                  "$v": 15,
+                  "$k_name": "kMinTarDamage"
+                },
+                {
+                  "$k": 152,
+                  "$v": 30,
+                  "$k_name": "kMaxTarDamage"
+                },
+                {
+                  "$k": 25,
+                  "$v": 6,
+                  "$k_name": "kMinEarthquakeDamage"
+                },
+                {
+                  "$k": 26,
+                  "$v": 12,
+                  "$k_name": "kMaxEarthquakeDamage"
+                },
+                {
+                  "$k": 22,
+                  "$v": 4,
+                  "$k_name": "kRange"
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 9,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 7,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 9,
+                  "$v": 42,
+                  "$k_name": "kBonusDamageMin"
+                },
+                {
+                  "$k": 35,
+                  "$v": 80,
+                  "$k_name": "kBonusDamageMax"
+                },
+                {
+                  "$k": 53,
+                  "$v": 50,
+                  "$k_name": "kSlowPct"
+                },
+                {
+                  "$k": 54,
+                  "$v": 7,
+                  "$k_name": "kSlowLen"
+                },
+                {
+                  "$k": 19,
+                  "$v": 15,
+                  "$k_name": "kPoisonLength"
+                },
+                {
+                  "$k": 126,
+                  "$v": 8,
+                  "$k_name": "kMaxPoisonStacks"
+                },
+                {
+                  "$k": 17,
+                  "$v": 2,
+                  "$k_name": "kMinPoisonDamage"
+                },
+                {
+                  "$k": 18,
+                  "$v": 4,
+                  "$k_name": "kMaxPoisonDamage"
+                },
+                {
+                  "$k": 151,
+                  "$v": 25,
+                  "$k_name": "kMinTarDamage"
+                },
+                {
+                  "$k": 152,
+                  "$v": 40,
+                  "$k_name": "kMaxTarDamage"
+                },
+                {
+                  "$k": 25,
+                  "$v": 6,
+                  "$k_name": "kMinEarthquakeDamage"
+                },
+                {
+                  "$k": 26,
+                  "$v": 12,
+                  "$k_name": "kMaxEarthquakeDamage"
+                },
+                {
+                  "$k": 22,
+                  "$v": 4,
+                  "$k_name": "kRange"
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 10,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 7,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 9,
+                  "$v": 42,
+                  "$k_name": "kBonusDamageMin"
+                },
+                {
+                  "$k": 35,
+                  "$v": 80,
+                  "$k_name": "kBonusDamageMax"
+                },
+                {
+                  "$k": 53,
+                  "$v": 70,
+                  "$k_name": "kSlowPct"
+                },
+                {
+                  "$k": 54,
+                  "$v": 7,
+                  "$k_name": "kSlowLen"
+                },
+                {
+                  "$k": 19,
+                  "$v": 15,
+                  "$k_name": "kPoisonLength"
+                },
+                {
+                  "$k": 126,
+                  "$v": 8,
+                  "$k_name": "kMaxPoisonStacks"
+                },
+                {
+                  "$k": 17,
+                  "$v": 2,
+                  "$k_name": "kMinPoisonDamage"
+                },
+                {
+                  "$k": 18,
+                  "$v": 4,
+                  "$k_name": "kMaxPoisonDamage"
+                },
+                {
+                  "$k": 151,
+                  "$v": 25,
+                  "$k_name": "kMinTarDamage"
+                },
+                {
+                  "$k": 152,
+                  "$v": 40,
+                  "$k_name": "kMaxTarDamage"
+                },
+                {
+                  "$k": 25,
+                  "$v": 6,
+                  "$k_name": "kMinEarthquakeDamage"
+                },
+                {
+                  "$k": 26,
+                  "$v": 12,
+                  "$k_name": "kMaxEarthquakeDamage"
+                },
+                {
+                  "$k": 22,
+                  "$v": 4,
+                  "$k_name": "kRange"
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 11,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 7,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 9,
+                  "$v": 42,
+                  "$k_name": "kBonusDamageMin"
+                },
+                {
+                  "$k": 35,
+                  "$v": 80,
+                  "$k_name": "kBonusDamageMax"
+                },
+                {
+                  "$k": 53,
+                  "$v": 70,
+                  "$k_name": "kSlowPct"
+                },
+                {
+                  "$k": 54,
+                  "$v": 7,
+                  "$k_name": "kSlowLen"
+                },
+                {
+                  "$k": 19,
+                  "$v": 15,
+                  "$k_name": "kPoisonLength"
+                },
+                {
+                  "$k": 126,
+                  "$v": 8,
+                  "$k_name": "kMaxPoisonStacks"
+                },
+                {
+                  "$k": 17,
+                  "$v": 3,
+                  "$k_name": "kMinPoisonDamage"
+                },
+                {
+                  "$k": 18,
+                  "$v": 5,
+                  "$k_name": "kMaxPoisonDamage"
+                },
+                {
+                  "$k": 151,
+                  "$v": 25,
+                  "$k_name": "kMinTarDamage"
+                },
+                {
+                  "$k": 152,
+                  "$v": 40,
+                  "$k_name": "kMaxTarDamage"
+                },
+                {
+                  "$k": 25,
+                  "$v": 6,
+                  "$k_name": "kMinEarthquakeDamage"
+                },
+                {
+                  "$k": 26,
+                  "$v": 12,
+                  "$k_name": "kMaxEarthquakeDamage"
+                },
+                {
+                  "$k": 22,
+                  "$v": 4,
+                  "$k_name": "kRange"
+                }
+              ]
+            ]
+          }
+        ]
+      ]
+    },
+    "Tiers": {
+      "$type": "UpgradeTier[], Assembly-CSharp",
+      "$id": 12,
+      "$items": [
+        [
+          {
+            "$type": "UpgradeTier, Assembly-CSharp",
+            "$id": 13,
+            "NewProperties": {
+              "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[UpgradeChange, Assembly-CSharp]], mscorlib",
+              "$id": 14,
+              "comparer": {
+                "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+                "$id": 15,
+                "$items": [
+                  []
+                ]
+              },
+              "$items": [
+                [
+                  {
+                    "$k": 17,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 1,
+                      "Type": 0
+                    },
+                    "$k_name": "kMinPoisonDamage"
+                  },
+                  {
+                    "$k": 18,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 1,
+                      "Type": 0
+                    },
+                    "$k_name": "kMaxPoisonDamage"
+                  }
+                ]
+              ]
+            }
+          },
+          {
+            "$type": "UpgradeTier, Assembly-CSharp",
+            "$id": 16,
+            "NewProperties": {
+              "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[UpgradeChange, Assembly-CSharp]], mscorlib",
+              "$id": 17,
+              "comparer": {
+                "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+                "$id": 15,
+                "$items": [
+                  []
+                ]
+              },
+              "$items": [
+                [
+                  {
+                    "$k": 151,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 10,
+                      "Type": 0
+                    },
+                    "$k_name": "kMinTarDamage"
+                  },
+                  {
+                    "$k": 152,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 10,
+                      "Type": 0
+                    },
+                    "$k_name": "kMaxTarDamage"
+                  }
+                ]
+              ]
+            }
+          },
+          {
+            "$type": "UpgradeTier, Assembly-CSharp",
+            "$id": 18,
+            "NewProperties": {
+              "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[UpgradeChange, Assembly-CSharp]], mscorlib",
+              "$id": 19,
+              "comparer": {
+                "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+                "$id": 15,
+                "$items": [
+                  []
+                ]
+              },
+              "$items": [
+                [
+                  {
+                    "$k": 53,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 20,
+                      "Type": 0
+                    },
+                    "$k_name": "kSlowPct"
+                  }
+                ]
+              ]
+            }
+          },
+          {
+            "$type": "UpgradeTier, Assembly-CSharp",
+            "$id": 20,
+            "NewProperties": {
+              "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[UpgradeChange, Assembly-CSharp]], mscorlib",
+              "$id": 21,
+              "comparer": {
+                "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+                "$id": 15,
+                "$items": [
+                  []
+                ]
+              },
+              "$items": [
+                [
+                  {
+                    "$k": 17,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 1,
+                      "Type": 0
+                    },
+                    "$k_name": "kMinPoisonDamage"
+                  },
+                  {
+                    "$k": 18,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 1,
+                      "Type": 0
+                    },
+                    "$k_name": "kMaxPoisonDamage"
+                  }
+                ]
+              ]
+            }
+          }
+        ]
+      ]
+    },
+    "DefaultMatColors": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[HDRColor, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]][], mscorlib",
+      "$id": 22,
+      "$items": [
+        [
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[HDRColor, Assembly-CSharp]], mscorlib",
+            "$id": 23,
+            "comparer": {
+              "$type": "System.Collections.Generic.GenericEqualityComparer`1[[System.String, mscorlib]], mscorlib",
+              "$id": 24
+            },
+            "$items": [
+              []
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[HDRColor, Assembly-CSharp]], mscorlib",
+            "$id": 25,
+            "comparer": {
+              "$type": "System.Collections.Generic.GenericEqualityComparer`1[[System.String, mscorlib]], mscorlib",
+              "$id": 24
+            },
+            "$items": [
+              [
+                {
+                  "$k": "_Color",
+                  "$v": {
+                    "$type": "HDRColor, Assembly-CSharp",
+                    "BaseColor": {
+                      "$type": "UnityEngine.Color, UnityEngine.CoreModule",
+                      "$items": [
+                        0.019607843831181526,
+                        0.007843137718737125,
+                        0.003921568859368563,
+                        0.0
+                      ]
+                    },
+                    "Intensity": 0.0
+                  }
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[HDRColor, Assembly-CSharp]], mscorlib",
+            "$id": 26,
+            "comparer": {
+              "$type": "System.Collections.Generic.GenericEqualityComparer`1[[System.String, mscorlib]], mscorlib",
+              "$id": 24
+            },
+            "$items": [
+              [
+                {
+                  "$k": "_Color3",
+                  "$v": {
+                    "$type": "HDRColor, Assembly-CSharp",
+                    "BaseColor": {
+                      "$type": "UnityEngine.Color, UnityEngine.CoreModule",
+                      "$items": [
+                        0.6196078658103943,
+                        0.8392156958580017,
+                        0.0,
+                        1.0
+                      ]
+                    },
+                    "Intensity": 0.0
+                  }
+                },
+                {
+                  "$k": "_Color5",
+                  "$v": {
+                    "$type": "HDRColor, Assembly-CSharp",
+                    "BaseColor": {
+                      "$type": "UnityEngine.Color, UnityEngine.CoreModule",
+                      "$items": [
+                        0.6196078658103943,
+                        0.8392156958580017,
+                        0.0,
+                        1.0
+                      ]
+                    },
+                    "Intensity": 0.0
+                  }
+                }
+              ]
+            ]
+          }
+        ]
+      ]
+    },
+    "DefaultMatTextures": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[UnityEngine.Texture2D, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]][], mscorlib",
+      "$id": 27,
+      "$items": [
+        []
+      ]
+    },
+    "DefaultTrailTextures": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[UnityEngine.Texture2D, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]][], mscorlib",
+      "$id": 28,
+      "$items": [
+        []
+      ]
+    }
+  }
+}

@@ -1,0 +1,543 @@
+{
+  "m_Name": "MosquitoKing",
+  "_meta": {
+    "path_id": 25452,
+    "file": "sharedassets1.assets",
+    "assembly": "Assembly-CSharp",
+    "namespace": "",
+    "class": "HeroInfo",
+    "odin_bytes": 6212,
+    "odin_consumed": 6212
+  },
+  "odin": {
+    "MergeComponents": {
+      "$type": "UpgradeInfo[][], Assembly-CSharp",
+      "$id": 0,
+      "$items": [
+        [
+          {
+            "$type": "UpgradeInfo[], Assembly-CSharp",
+            "$id": 1,
+            "$items": [
+              [
+                {
+                  "_ref_idx": 0,
+                  "_name": "Vampire",
+                  "_file": "sharedassets1.assets",
+                  "_pid": 25494
+                },
+                {
+                  "_ref_idx": 1,
+                  "_name": "BroodMother",
+                  "_file": "sharedassets1.assets",
+                  "_pid": 25391
+                }
+              ]
+            ]
+          }
+        ]
+      ]
+    },
+    "Properties": {
+      "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+      "$id": 2,
+      "comparer": {
+        "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+        "$id": 3,
+        "$items": [
+          []
+        ]
+      },
+      "$items": [
+        [
+          {
+            "$k": 9,
+            "$v": 36,
+            "$k_name": "kBonusDamageMin"
+          },
+          {
+            "$k": 35,
+            "$v": 68,
+            "$k_name": "kBonusDamageMax"
+          },
+          {
+            "$k": 57,
+            "$v": 80,
+            "$k_name": "kMinMosquitoDamage"
+          },
+          {
+            "$k": 58,
+            "$v": 120,
+            "$k_name": "kMaxMosquitoDamage"
+          },
+          {
+            "$k": 55,
+            "$v": 1,
+            "$k_name": "kMinMosquitos"
+          },
+          {
+            "$k": 56,
+            "$v": 1,
+            "$k_name": "kMaxMosquitos"
+          },
+          {
+            "$k": 29,
+            "$v": 1,
+            "$k_name": "kLifeStealHeal"
+          }
+        ]
+      ]
+    },
+    "PropertiesByLvl": {
+      "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]][], mscorlib",
+      "$id": 4,
+      "$items": [
+        [
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 5,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 6,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 9,
+                  "$v": 36,
+                  "$k_name": "kBonusDamageMin"
+                },
+                {
+                  "$k": 35,
+                  "$v": 68,
+                  "$k_name": "kBonusDamageMax"
+                },
+                {
+                  "$k": 57,
+                  "$v": 80,
+                  "$k_name": "kMinMosquitoDamage"
+                },
+                {
+                  "$k": 58,
+                  "$v": 120,
+                  "$k_name": "kMaxMosquitoDamage"
+                },
+                {
+                  "$k": 55,
+                  "$v": 1,
+                  "$k_name": "kMinMosquitos"
+                },
+                {
+                  "$k": 56,
+                  "$v": 1,
+                  "$k_name": "kMaxMosquitos"
+                },
+                {
+                  "$k": 29,
+                  "$v": 1,
+                  "$k_name": "kLifeStealHeal"
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 7,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 6,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 9,
+                  "$v": 36,
+                  "$k_name": "kBonusDamageMin"
+                },
+                {
+                  "$k": 35,
+                  "$v": 68,
+                  "$k_name": "kBonusDamageMax"
+                },
+                {
+                  "$k": 57,
+                  "$v": 100,
+                  "$k_name": "kMinMosquitoDamage"
+                },
+                {
+                  "$k": 58,
+                  "$v": 150,
+                  "$k_name": "kMaxMosquitoDamage"
+                },
+                {
+                  "$k": 55,
+                  "$v": 1,
+                  "$k_name": "kMinMosquitos"
+                },
+                {
+                  "$k": 56,
+                  "$v": 1,
+                  "$k_name": "kMaxMosquitos"
+                },
+                {
+                  "$k": 29,
+                  "$v": 1,
+                  "$k_name": "kLifeStealHeal"
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 8,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 6,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 9,
+                  "$v": 36,
+                  "$k_name": "kBonusDamageMin"
+                },
+                {
+                  "$k": 35,
+                  "$v": 68,
+                  "$k_name": "kBonusDamageMax"
+                },
+                {
+                  "$k": 57,
+                  "$v": 100,
+                  "$k_name": "kMinMosquitoDamage"
+                },
+                {
+                  "$k": 58,
+                  "$v": 150,
+                  "$k_name": "kMaxMosquitoDamage"
+                },
+                {
+                  "$k": 55,
+                  "$v": 1,
+                  "$k_name": "kMinMosquitos"
+                },
+                {
+                  "$k": 56,
+                  "$v": 1,
+                  "$k_name": "kMaxMosquitos"
+                },
+                {
+                  "$k": 29,
+                  "$v": 2,
+                  "$k_name": "kLifeStealHeal"
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 9,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 6,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 9,
+                  "$v": 36,
+                  "$k_name": "kBonusDamageMin"
+                },
+                {
+                  "$k": 35,
+                  "$v": 68,
+                  "$k_name": "kBonusDamageMax"
+                },
+                {
+                  "$k": 57,
+                  "$v": 120,
+                  "$k_name": "kMinMosquitoDamage"
+                },
+                {
+                  "$k": 58,
+                  "$v": 180,
+                  "$k_name": "kMaxMosquitoDamage"
+                },
+                {
+                  "$k": 55,
+                  "$v": 1,
+                  "$k_name": "kMinMosquitos"
+                },
+                {
+                  "$k": 56,
+                  "$v": 1,
+                  "$k_name": "kMaxMosquitos"
+                },
+                {
+                  "$k": 29,
+                  "$v": 2,
+                  "$k_name": "kLifeStealHeal"
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 10,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 6,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 9,
+                  "$v": 36,
+                  "$k_name": "kBonusDamageMin"
+                },
+                {
+                  "$k": 35,
+                  "$v": 68,
+                  "$k_name": "kBonusDamageMax"
+                },
+                {
+                  "$k": 57,
+                  "$v": 120,
+                  "$k_name": "kMinMosquitoDamage"
+                },
+                {
+                  "$k": 58,
+                  "$v": 180,
+                  "$k_name": "kMaxMosquitoDamage"
+                },
+                {
+                  "$k": 55,
+                  "$v": 1,
+                  "$k_name": "kMinMosquitos"
+                },
+                {
+                  "$k": 56,
+                  "$v": 1,
+                  "$k_name": "kMaxMosquitos"
+                },
+                {
+                  "$k": 29,
+                  "$v": 3,
+                  "$k_name": "kLifeStealHeal"
+                }
+              ]
+            ]
+          }
+        ]
+      ]
+    },
+    "Tiers": {
+      "$type": "UpgradeTier[], Assembly-CSharp",
+      "$id": 11,
+      "$items": [
+        [
+          {
+            "$type": "UpgradeTier, Assembly-CSharp",
+            "$id": 12,
+            "NewProperties": {
+              "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[UpgradeChange, Assembly-CSharp]], mscorlib",
+              "$id": 13,
+              "comparer": {
+                "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+                "$id": 14,
+                "$items": [
+                  []
+                ]
+              },
+              "$items": [
+                [
+                  {
+                    "$k": 57,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 20,
+                      "Type": 0
+                    },
+                    "$k_name": "kMinMosquitoDamage"
+                  },
+                  {
+                    "$k": 58,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 30,
+                      "Type": 0
+                    },
+                    "$k_name": "kMaxMosquitoDamage"
+                  }
+                ]
+              ]
+            }
+          },
+          {
+            "$type": "UpgradeTier, Assembly-CSharp",
+            "$id": 15,
+            "NewProperties": {
+              "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[UpgradeChange, Assembly-CSharp]], mscorlib",
+              "$id": 16,
+              "comparer": {
+                "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+                "$id": 14,
+                "$items": [
+                  []
+                ]
+              },
+              "$items": [
+                [
+                  {
+                    "$k": 29,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 1,
+                      "Type": 0
+                    },
+                    "$k_name": "kLifeStealHeal"
+                  }
+                ]
+              ]
+            }
+          },
+          {
+            "$type": "UpgradeTier, Assembly-CSharp",
+            "$id": 17,
+            "NewProperties": {
+              "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[UpgradeChange, Assembly-CSharp]], mscorlib",
+              "$id": 18,
+              "comparer": {
+                "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+                "$id": 14,
+                "$items": [
+                  []
+                ]
+              },
+              "$items": [
+                [
+                  {
+                    "$k": 57,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 20,
+                      "Type": 0
+                    },
+                    "$k_name": "kMinMosquitoDamage"
+                  },
+                  {
+                    "$k": 58,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 30,
+                      "Type": 0
+                    },
+                    "$k_name": "kMaxMosquitoDamage"
+                  }
+                ]
+              ]
+            }
+          },
+          {
+            "$type": "UpgradeTier, Assembly-CSharp",
+            "$id": 19,
+            "NewProperties": {
+              "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[UpgradeChange, Assembly-CSharp]], mscorlib",
+              "$id": 20,
+              "comparer": {
+                "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+                "$id": 14,
+                "$items": [
+                  []
+                ]
+              },
+              "$items": [
+                [
+                  {
+                    "$k": 29,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 1,
+                      "Type": 0
+                    },
+                    "$k_name": "kLifeStealHeal"
+                  }
+                ]
+              ]
+            }
+          }
+        ]
+      ]
+    },
+    "DefaultMatColors": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[HDRColor, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]][], mscorlib",
+      "$id": 21,
+      "$items": [
+        [
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[HDRColor, Assembly-CSharp]], mscorlib",
+            "$id": 22,
+            "comparer": {
+              "$type": "System.Collections.Generic.GenericEqualityComparer`1[[System.String, mscorlib]], mscorlib",
+              "$id": 23
+            },
+            "$items": [
+              []
+            ]
+          }
+        ]
+      ]
+    },
+    "DefaultMatTextures": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[UnityEngine.Texture2D, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]][], mscorlib",
+      "$id": 24,
+      "$items": [
+        [
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[UnityEngine.Texture2D, UnityEngine.CoreModule]], mscorlib",
+            "$id": 25,
+            "comparer": {
+              "$type": "System.Collections.Generic.GenericEqualityComparer`1[[System.String, mscorlib]], mscorlib",
+              "$id": 23
+            },
+            "$items": [
+              [
+                {
+                  "$k": "_Albedo",
+                  "$v": {
+                    "_ref_idx": 2,
+                    "_name": "T_MasterBalls",
+                    "_file": "sharedassets1.assets",
+                    "_pid": 907
+                  }
+                }
+              ]
+            ]
+          }
+        ]
+      ]
+    },
+    "DefaultTrailTextures": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[UnityEngine.Texture2D, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]][], mscorlib",
+      "$id": 26,
+      "$items": [
+        []
+      ]
+    }
+  }
+}

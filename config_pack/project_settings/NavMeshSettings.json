@@ -1,0 +1,11 @@
+{
+  "m_Name": "NavMeshSettings",
+  "_file": "level4",
+  "path_id": 25,
+  "data": {
+    "m_NavMeshData": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "m_Name": "Heaven",
+  "_meta": {
+    "path_id": 25501,
+    "file": "sharedassets1.assets",
+    "assembly": "Assembly-CSharp",
+    "namespace": "",
+    "class": "LevelInfo",
+    "odin_bytes": 1717,
+    "odin_consumed": 1717
+  },
+  "odin": {
+    "Assets": {
+      "$type": "LevelAssetSet, Assembly-CSharp",
+      "$id": 0,
+      "LabelAll": {
+        "$type": "UnityEngine.AddressableAssets.AssetLabelReference, Unity.Addressables",
+        "$id": 1,
+        "m_LabelString": "level_cloud"
+      },
+      "RefOuterTiles": {
+        "$type": "UnityEngine.AddressableAssets.AssetReferenceGameObject, Unity.Addressables",
+        "$id": 2,
+        "m_AssetGUID": "3a41ec930c1bda14aa8e8bbf185ff4ca",
+        "m_SubObjectName": null,
+        "m_SubObjectType": null,
+        "m_SubObjectGUID": "",
+        "m_EditorAssetChanged": true
+      },
+      "LabelGridPieceObjs": {
+        "$type": "UnityEngine.AddressableAssets.AssetLabelReference, Unity.Addressables",
+        "$id": 3,
+        "m_LabelString": "level_cloud_gridpieceobj"
+      },
+      "LabelMeshControllers": {
+        "$type": "UnityEngine.AddressableAssets.AssetLabelReference, Unity.Addressables",
+        "$id": 4,
+        "m_LabelString": "level_cloud_enemymeshcontroller"
+      },
+      "RefExtraObjs": null,
+      "RefTexEnemies": {
+        "$type": "UnityEngine.AddressableAssets.AssetReferenceTexture, Unity.Addressables",
+        "$id": 5,
+        "m_AssetGUID": "7d92291b1f8d58f4e91bf4b29327f077",
+        "m_SubObjectName": null,
+        "m_SubObjectType": null,
+        "m_SubObjectGUID": "",
+        "m_EditorAssetChanged": true
+      },
+      "RefParticles": null
+    },
+    "ChantPatterns": null,
+    "ChantPatterns2": null,
+    "ChantPatterns3": null,
+    "ChantPatternsBoss": null
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "decoded_objects": 368,
+  "partial_consumed": 0,
+  "errors": [],
+  "classes": {
+    "BuildingInfo": 125,
+    "HeroInfo": 114,
+    "LevelInfo": 12,
+    "PassiveInfo": 117
+  },
+  "tables": {
+    "BuildingInfo": 125,
+    "HeroInfo": 114,
+    "LevelInfo": 12,
+    "PassiveInfo": 117
+  }
+}

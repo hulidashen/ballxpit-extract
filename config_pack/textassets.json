@@ -1,0 +1,98 @@
+[
+  {
+    "path_id": 282,
+    "file": "resources.assets",
+    "name": "dictionary",
+    "size": 1884963,
+    "looks_json": false,
+    "head_hex": "e0b881e0b881e0b881e0b8a30d0ae0b881e0b881e0b881e0b8ade0b8940d0ae0b881e0b881e0b8882e0d0ae0b881e0b881e0b88a2e0d0ae0b881e0b881e0b895"
+  },
+  {
+    "path_id": 283,
+    "file": "resources.assets",
+    "name": "BuildVersion-OZ",
+    "size": 21,
+    "looks_json": false,
+    "head_hex": "310d0a3330380d0a4f637420303120323032360d0a"
+  },
+  {
+    "path_id": 284,
+    "file": "resources.assets",
+    "name": "BuildVersion",
+    "size": 21,
+    "looks_json": false,
+    "head_hex": "310d0a3330380d0a4f637420313220323032360d0a"
+  },
+  {
+    "path_id": 285,
+    "file": "resources.assets",
+    "name": "BuildVersion-Xbox",
+    "size": 21,
+    "looks_json": false,
+    "head_hex": "310d0a3330380d0a4f637420303120323032360d0a"
+  },
+  {
+    "path_id": 286,
+    "file": "resources.assets",
+    "name": "PerformanceTestRunInfo",
+    "size": 3616,
+    "looks_json": true,
+    "head_hex": "7b22546573745375697465223a22222c2244617465223a302c22506c61796572223a7b22446576656c6f706d656e74223a66616c73652c2253637265656e5769"
+  },
+  {
+    "path_id": 287,
+    "file": "resources.assets",
+    "name": "dictionary",
+    "size": 1884963,
+    "looks_json": false,
+    "head_hex": "e0b881e0b881e0b881e0b8a30d0ae0b881e0b881e0b881e0b8ade0b8940d0ae0b881e0b881e0b8882e0d0ae0b881e0b881e0b88a2e0d0ae0b881e0b881e0b895"
+  },
+  {
+    "path_id": 288,
+    "file": "resources.assets",
+    "name": "PerformanceTestRunSettings",
+    "size": 23,
+    "looks_json": true,
+    "head_hex": "7b224d6561737572656d656e74436f756e74223a2d317d"
+  },
+  {
+    "path_id": 289,
+    "file": "resources.assets",
+    "name": "LineBreaking Leading Characters",
+    "size": 95,
+    "looks_json": false,
+    "head_hex": "efbbbf285befbd9be38094e38088e3808ae3808ce3808ee38090e38098e38096e3809de28098e2809cefbd9fc2ab24e28094e280a6e280a5e380b3e380b4e380"
+  },
+  {
+    "path_id": 290,
+    "file": "resources.assets",
+    "name": "BuildVersion-PS5",
+    "size": 27,
+    "looks_json": false,
+    "head_hex": "310d0a3330380d0a4f637420303120323032360d0a310d0a300d0a"
+  },
+  {
+    "path_id": 291,
+    "file": "resources.assets",
+    "name": "package",
+    "size": 931,
+    "looks_json": true,
+    "head_hex": "7b0d0a2020226e616d65223a2022636f6d2e61636567696b6d6f2e736861706573222c0d0a202022646973706c61794e616d65223a2022536861706573222c0d"
+  },
+  {
+    "path_id": 292,
+    "file": "resources.assets",
+    "name": "LineBreaking Following Characters",
+    "size": 269,
+    "looks_json": false,
+    "head_hex": "efbbbf295defbd9de38095e38089e3808be3808de3808fe38091e38099e38097e3809fe28099e2809defbda0c2bbe383bde383bee383bce382a1e382a3e382a5"
+  },
+  {
+    "path_id": 293,
+    "file": "resources.assets",
+    "name": "BuildVersion-NX",
+    "size": 21,
+    "looks_json": false,
+    "head_hex": "310d0a3330380d0a4f637420303120323032360d0a"
+  }
+]

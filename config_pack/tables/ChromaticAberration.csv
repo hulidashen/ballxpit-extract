@@ -1,0 +1,2 @@
+﻿_path_id,_file,m_Name,active,enabled,spectralLut,intensity,fastMode,_odin
+635,resources.assets,ChromaticAberration,1,"{""overrideState"": 1, ""value"": 1}","{""overrideState"": 0, ""value"": {""m_FileID"": 0, ""m_PathID"": 0}, ""defaultState"": 1}","{""overrideState"": 1, ""value"": 0.05000000074505806}","{""overrideState"": 0, ""value"": 0}",

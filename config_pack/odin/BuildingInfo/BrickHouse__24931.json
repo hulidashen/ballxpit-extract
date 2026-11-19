@@ -1,0 +1,34 @@
+{
+  "m_Name": "BrickHouse",
+  "_meta": {
+    "path_id": 24931,
+    "file": "sharedassets1.assets",
+    "assembly": "Assembly-CSharp",
+    "namespace": "",
+    "class": "BuildingInfo",
+    "odin_bytes": 148,
+    "odin_consumed": 148
+  },
+  "odin": {
+    "InnerGrid": {
+      "$type": "System.Boolean[,], mscorlib",
+      "$id": 0,
+      "$items": [
+        [
+          {
+            "ranks": "3|3"
+          },
+          false,
+          true,
+          false,
+          true,
+          true,
+          true,
+          false,
+          true,
+          false
+        ]
+      ]
+    }
+  }
+}

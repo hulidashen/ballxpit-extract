@@ -1,0 +1,126 @@
+﻿/* Ghidra 11.0.3 对 BALL x PIT GameAssembly.dll 的原始反编译输出。整理版见 Source/ 目录。 */
+
+/* ==================== TouchInfo :: public void .ctor(Touch t) { } | RVA 0x3BC510 | VA 0x1803BC510 | Ghidra 函数: TouchInfo$$.ctor ==================== */
+/* WARNING: Type propagation algorithm not settling */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void TouchInfo___ctor(TouchInfo_o *__this,UnityEngine_Touch_o *t,MethodInfo *method)
+
+{
+  float fVar1;
+  int32_t iVar2;
+  float fVar3;
+  float fVar4;
+  float fVar5;
+  float fVar6;
+  float fVar7;
+  float fVar8;
+  float fVar9;
+  int32_t iVar10;
+  int32_t iVar11;
+  
+  Mathk__Log__ICF1633((Il2CppObject *)__this,(MethodInfo *)0x0);
+  fVar1 = (t->fields).m_AzimuthAngle;
+  iVar2 = (t->fields).m_FingerId;
+  fVar3 = (t->fields).m_Position.fields.x;
+  fVar4 = (t->fields).m_Position.fields.y;
+  fVar5 = (t->fields).m_RawPosition.fields.x;
+  (__this->fields).IsDrag = false;
+  (__this->fields).SawLastFrame = true;
+  fVar6 = (t->fields).m_RawPosition.fields.y;
+  fVar7 = (t->fields).m_PositionDelta.fields.x;
+  fVar8 = (t->fields).m_PositionDelta.fields.y;
+  fVar9 = (t->fields).m_TimeDelta;
+  (__this->fields).PressTouch.fields.m_FingerId = iVar2;
+  (__this->fields).PressTouch.fields.m_Position.fields.x = fVar3;
+  (__this->fields).PressTouch.fields.m_Position.fields.y = fVar4;
+  (__this->fields).PressTouch.fields.m_RawPosition.fields.x = fVar5;
+  iVar2 = (t->fields).m_TapCount;
+  iVar10 = (t->fields).m_Phase;
+  iVar11 = (t->fields).m_Type;
+  fVar3 = (t->fields).m_Pressure;
+  (__this->fields).PressTouch.fields.m_RawPosition.fields.y = fVar6;
+  (__this->fields).PressTouch.fields.m_PositionDelta.fields.x = fVar7;
+  (__this->fields).PressTouch.fields.m_PositionDelta.fields.y = fVar8;
+  (__this->fields).PressTouch.fields.m_TimeDelta = fVar9;
+  fVar4 = (t->fields).m_maximumPossiblePressure;
+  fVar5 = (t->fields).m_Radius;
+  fVar6 = (t->fields).m_RadiusVariance;
+  fVar7 = (t->fields).m_AltitudeAngle;
+  (__this->fields).PressTouch.fields.m_TapCount = iVar2;
+  (__this->fields).PressTouch.fields.m_Phase = iVar10;
+  (__this->fields).PressTouch.fields.m_Type = iVar11;
+  (__this->fields).PressTouch.fields.m_Pressure = fVar3;
+  iVar2 = (t->fields).m_FingerId;
+  fVar3 = (t->fields).m_Position.fields.x;
+  fVar8 = (t->fields).m_Position.fields.y;
+  fVar9 = (t->fields).m_RawPosition.fields.x;
+  (__this->fields).PressTouch.fields.m_maximumPossiblePressure = fVar4;
+  (__this->fields).PressTouch.fields.m_Radius = fVar5;
+  (__this->fields).PressTouch.fields.m_RadiusVariance = fVar6;
+  (__this->fields).PressTouch.fields.m_AltitudeAngle = fVar7;
+  (__this->fields).PressTouch.fields.m_AzimuthAngle = fVar1;
+  fVar4 = (t->fields).m_RawPosition.fields.y;
+  fVar5 = (t->fields).m_PositionDelta.fields.x;
+  fVar6 = (t->fields).m_PositionDelta.fields.y;
+  fVar7 = (t->fields).m_TimeDelta;
+  (__this->fields).PrevTouch.fields.m_FingerId = iVar2;
+  (__this->fields).PrevTouch.fields.m_Position.fields.x = fVar3;
+  (__this->fields).PrevTouch.fields.m_Position.fields.y = fVar8;
+  (__this->fields).PrevTouch.fields.m_RawPosition.fields.x = fVar9;
+  iVar2 = (t->fields).m_TapCount;
+  iVar10 = (t->fields).m_Phase;
+  iVar11 = (t->fields).m_Type;
+  fVar3 = (t->fields).m_Pressure;
+  (__this->fields).PrevTouch.fields.m_RawPosition.fields.y = fVar4;
+  (__this->fields).PrevTouch.fields.m_PositionDelta.fields.x = fVar5;
+  (__this->fields).PrevTouch.fields.m_PositionDelta.fields.y = fVar6;
+  (__this->fields).PrevTouch.fields.m_TimeDelta = fVar7;
+  fVar4 = (t->fields).m_maximumPossiblePressure;
+  fVar5 = (t->fields).m_Radius;
+  fVar6 = (t->fields).m_RadiusVariance;
+  fVar7 = (t->fields).m_AltitudeAngle;
+  (__this->fields).PrevTouch.fields.m_TapCount = iVar2;
+  (__this->fields).PrevTouch.fields.m_Phase = iVar10;
+  (__this->fields).PrevTouch.fields.m_Type = iVar11;
+  (__this->fields).PrevTouch.fields.m_Pressure = fVar3;
+  iVar2 = (t->fields).m_FingerId;
+  fVar3 = (t->fields).m_Position.fields.x;
+  fVar8 = (t->fields).m_Position.fields.y;
+  fVar9 = (t->fields).m_RawPosition.fields.x;
+  (__this->fields).PrevTouch.fields.m_maximumPossiblePressure = fVar4;
+  (__this->fields).PrevTouch.fields.m_Radius = fVar5;
+  (__this->fields).PrevTouch.fields.m_RadiusVariance = fVar6;
+  (__this->fields).PrevTouch.fields.m_AltitudeAngle = fVar7;
+  (__this->fields).PrevTouch.fields.m_AzimuthAngle = fVar1;
+  fVar4 = (t->fields).m_RawPosition.fields.y;
+  fVar5 = (t->fields).m_PositionDelta.fields.x;
+  fVar6 = (t->fields).m_PositionDelta.fields.y;
+  fVar7 = (t->fields).m_TimeDelta;
+  (__this->fields).CurTouch.fields.m_FingerId = iVar2;
+  (__this->fields).CurTouch.fields.m_Position.fields.x = fVar3;
+  (__this->fields).CurTouch.fields.m_Position.fields.y = fVar8;
+  (__this->fields).CurTouch.fields.m_RawPosition.fields.x = fVar9;
+  iVar2 = (t->fields).m_TapCount;
+  iVar10 = (t->fields).m_Phase;
+  iVar11 = (t->fields).m_Type;
+  fVar3 = (t->fields).m_Pressure;
+  (__this->fields).CurTouch.fields.m_RawPosition.fields.y = fVar4;
+  (__this->fields).CurTouch.fields.m_PositionDelta.fields.x = fVar5;
+  (__this->fields).CurTouch.fields.m_PositionDelta.fields.y = fVar6;
+  (__this->fields).CurTouch.fields.m_TimeDelta = fVar7;
+  fVar4 = (t->fields).m_maximumPossiblePressure;
+  fVar5 = (t->fields).m_Radius;
+  fVar6 = (t->fields).m_RadiusVariance;
+  fVar7 = (t->fields).m_AltitudeAngle;
+  (__this->fields).CurTouch.fields.m_TapCount = iVar2;
+  (__this->fields).CurTouch.fields.m_Phase = iVar10;
+  (__this->fields).CurTouch.fields.m_Type = iVar11;
+  (__this->fields).CurTouch.fields.m_Pressure = fVar3;
+  (__this->fields).CurTouch.fields.m_maximumPossiblePressure = fVar4;
+  (__this->fields).CurTouch.fields.m_Radius = fVar5;
+  (__this->fields).CurTouch.fields.m_RadiusVariance = fVar6;
+  (__this->fields).CurTouch.fields.m_AltitudeAngle = fVar7;
+  (__this->fields).CurTouch.fields.m_AzimuthAngle = fVar1;
+  return;
+}

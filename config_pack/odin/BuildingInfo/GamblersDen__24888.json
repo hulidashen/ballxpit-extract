@@ -1,0 +1,31 @@
+{
+  "m_Name": "GamblersDen",
+  "_meta": {
+    "path_id": 24888,
+    "file": "sharedassets1.assets",
+    "assembly": "Assembly-CSharp",
+    "namespace": "",
+    "class": "BuildingInfo",
+    "odin_bytes": 142,
+    "odin_consumed": 142
+  },
+  "odin": {
+    "InnerGrid": {
+      "$type": "System.Boolean[,], mscorlib",
+      "$id": 0,
+      "$items": [
+        [
+          {
+            "ranks": "3|2"
+          },
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ]
+      ]
+    }
+  }
+}

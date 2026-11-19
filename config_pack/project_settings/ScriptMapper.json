@@ -1,0 +1,5024 @@
+{
+  "m_Name": "ScriptMapper",
+  "_file": "globalgamemanagers",
+  "path_id": 5,
+  "data": {
+    "m_Shaders": {
+      "m_ObjectToName": [
+        [
+          {
+            "m_FileID": 1,
+            "m_PathID": 17
+          },
+          "Hidden/InternalErrorShader"
+        ],
+        [
+          {
+            "m_FileID": 1,
+            "m_PathID": 68
+          },
+          "Hidden/InternalClear"
+        ],
+        [
+          {
+            "m_FileID": 1,
+            "m_PathID": 69
+          },
+          "Hidden/Internal-Colored"
+        ],
+        [
+          {
+            "m_FileID": 1,
+            "m_PathID": 70
+          },
+          "Hidden/Internal-Loading"
+        ],
+        [
+          {
+            "m_FileID": 1,
+            "m_PathID": 10101
+          },
+          "GUI/Text Shader"
+        ],
+        [
+          {
+            "m_FileID": 1,
+            "m_PathID": 10755
+          },
+          "Hidden/FrameDebuggerRenderTargetDisplay"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Diffuse Fast"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Bumped Diffuse"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Specular"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Bumped Specular"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Diffuse Detail"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 6
+          },
+          "Legacy Shaders/VertexLit"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 7
+          },
+          "Legacy Shaders/Diffuse"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Parallax Diffuse"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Parallax Specular"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Self-Illumin/Diffuse"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Self-Illumin/Bumped Diffuse"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Self-Illumin/Specular"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Self-Illumin/Bumped Specular"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Self-Illumin/VertexLit"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Self-Illumin/Parallax Diffuse"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Self-Illumin/Parallax Specular"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 19
+          },
+          "Hidden/Internal-StencilWrite"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Reflective/Diffuse"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Reflective/Bumped Diffuse"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Reflective/Specular"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Reflective/Bumped Specular"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Reflective/VertexLit"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Reflective/Bumped Unlit"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Reflective/Bumped VertexLit"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Reflective/Parallax Diffuse"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Reflective/Parallax Specular"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Transparent/Diffuse"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Transparent/Bumped Diffuse"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Transparent/Specular"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Transparent/Bumped Specular"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 110
+          },
+          "Legacy Shaders/Transparent/VertexLit"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Transparent/Parallax Diffuse"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Transparent/Parallax Specular"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Lightmapped/VertexLit"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Lightmapped/Diffuse"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Lightmapped/Bumped Diffuse"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Lightmapped/Specular"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Lightmapped/Bumped Specular"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Standard (Specular setup)"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1819
+          },
+          "Standard"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Autodesk Interactive"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Transparent/Cutout/VertexLit"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Transparent/Cutout/Diffuse"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Transparent/Cutout/Bumped Diffuse"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Transparent/Cutout/Specular"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Transparent/Cutout/Bumped Specular"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 62
+          },
+          "Hidden/Internal-DepthNormalsTexture"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 64
+          },
+          "Hidden/Internal-ScreenSpaceShadows"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 65
+          },
+          "Hidden/Internal-CombineDepthNormals"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 66
+          },
+          "Hidden/BlitCopy"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 67
+          },
+          "Hidden/BlitCopyDepth"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 68
+          },
+          "Hidden/ConvertTexture"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 69
+          },
+          "Hidden/Internal-DeferredShading"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 74
+          },
+          "Hidden/Internal-DeferredReflections"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 75
+          },
+          "Hidden/Internal-MotionVectors"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Decal"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "FX/Flare"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 102
+          },
+          "Hidden/Internal-Flare"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Skybox/Cubemap"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Skybox/6 Sided"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 105
+          },
+          "Hidden/Internal-Halo"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1820
+          },
+          "Skybox/Procedural"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 107
+          },
+          "Hidden/BlitCopyWithDepth"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Skybox/Panoramic"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 109
+          },
+          "Hidden/BlitToDepth"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 110
+          },
+          "Hidden/BlitToDepth_MSAA"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 111
+          },
+          "Hidden/BlitCopyHDRTonemap"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/BlitCopyHDRTonemappedToHDRTonemap"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 113
+          },
+          "Hidden/Internal-DebugPattern"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/BlitCopyHDRTonemappedToSDR"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 111
+          },
+          "Legacy Shaders/Particles/Additive"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Particles/~Additive-Multiply"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Particles/Additive (Soft)"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Particles/Alpha Blended"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Particles/Multiply"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Particles/Multiply (Double)"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1821
+          },
+          "Legacy Shaders/Particles/Alpha Blended Premultiply"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Particles/VertexLit Blended"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Particles/Anim Alpha Blended"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1822
+          },
+          "Particles/Standard Surface"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1823
+          },
+          "Particles/Standard Unlit"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 9000
+          },
+          "Hidden/Internal-GUITextureClip"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 9001
+          },
+          "Hidden/Internal-GUITextureClipText"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 9002
+          },
+          "Hidden/Internal-GUITexture"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 9003
+          },
+          "Hidden/Internal-GUITextureBlit"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 9004
+          },
+          "Hidden/Internal-GUIRoundedRect"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 9007
+          },
+          "Hidden/Internal-GUIRoundedRectWithColorPerBorder"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 9100
+          },
+          "Hidden/Internal-UIRDefault"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 9101
+          },
+          "Hidden/Internal-UIRAtlasBlitCopy"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 9102
+          },
+          "Hidden/Internal-UIRDefaultWorld"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1824
+          },
+          "Hidden/UIElements/EditorUIE"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/Internal-UIE-ColorConversionBlit"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/Nature/Terrain/Utilities"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/TerrainEngine/Details/Vertexlit"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/TerrainEngine/Details/WavingDoublePass"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/TerrainEngine/Details/BillboardWavingDoublePass"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/TerrainEngine/Splatmap/Diffuse-AddPass"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/TerrainEngine/Splatmap/Diffuse-Base"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Nature/Terrain/Diffuse"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/TerrainEngine/Splatmap/Diffuse-BaseGen"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/TerrainEngine/BillboardTree"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/Nature/Tree Soft Occlusion Bark Rendertex"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Nature/Tree Soft Occlusion Bark"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/Nature/Tree Soft Occlusion Leaves Rendertex"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Nature/Tree Soft Occlusion Leaves"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Legacy Shaders/Transparent/Cutout/Soft Edge Unlit"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/TerrainEngine/CameraFacingBillboardTree"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Nature/Tree Creator Bark"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Nature/Tree Creator Leaves"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/Nature/Tree Creator Bark Rendertex"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/Nature/Tree Creator Leaves Rendertex"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/Nature/Tree Creator Bark Optimized"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/Nature/Tree Creator Leaves Optimized"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Nature/Tree Creator Leaves Fast"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/Nature/Tree Creator Leaves Fast Optimized"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/Nature/Tree Creator Albedo Rendertex"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/Nature/Tree Creator Normal Rendertex"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Nature/Terrain/Specular"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/TerrainEngine/Splatmap/Specular-AddPass"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/TerrainEngine/Splatmap/Specular-Base"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Nature/Terrain/Standard"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/TerrainEngine/Splatmap/Standard-AddPass"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/TerrainEngine/Splatmap/Standard-Base"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/TerrainEngine/Splatmap/Standard-BaseGen"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Mobile/Skybox"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Mobile/VertexLit"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Mobile/Diffuse"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Mobile/Bumped Diffuse"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Mobile/Bumped Specular"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Mobile/Bumped Specular (1 Directional Realtime Light)"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Mobile/VertexLit (Only Directional Lights)"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Mobile/Unlit (Supports Lightmap)"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 112
+          },
+          "Mobile/Particles/Additive"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Mobile/Particles/Alpha Blended"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Mobile/Particles/VertexLit Blended"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Mobile/Particles/Multiply"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Unlit/Transparent"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Unlit/Transparent Cutout"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Unlit/Texture"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 10753
+          },
+          "Sprites/Default"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Unlit/Color"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 10757
+          },
+          "Sprites/Mask"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "UI/Unlit/Transparent"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "UI/Unlit/Detail"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "UI/Unlit/Text"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "UI/Unlit/Text Detail"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "UI/Lit/Transparent"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "UI/Lit/Bumped"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "UI/Lit/Detail"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "UI/Lit/Refraction"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "UI/Lit/Refraction Detail"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 10770
+          },
+          "UI/Default"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "UI/Default Font"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 10783
+          },
+          "UI/DefaultETC1"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/UI/CompositeOverdraw"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/UI/Overdraw"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Sprites/Diffuse"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Nature/SpeedTree"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Nature/SpeedTree Billboard"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Nature/SpeedTree8"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Nature/SpeedTree9"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/GIDebug/TextureUV"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/GIDebug/ShowLightMask"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/GIDebug/UV1sAsPositions"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/GIDebug/VertexColors"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 15104
+          },
+          "Hidden/CubeBlur"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 15105
+          },
+          "Hidden/CubeCopy"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 15106
+          },
+          "Hidden/CubeBlend"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "VR/SpatialMapping/Occlusion"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "VR/SpatialMapping/Wireframe"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 15304
+          },
+          "Hidden/VR/BlitTexArraySlice"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/VR/Internal-VRDistortion"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/VR/BlitTexArraySliceToDepth"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/VR/BlitTexArraySliceToDepth_MSAA"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 15308
+          },
+          "Hidden/Internal-ODSWorldTexture"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 15309
+          },
+          "Hidden/Internal-CubemapToEquirect"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 15312
+          },
+          "Hidden/VR/BlitFromTex2DToTexArraySlice"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/VR/BlitCopyHDRTonemapTexArraySlice"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/VR/BlitCopyHDRTonemappedToHDRTonemapTexArraySlice"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/VR/BlitCopyHDRTonemappedToSDRTexArraySlice"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 16000
+          },
+          "Hidden/VideoComposite"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 16001
+          },
+          "Hidden/VideoDecode"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/VideoDecodeOSX"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/VideoDecodeAndroid"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 17000
+          },
+          "Hidden/Compositing"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/TerrainEngine/PaintHeight"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/TerrainEngine/HeightBlitCopy"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/TerrainEngine/GenerateNormalmap"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/TerrainEngine/TerrainLayerUtils"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/TerrainEngine/BrushPreview"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/TerrainEngine/CrossBlendNeighbors"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/TerrainEngine/TerrainBlitCopyZWrite"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/TextCore/Distance Field"
+        ],
+        [
+          {
+            "m_FileID": 2,
+            "m_PathID": 19011
+          },
+          "Hidden/TextCore/Distance Field SSD"
+        ],
+        [
+          {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "Hidden/TextCore/Sprite"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1832
+          },
+          "RectDangerArea"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2160
+          },
+          "FusionBarHorizontal"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 164
+          },
+          "Shapes/Line 3D Opaque"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2014
+          },
+          "FireballProjectile"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2162
+          },
+          "EvolutionChamber"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2156
+          },
+          "Hidden/PostProcessing/FinalPass"
+        ],
+        [
+          {
+            "m_FileID": 5,
+            "m_PathID": 40
+          },
+          "Custom/CoolSprite"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1909
+          },
+          "LifeStealTrail"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1940
+          },
+          "PlayerShield"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1968
+          },
+          "NukeBall"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1912
+          },
+          "Hidden/PostProcessing/Uber"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1910
+          },
+          "Glass"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2147
+          },
+          "PoisonTrail"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2032
+          },
+          "BleedingBall"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1876
+          },
+          "ShroomCBAura"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2131
+          },
+          "BuildingsMovement"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1982
+          },
+          "SnakeSand"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 268
+          },
+          "Shapes/Cuboid Screen"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2133
+          },
+          "HealArea"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 169
+          },
+          "Shapes/Polygon Subtractive"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 168
+          },
+          "Shapes/Texture Additive"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 143
+          },
+          "Shapes/Torus Multiplicative"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 113
+          },
+          "Shapes/Line 2D Subtractive"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2013
+          },
+          "Projectile3DAura"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 223
+          },
+          "Shapes/Regular Polygon Darken"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2096
+          },
+          "MausoleumFog"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2087
+          },
+          "SunTrail"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1936
+          },
+          "FreezeBall"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 114
+          },
+          "Shapes/Line 2D ColorBurn"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2112
+          },
+          "BlackHole"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1941
+          },
+          "BasicTrail"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1942
+          },
+          "FleshMound"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 127
+          },
+          "Shapes/Rect Multiplicative"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2148
+          },
+          "RampBasedColor"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2058
+          },
+          "BaseShaderOptimizedSkinnedInstancing_Crackable"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2127
+          },
+          "PickupShader"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1920
+          },
+          "3DSmoke"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2062
+          },
+          "DragonPrince"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 239
+          },
+          "Shapes/Sphere LinearBurn"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1998
+          },
+          "StormAOEFill"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1976
+          },
+          "DirtParticle"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2105
+          },
+          "Sandstorm"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1935
+          },
+          "InfernoAOEFill"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 279
+          },
+          "Shapes/Torus Darken"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 204
+          },
+          "Shapes/Triangle Subtractive"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 161
+          },
+          "Shapes/Cone Screen"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1945
+          },
+          "Hidden/PostProcessing/CopyStd"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2072
+          },
+          "TimeStop"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1914
+          },
+          "MosquitoKing"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2067
+          },
+          "UIFusionOrbs"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2082
+          },
+          "Hidden/PostProcessing/Bloom"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1899
+          },
+          "MagmaBall"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 188
+          },
+          "Shapes/Triangle ColorBurn"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 219
+          },
+          "Shapes/Line 3D Screen"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1932
+          },
+          "FlashTrail"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2138
+          },
+          "Hidden/PostProcessing/CopyStdFromDoubleWide"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 128
+          },
+          "Shapes/Triangle Darken"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 274
+          },
+          "Shapes/Regular Polygon ColorDodge"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 243
+          },
+          "Shapes/Rect Subtractive"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 196
+          },
+          "Shapes/Quad Subtractive"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2050
+          },
+          "VertexColorTrail"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1944
+          },
+          "RectDangerAreaLine"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1957
+          },
+          "Ballbase"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2004
+          },
+          "SpriteSheetBase"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1864
+          },
+          "OvergrowthAOE"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1886
+          },
+          "LevelProgressBar"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1934
+          },
+          "LightBall"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 181
+          },
+          "Shapes/Cuboid Transparent"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 183
+          },
+          "Shapes/Regular Polygon Additive"
+        ],
+        [
+          {
+            "m_FileID": 5,
+            "m_PathID": 39
+          },
+          "FusionBackground"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 227
+          },
+          "Shapes/Sphere Opaque"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 210
+          },
+          "Shapes/Triangle Additive"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 135
+          },
+          "Shapes/Cuboid Multiplicative"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2061
+          },
+          "Maggot"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1923
+          },
+          "TitleVFX"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1873
+          },
+          "OvergrowthPlants"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 260
+          },
+          "Shapes/Polygon Additive"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1889
+          },
+          "MeteorTrail"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1913
+          },
+          "HemorrhageTrail"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 234
+          },
+          "Shapes/Quad Darken"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 150
+          },
+          "Shapes/Cone ColorBurn"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1888
+          },
+          "SwampBall"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1844
+          },
+          "WaterSplash"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2146
+          },
+          "WindBallOuterAura"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2065
+          },
+          "MagmaEnviro"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1843
+          },
+          "IntroShaderOptimized_NoRainbow"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2161
+          },
+          "FlashBall"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2001
+          },
+          "TsunamiSplash"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1950
+          },
+          "BasicSmokeParticle"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1997
+          },
+          "Noxious"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2006
+          },
+          "CellBall"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2054
+          },
+          "BerserkAura"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2026
+          },
+          "IceBall"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 280
+          },
+          "Shapes/Line 3D Subtractive"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 220
+          },
+          "AllIn1SpriteShader/AllIn1SpriteShaderUiMask"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1956
+          },
+          "BabyBallTrail"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 245
+          },
+          "Shapes/Cuboid Darken"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 136
+          },
+          "Shapes/Disc Screen"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2042
+          },
+          "Armageddon"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2055
+          },
+          "Hidden/PostProcessing/Debug/Vectorscope"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2088
+          },
+          "SoftSmoke"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 154
+          },
+          "Shapes/Regular Polygon Lighten"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2152
+          },
+          "IntroSkybox"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2077
+          },
+          "LightRaysParticle"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2037
+          },
+          "EndSequenceMeteorAura"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1965
+          },
+          "ArmageddonSmoke"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1961
+          },
+          "GearAura"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 214
+          },
+          "Shapes/Cone Lighten"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2111
+          },
+          "EggsacSilk"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 141
+          },
+          "Shapes/Disc Opaque"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2031
+          },
+          "VillagersSmoke"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2137
+          },
+          "TsunamiProjectileParticle"
+        ],
+        [
+          {
+            "m_FileID": 5,
+            "m_PathID": 37
+          },
+          "WaterSplashParticles"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 251
+          },
+          "Shapes/Polyline 2D Additive"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1989
+          },
+          "TsunamiProjectile"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1915
+          },
+          "BerserkEye"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2036
+          },
+          "Hidden/Sirenix/SdfIconShader"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 147
+          },
+          "Shapes/Polygon LinearBurn"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 194
+          },
+          "Shapes/Line 3D Transparent"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2118
+          },
+          "DottedLine"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1948
+          },
+          "ElementalBall"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1853
+          },
+          "ColliderViz"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 230
+          },
+          "Shapes/Line 3D Darken"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 198
+          },
+          "Shapes/Torus Subtractive"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 264
+          },
+          "Shapes/Disc Multiplicative"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2047
+          },
+          "Wraith"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 213
+          },
+          "Shapes/Regular Polygon Transparent"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1954
+          },
+          "NukeCloud"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1827
+          },
+          "NoxiousAOERing"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 144
+          },
+          "Shapes/Polygon Multiplicative"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2059
+          },
+          "DirtParticles"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 122
+          },
+          "Shapes/Polygon Opaque"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 184
+          },
+          "Shapes/Triangle LinearBurn"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 162
+          },
+          "Shapes/Regular Polygon ColorBurn"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2068
+          },
+          "GhostBall"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2117
+          },
+          "ForceBallAura"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 119
+          },
+          "Shapes/Rect LinearBurn"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1845
+          },
+          "Hidden/PostProcessing/DepthOfField"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 226
+          },
+          "Shapes/Triangle Opaque"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2145
+          },
+          "Steam"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2092
+          },
+          "RainbowFlame"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2021
+          },
+          "FrozenFire"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2129
+          },
+          "TeleportWave"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1928
+          },
+          "BerserklAuraPixelAura"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1963
+          },
+          "Hidden/PostProcessing/DiscardAlpha"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2071
+          },
+          "VampireLordAura"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2110
+          },
+          "Quicksand"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 224
+          },
+          "Shapes/Quad Transparent"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2084
+          },
+          "OuterHemorrhage"
+        ],
+        [
+          {
+            "m_FileID": 5,
+            "m_PathID": 38
+          },
+          "UIBurstCone"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 231
+          },
+          "Shapes/Quad LinearBurn"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2121
+          },
+          "SacrificeBallRework"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 270
+          },
+          "Shapes/Disc ColorDodge"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1929
+          },
+          "RainbowMeteor"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1871
+          },
+          "FireworksFire"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1960
+          },
+          "SolidPixelTrail"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1831
+          },
+          "DarkFog"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1896
+          },
+          "VoidPuddle"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1959
+          },
+          "PlatformSorroundings"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2035
+          },
+          "FireTrail"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2164
+          },
+          "LightRays"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 276
+          },
+          "Shapes/Torus Lighten"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1856
+          },
+          "MeteorAura"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 170
+          },
+          "Shapes/Line 2D LinearBurn"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 177
+          },
+          "Shapes/Polyline 2D Screen"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2089
+          },
+          "LineRendererSmoke"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1999
+          },
+          "VoidBackgroundEndSequence"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2019
+          },
+          "BallAura"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2057
+          },
+          "WarpTeleport"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 133
+          },
+          "Shapes/Sphere ColorBurn"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2130
+          },
+          "VoidBackground"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2049
+          },
+          "DirtParticlesRampBased"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1890
+          },
+          "BlindStatusBall"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 182
+          },
+          "Shapes/Regular Polygon Subtractive"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 157
+          },
+          "Shapes/Cuboid LinearBurn"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 253
+          },
+          "BaseShaderWhiteMask"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2027
+          },
+          "CurseStatus"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1943
+          },
+          "SolidTrail"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1971
+          },
+          "SwampBlob"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1862
+          },
+          "RadioactiveBall"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 233
+          },
+          "Shapes/Disc LinearBurn"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2024
+          },
+          "DarkBall"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1878
+          },
+          "IcicleProjectile"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1875
+          },
+          "IceShieldBaseParticle"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1885
+          },
+          "EggSacParticle"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 265
+          },
+          "Shapes/Disc Additive"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2078
+          },
+          "PixelatedStorm"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1994
+          },
+          "OuterWind"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2094
+          },
+          "BroodMother"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1854
+          },
+          "QuadAura"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2128
+          },
+          "FruitBall"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1877
+          },
+          "BuildingShaderHueShift"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2075
+          },
+          "Whirlpool"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2126
+          },
+          "ManaBorderUI"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2070
+          },
+          "BombBall"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2135
+          },
+          "FusionTrail Alt"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 156
+          },
+          "Shapes/Triangle Lighten"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 212
+          },
+          "Shapes/Texture Lighten"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2008
+          },
+          "CastleBossProjectile"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1842
+          },
+          "Hidden/PostProcessing/GrainBaker"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1874
+          },
+          "FrozenFireEmbers"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2119
+          },
+          "LaserEmissive"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 205
+          },
+          "Shapes/Quad Lighten"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2064
+          },
+          "Hidden/PostProcessing/Debug/LightMeter"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2113
+          },
+          "FireballParticles"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1850
+          },
+          "NoxiousAura"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2083
+          },
+          "RocklProjectile"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1852
+          },
+          "LightAura"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 126
+          },
+          "Shapes/Line 3D LinearBurn"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2043
+          },
+          "Stalagmite"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1838
+          },
+          "PoisonBall"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1980
+          },
+          "Leech"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 277
+          },
+          "Shapes/Torus ColorBurn"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1951
+          },
+          "Fusion Orbs Alt"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1996
+          },
+          "SpiderQueen"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 232
+          },
+          "BaseShaderWhiteMaskMovement"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1919
+          },
+          "VampireBaseShader"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2000
+          },
+          "LovestruckBall"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 255
+          },
+          "Shapes/Line 2D Additive"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1846
+          },
+          "CharAura"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1967
+          },
+          "WaterTrail"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 242
+          },
+          "Hidden/Amplify Occlusion/Occlusion"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1977
+          },
+          "GhostTrail"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1892
+          },
+          "BerserkFlame"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1891
+          },
+          "BubbleSmoke"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2107
+          },
+          "BMBall"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 166
+          },
+          "Shapes/Polygon Lighten"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1834
+          },
+          "ShroomCannonball"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 140
+          },
+          "Shapes/Disc Subtractive"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 120
+          },
+          "Shapes/Disc Transparent"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 197
+          },
+          "Shapes/Line 3D ColorDodge"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2038
+          },
+          "WoodBall"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1995
+          },
+          "BombParticles"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 189
+          },
+          "Hidden/Amplify Occlusion/Blur"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 173
+          },
+          "Shapes/Disc ColorBurn"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1833
+          },
+          "BatShader"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2015
+          },
+          "FrozenFireEmbersParticles"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 257
+          },
+          "Shapes/Cone Transparent"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 240
+          },
+          "Shapes/Cuboid Lighten"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 217
+          },
+          "Shapes/Sphere Darken"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 221
+          },
+          "Shapes/Sphere Lighten"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 244
+          },
+          "Shapes/Cone Darken"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2093
+          },
+          "LevelSelectionRainbowAura"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 146
+          },
+          "Shapes/Texture Darken"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 138
+          },
+          "Shapes/Torus ColorDodge"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1986
+          },
+          "PoisonBubbles"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 115
+          },
+          "Shapes/Torus LinearBurn"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2017
+          },
+          "BaseShaderOptimizedSkinnedInstancing_Inviz_NoCracks"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2081
+          },
+          "PickupHueShift"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2048
+          },
+          "HeartBeat"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 228
+          },
+          "Shapes/Texture Screen"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1946
+          },
+          "LightRaysParticles"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1849
+          },
+          "MenuButtonHalf"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1848
+          },
+          "RockProjectileAura"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1851
+          },
+          "WaterBall"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1841
+          },
+          "BleedingTrail"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1835
+          },
+          "LayeredSmoke"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1860
+          },
+          "RainbowAura"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 175
+          },
+          "Shapes/Sphere ColorDodge"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2132
+          },
+          "HealthPotion"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1903
+          },
+          "RainbowSoftTrail"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 160
+          },
+          "Shapes/Sphere Subtractive"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2134
+          },
+          "FusionShine"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1907
+          },
+          "StormAOERing"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 116
+          },
+          "Shapes/Triangle Multiplicative"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 209
+          },
+          "Shapes/Polyline 2D Transparent"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1937
+          },
+          "ElectricAOE"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1847
+          },
+          "ImpactFlare"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 256
+          },
+          "Shapes/Cuboid Subtractive"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 271
+          },
+          "Shapes/Texture Opaque"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2141
+          },
+          "SacrificeBalAura"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1981
+          },
+          "SnakeEyes"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 129
+          },
+          "Shapes/Rect Lighten"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2046
+          },
+          "ProjectileAura"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1930
+          },
+          "FloorFog"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 211
+          },
+          "Shapes/Rect Opaque"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1858
+          },
+          "SunAura"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1983
+          },
+          "Hidden/PostProcessing/MultiScaleVO"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 269
+          },
+          "Shapes/Cuboid ColorDodge"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1898
+          },
+          "DarkAura"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1855
+          },
+          "LanternGlow"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 117
+          },
+          "Shapes/Cuboid Opaque"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 263
+          },
+          "Shapes/Polyline 2D LinearBurn"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2120
+          },
+          "Flame"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1883
+          },
+          "GlacierDropBase"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2011
+          },
+          "PoisonSmoke"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1921
+          },
+          "StoneBall"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 246
+          },
+          "Shapes/Texture ColorDodge"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2142
+          },
+          "BaseShaderOptimized_NoCracks"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2060
+          },
+          "FusionUIButtonVertical"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1973
+          },
+          "IceSpikeBase"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 218
+          },
+          "AllIn1SpriteShader/AllIn1SpriteShader"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2114
+          },
+          "Hidden/PostProcessing/ScalableAO"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2123
+          },
+          "WindBallContour"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 118
+          },
+          "Shapes/Sphere Screen"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2106
+          },
+          "WindColumnTrail"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2079
+          },
+          "VIrusBall"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 137
+          },
+          "Shapes/Line 2D Screen"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2040
+          },
+          "CircularDangerAreaLine"
+        ],
+        [
+          {
+            "m_FileID": 6,
+            "m_PathID": 73
+          },
+          "BuildingEnviro"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1938
+          },
+          "WaterfallParticle"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2124
+          },
+          "OffspringMain"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1895
+          },
+          "Hidden/PostProcessing/MotionBlur"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2091
+          },
+          "EnemyRainbow"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2154
+          },
+          "Shine"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 236
+          },
+          "Shapes/Rect Additive"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2034
+          },
+          "Custom/OutlinedImgUI"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2009
+          },
+          "Hidden/PostProcessing/SubpixelMorphologicalAntialiasing"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 145
+          },
+          "Shapes/Cone Additive"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1987
+          },
+          "PitFog"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2155
+          },
+          "RainbowTeleportTrail"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1906
+          },
+          "Hidden/PostProcessing/Texture2DLerp"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 201
+          },
+          "Pixelate"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1894
+          },
+          "IntroMeteor"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1905
+          },
+          "Clouds"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1991
+          },
+          "XPCube"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1869
+          },
+          "IntroSmoke"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1984
+          },
+          "Overgrowth"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 148
+          },
+          "Shapes/Torus Transparent"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2143
+          },
+          "PowerUpAura"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2101
+          },
+          "SandstormTrail"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1926
+          },
+          "Hidden/PostProcessing/DeferredFog"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 241
+          },
+          "Shapes/Quad ColorDodge"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 262
+          },
+          "Shapes/Rect Screen"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1939
+          },
+          "BuildingShaderScrollingTexture"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2069
+          },
+          "ParticleShockwave"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2073
+          },
+          "BaseProjectile"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1927
+          },
+          "ForceBall"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1925
+          },
+          "VFX/SteamParticlesOptimized"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 203
+          },
+          "Shapes/Texture Transparent"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1992
+          },
+          "IronBall"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 272
+          },
+          "AllIn1SpriteShader/AllIn1SpriteShaderScaledTime"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1969
+          },
+          "OuterFlash"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 202
+          },
+          "Shapes/Quad ColorBurn"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2144
+          },
+          "GlacierRework"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1964
+          },
+          "Phantom"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 273
+          },
+          "Shapes/Line 2D Opaque"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2099
+          },
+          "BaseShader"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 229
+          },
+          "Shapes/Quad Multiplicative"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1830
+          },
+          "LandslideBall"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1990
+          },
+          "Flash"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2025
+          },
+          "TimeSropAura"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 278
+          },
+          "Shapes/Rect ColorBurn"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 139
+          },
+          "Shapes/Line 3D ColorBurn"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1949
+          },
+          "Hidden/Sirenix/SpinningShader"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1955
+          },
+          "NoxiousAOEFill"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 167
+          },
+          "Shapes/Polygon Darken"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2020
+          },
+          "SmokeRampTrail"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1863
+          },
+          "ExtraDepthPass"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1902
+          },
+          "ShroomShockwave"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 191
+          },
+          "Shapes/Regular Polygon Opaque"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1866
+          },
+          "BleedDrops"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 152
+          },
+          "Shapes/Texture Subtractive"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1897
+          },
+          "Hemorrhage"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2122
+          },
+          "BrightSpike"
+        ],
+        [
+          {
+            "m_FileID": 5,
+            "m_PathID": 36
+          },
+          "WaterRipplesParticles"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1887
+          },
+          "TitleVFXMinorGlow"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 238
+          },
+          "Shapes/Rect ColorDodge"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1952
+          },
+          "ArrowCone"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1947
+          },
+          "Buildings"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2052
+          },
+          "TitleBackground"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1879
+          },
+          "EnemyBall"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1828
+          },
+          "Hidden/PostProcessing/CopyStdFromTexArray"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 237
+          },
+          "Shapes/Triangle ColorDodge"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 185
+          },
+          "CRT"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 186
+          },
+          "Shapes/Torus Additive"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1881
+          },
+          "IcePatch"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2003
+          },
+          "Hidden/PostProcessing/Lut2DBaker"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 247
+          },
+          "Shapes/Line 2D Darken"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 225
+          },
+          "Shapes/Polygon Transparent"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1872
+          },
+          "FloorDisplacement"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1933
+          },
+          "VillageCharacter"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 178
+          },
+          "Shapes/Quad Screen"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 132
+          },
+          "Shapes/Polygon ColorBurn"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 163
+          },
+          "Shapes/Triangle Transparent"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2116
+          },
+          "OffspringAura"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 172
+          },
+          "Shapes/Line 3D Lighten"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 179
+          },
+          "Shapes/Cuboid Additive"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 208
+          },
+          "Shapes/Disc Lighten"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2136
+          },
+          "IceShieldBase"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2074
+          },
+          "Hidden/PostProcessing/Debug/Overlays"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1826
+          },
+          "BuildingsSmoke"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2108
+          },
+          "SteamAura"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 125
+          },
+          "Shapes/Line 3D Additive"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2066
+          },
+          "WaterSpit"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2076
+          },
+          "BuildingOverlay"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2063
+          },
+          "FakeLight"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 193
+          },
+          "Shapes/Triangle Screen"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 267
+          },
+          "Shapes/Regular Polygon Screen"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2149
+          },
+          "MagmaPatch"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1975
+          },
+          "SolidDarkAura"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1908
+          },
+          "IntroShaderOptimized"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1884
+          },
+          "IronProjectile"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2085
+          },
+          "PlayerShieldBase"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2044
+          },
+          "CircularDangerArea"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1859
+          },
+          "MaggotProc"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2022
+          },
+          "StalagmiteParticle"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1836
+          },
+          "Laser"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2097
+          },
+          "ShockwaveDistort"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 153
+          },
+          "Shapes/Texture ColorBurn"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 216
+          },
+          "Shapes/Texture Multiplicative"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1962
+          },
+          "SteamParticles"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2007
+          },
+          "FlickerGlass"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 158
+          },
+          "Shapes/Polyline 2D Multiplicative"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1880
+          },
+          "HemorrhageTrail"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1953
+          },
+          "Hidden/PostProcessing/TemporalAntialiasing"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1917
+          },
+          "SnakeShader"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1840
+          },
+          "SpaWater"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2033
+          },
+          "OuterSandstorm"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1882
+          },
+          "BarFillUI"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2090
+          },
+          "LightTrail"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2023
+          },
+          "WaterfallBall"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2159
+          },
+          "Hidden/PostProcessing/ScreenSpaceReflections"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1870
+          },
+          "MenuButton"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 195
+          },
+          "Shapes/Line 2D Lighten"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2098
+          },
+          "WindBall"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2056
+          },
+          "Earthquake"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2102
+          },
+          "Hidden/PostProcessing/Copy"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2151
+          },
+          "RotBall"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2018
+          },
+          "TimeSnareFresnel"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2125
+          },
+          "SunBall"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2016
+          },
+          "BaseShaderOptimizedSkinnedInstancing_NoCracks"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1829
+          },
+          "LovestruckFill"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1958
+          },
+          "FireAura"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2163
+          },
+          "WarpBall"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 252
+          },
+          "Shapes/Disc Darken"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1901
+          },
+          "StormAura"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2139
+          },
+          "SpeedyAura"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 131
+          },
+          "TextMeshPro/Bitmap"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2150
+          },
+          "BabyBall"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 259
+          },
+          "Shapes/Polygon ColorDodge"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1978
+          },
+          "MagmaBlob"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2103
+          },
+          "HeartBillboard"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2002
+          },
+          "ElectricBall"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 123
+          },
+          "Shapes/Cone LinearBurn"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2039
+          },
+          "TsunamiBallOuter"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2080
+          },
+          "UIVoidBackground"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2041
+          },
+          "BossIceShield"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2045
+          },
+          "SacrificeInnerAura"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1857
+          },
+          "EarthquakeAOE"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 155
+          },
+          "Shapes/Cuboid ColorBurn"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1985
+          },
+          "LeechStatusParticle"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 235
+          },
+          "Shapes/Quad Opaque"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 190
+          },
+          "Shapes/Rect Darken"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1974
+          },
+          "ShroomTar"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 174
+          },
+          "Shapes/Texture LinearBurn"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1970
+          },
+          "VillageGodRaysLightHouse"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1922
+          },
+          "InfernoAOERing"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 266
+          },
+          "Shapes/Cone ColorDodge"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 149
+          },
+          "Shapes/Polyline 2D ColorBurn"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 199
+          },
+          "Shapes/Polyline 2D Darken"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1918
+          },
+          "SmokeColumn"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1837
+          },
+          "ElectricBallOuter"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 180
+          },
+          "TextMeshPro/Distance Field"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2100
+          },
+          "VampireLordBaseShader"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2109
+          },
+          "LevelUpShiny"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2010
+          },
+          "OuterGhostBall"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1893
+          },
+          "Hidden/Sirenix/Editor/GUIIcon"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2005
+          },
+          "VFX/AshParticlesOptimized"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 134
+          },
+          "Shapes/Regular Polygon LinearBurn"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1979
+          },
+          "CastleBossProjectileParticle"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 248
+          },
+          "Shapes/Sphere Additive"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 165
+          },
+          "Hidden/Amplify Occlusion/Apply"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1867
+          },
+          "SolidCone"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1900
+          },
+          "Hidden/PostProcessing/Debug/Waveform"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1916
+          },
+          "SmokeBombProjectile"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1993
+          },
+          "ShroomCBTrail"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 151
+          },
+          "Shapes/Line 2D Multiplicative"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2051
+          },
+          "BaseShaderOptimized"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 176
+          },
+          "Shapes/Rect Transparent"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 121
+          },
+          "Shapes/Line 2D Transparent"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 159
+          },
+          "Shapes/Polyline 2D ColorDodge"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 281
+          },
+          "TextMeshPro/Mobile/Distance Field"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1911
+          },
+          "WaterExplosionVfx"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 275
+          },
+          "Shapes/Cone Subtractive"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1924
+          },
+          "BombSmoke"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 130
+          },
+          "Hidden/Custom/SelectionSolid"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1966
+          },
+          "ForceBallTrail"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2012
+          },
+          "BlizzardBase"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1904
+          },
+          "HorizontalBarUI"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 222
+          },
+          "Shapes/Line 2D ColorDodge"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 200
+          },
+          "Shapes/Polygon Screen"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1825
+          },
+          "CharmCapsule"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 124
+          },
+          "Shapes/Torus Opaque"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 142
+          },
+          "Shapes/Cone Multiplicative"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 207
+          },
+          "Shapes/Regular Polygon Multiplicative"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1865
+          },
+          "RicochetParticle"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1839
+          },
+          "SpaSmoke"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2086
+          },
+          "GlacierDrop"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2029
+          },
+          "LaserIndicator "
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1861
+          },
+          "SnowParticles"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 215
+          },
+          "Shapes/Torus Screen"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 249
+          },
+          "Shapes/Polyline 2D Opaque"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2030
+          },
+          "DistortionArea"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 261
+          },
+          "Shapes/Polyline 2D Subtractive"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 171
+          },
+          "Shapes/Cone Opaque"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2104
+          },
+          "VillageGodRays"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 250
+          },
+          "TextMeshPro/Sprite"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1972
+          },
+          "SmallFire"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2157
+          },
+          "LaserBeam"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1931
+          },
+          "BlizardIceLayer"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2140
+          },
+          "SolidPixelTrailChar"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 192
+          },
+          "Shapes/Polyline 2D Lighten"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 254
+          },
+          "Shapes/Line 3D Multiplicative"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1988
+          },
+          "WindColumnTrailSmoke"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2095
+          },
+          "RocklProjectileParticles"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 1868
+          },
+          "CraterParticle"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2158
+          },
+          "Hidden/PostProcessing/Debug/Histogram"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2028
+          },
+          "EnvironmentBaseShader"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2053
+          },
+          "EggsacRefactor"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 258
+          },
+          "Shapes/Quad Additive"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 187
+          },
+          "Shapes/Sphere Multiplicative"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2115
+          },
+          "TilleableFloor"
+        ],
+        [
+          {
+            "m_FileID": 4,
+            "m_PathID": 2153
+          },
+          "LandslideAura"
+        ],
+        [
+          {
+            "m_FileID": 3,
+            "m_PathID": 206
+          },
+          "Shapes/Sphere Transparent"
+        ]
+      ]
+    },
+    "m_PreloadShaders": false
+  }
+}

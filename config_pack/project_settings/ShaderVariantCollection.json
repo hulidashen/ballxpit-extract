@@ -1,0 +1,4334 @@
+{
+  "m_Name": "GameShaderVariants",
+  "_file": "sharedassets1.assets",
+  "path_id": 2217,
+  "data": {
+    "m_Name": "GameShaderVariants",
+    "m_Shaders": [
+      [
+        {
+          "m_FileID": 2,
+          "m_PathID": 64
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            },
+            {
+              "keywords": "SHADOWS_SINGLE_CASCADE",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 2,
+          "m_PathID": 10753
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 2,
+          "m_PathID": 10770
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            },
+            {
+              "keywords": "UNITY_UI_ALPHACLIP",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 2,
+          "m_PathID": 66
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 2,
+          "m_PathID": 6
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "INSTANCING_ON",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1820
+        },
+        {
+          "variants": [
+            {
+              "keywords": "_SUNDISK_SIMPLE",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1822
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH SOFTPARTICLES_ON _ALPHABLEND_ON _EMISSION _FADING_ON",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH SOFTPARTICLES_ON _ALPHATEST_ON",
+              "passType": 4
+            },
+            {
+              "keywords": "PROCEDURAL_INSTANCING_ON _ALPHABLEND_ON",
+              "passType": 8
+            },
+            {
+              "keywords": "PROCEDURAL_INSTANCING_ON _ALPHATEST_ON",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH _ALPHATEST_ON",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1823
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            },
+            {
+              "keywords": "FOG_LINEAR",
+              "passType": 0
+            },
+            {
+              "keywords": "FOG_LINEAR PROCEDURAL_INSTANCING_ON SOFTPARTICLES_ON _ALPHABLEND_ON",
+              "passType": 0
+            },
+            {
+              "keywords": "FOG_LINEAR SOFTPARTICLES_ON",
+              "passType": 0
+            },
+            {
+              "keywords": "FOG_LINEAR SOFTPARTICLES_ON _ALPHABLEND_ON",
+              "passType": 0
+            },
+            {
+              "keywords": "FOG_LINEAR SOFTPARTICLES_ON _ALPHAPREMULTIPLY_ON",
+              "passType": 0
+            },
+            {
+              "keywords": "FOG_LINEAR SOFTPARTICLES_ON _ALPHATEST_ON",
+              "passType": 0
+            },
+            {
+              "keywords": "FOG_LINEAR SOFTPARTICLES_ON _ALPHATEST_ON _EMISSION",
+              "passType": 0
+            },
+            {
+              "keywords": "FOG_LINEAR _ALPHABLEND_ON",
+              "passType": 0
+            },
+            {
+              "keywords": "FOG_LINEAR _ALPHAPREMULTIPLY_ON",
+              "passType": 0
+            },
+            {
+              "keywords": "FOG_LINEAR _ALPHATEST_ON",
+              "passType": 0
+            },
+            {
+              "keywords": "_ALPHATEST_ON",
+              "passType": 0
+            },
+            {
+              "keywords": "PROCEDURAL_INSTANCING_ON",
+              "passType": 8
+            },
+            {
+              "keywords": "PROCEDURAL_INSTANCING_ON SHADOWS_DEPTH",
+              "passType": 8
+            },
+            {
+              "keywords": "PROCEDURAL_INSTANCING_ON SHADOWS_DEPTH _ALPHABLEND_ON",
+              "passType": 8
+            },
+            {
+              "keywords": "PROCEDURAL_INSTANCING_ON SHADOWS_DEPTH _ALPHAPREMULTIPLY_ON",
+              "passType": 8
+            },
+            {
+              "keywords": "PROCEDURAL_INSTANCING_ON SHADOWS_DEPTH _ALPHATEST_ON",
+              "passType": 8
+            },
+            {
+              "keywords": "PROCEDURAL_INSTANCING_ON _ALPHABLEND_ON",
+              "passType": 8
+            },
+            {
+              "keywords": "PROCEDURAL_INSTANCING_ON _ALPHAPREMULTIPLY_ON",
+              "passType": 8
+            },
+            {
+              "keywords": "PROCEDURAL_INSTANCING_ON _ALPHATEST_ON",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH _ALPHATEST_ON",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 2,
+          "m_PathID": 9000
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 2,
+          "m_PathID": 9001
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 2,
+          "m_PathID": 9002
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 2,
+          "m_PathID": 9003
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 2,
+          "m_PathID": 9004
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 2,
+          "m_PathID": 9007
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 2,
+          "m_PathID": 9101
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1824
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2099
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH SHADOWS_SCREEN",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2016
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL",
+              "passType": 5
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "INSTANCING_ON",
+              "passType": 8
+            },
+            {
+              "keywords": "INSTANCING_ON SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2011
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2021
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2115
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH SHADOWS_SCREEN",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH UNITY_PASS_SHADOWCASTER",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2067
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1975
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1992
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2050
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2019
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1935
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1995
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2010
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2034
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2147
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH UNITY_PASS_SHADOWCASTER",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2014
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2164
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1977
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL",
+              "passType": 5
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1863
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2089
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2134
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1831
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2051
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH SHADOWS_SCREEN",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH SHADOWS_SCREEN _CRACKS_ON",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH _CRACKS_ON",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH SHADOWS_SCREEN",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH _CRACKS_ON",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL",
+              "passType": 5
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "INSTANCING_ON",
+              "passType": 8
+            },
+            {
+              "keywords": "INSTANCING_ON SHADOWS_DEPTH",
+              "passType": 8
+            },
+            {
+              "keywords": "INSTANCING_ON SHADOWS_DEPTH _CRACKS_ON",
+              "passType": 8
+            },
+            {
+              "keywords": "INSTANCING_ON _CRACKS_ON",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH _CRACKS_ON",
+              "passType": 8
+            },
+            {
+              "keywords": "_CRACKS_ON",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 4,
+          "m_PathID": 180
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2135
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH SHADOWS_SCREEN",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1952
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1878
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "INSTANCING_ON",
+              "passType": 8
+            },
+            {
+              "keywords": "INSTANCING_ON SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1857
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH SHADOWS_SCREEN",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH UNITY_PASS_SHADOWCASTER",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1947
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH SHADOWS_SCREEN",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH SHADOWS_SCREEN",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "INSTANCING_ON",
+              "passType": 8
+            },
+            {
+              "keywords": "INSTANCING_ON SHADOWS_DEPTH",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2049
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2004
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2069
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1933
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1875
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1910
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2061
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1987
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2063
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL",
+              "passType": 5
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1907
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2065
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH SHADOWS_SCREEN",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL",
+              "passType": 5
+            },
+            {
+              "keywords": "POINT",
+              "passType": 5
+            },
+            {
+              "keywords": "INSTANCING_ON SHADOWS_DEPTH",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            },
+            {
+              "keywords": "",
+              "passType": 10
+            },
+            {
+              "keywords": "",
+              "passType": 11
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1943
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2028
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH SHADOWS_SCREEN",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL",
+              "passType": 5
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2035
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2160
+        },
+        {
+          "variants": [
+            {
+              "keywords": "UNITY_UI_ALPHACLIP",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2015
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1848
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1852
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2103
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1867
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 4,
+          "m_PathID": 253
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 5
+            },
+            {
+              "keywords": "",
+              "passType": 11
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2113
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1858
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2120
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2095
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "INSTANCING_ON",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2146
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1908
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH SHADOWS_SCREEN",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH SHADOWS_SCREEN",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2154
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1903
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2139
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2060
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2133
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1876
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2077
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2144
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1835
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL",
+              "passType": 5
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1981
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1865
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL",
+              "passType": 5
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2073
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1889
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1937
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1825
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1985
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2130
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1898
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1999
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2097
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1897
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1909
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2006
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 4,
+          "m_PathID": 218
+        },
+        {
+          "variants": [
+            {
+              "keywords": "ATLAS_ON CHROMABERR_ON FOG_LINEAR",
+              "passType": 0
+            },
+            {
+              "keywords": "ATLAS_ON DOODLE_ON",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1880
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2121
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2092
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2029
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1861
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2143
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1929
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH SHADOWS_SCREEN",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH SHADOWS_SCREEN",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "INSTANCING_ON",
+              "passType": 8
+            },
+            {
+              "keywords": "INSTANCING_ON SHADOWS_DEPTH",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1905
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2083
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "INSTANCING_ON",
+              "passType": 8
+            },
+            {
+              "keywords": "INSTANCING_ON SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2040
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2052
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2024
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1836
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1961
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2012
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1874
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1974
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1832
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1998
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2093
+        },
+        {
+          "variants": [
+            {
+              "keywords": "UNITY_UI_ALPHACLIP",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2132
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH SHADOWS_SCREEN",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1896
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "INSTANCING_ON",
+              "passType": 8
+            },
+            {
+              "keywords": "INSTANCING_ON SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1882
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1904
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2047
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1958
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1840
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2044
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2045
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1944
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1976
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2107
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2119
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2059
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL",
+              "passType": 5
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1972
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2101
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1887
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2086
+        },
+        {
+          "variants": [
+            {
+              "keywords": "FOG_LINEAR",
+              "passType": 0
+            },
+            {
+              "keywords": "DIRECTIONAL INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 4,
+          "m_PathID": 281
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1834
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1994
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2105
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1839
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2091
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1854
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1918
+        },
+        {
+          "variants": [
+            {
+              "keywords": "FOG_LINEAR",
+              "passType": 0
+            },
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1826
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2106
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1936
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1860
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2109
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1991
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 4,
+          "m_PathID": 121
+        },
+        {
+          "variants": [
+            {
+              "keywords": "CAP_ROUND INSTANCING_ON",
+              "passType": 0
+            },
+            {
+              "keywords": "INSTANCING_ON",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2041
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1883
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2136
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2056
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1890
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH UNITY_PASS_SHADOWCASTER",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1886
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1931
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1856
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2126
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1951
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2027
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1930
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1869
+        },
+        {
+          "variants": [
+            {
+              "keywords": "FOG_LINEAR",
+              "passType": 0
+            },
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2141
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "INSTANCING_ON",
+              "passType": 8
+            },
+            {
+              "keywords": "INSTANCING_ON SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1959
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH SHADOWS_SCREEN",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2085
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2149
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "INSTANCING_ON",
+              "passType": 8
+            },
+            {
+              "keywords": "INSTANCING_ON SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1956
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2090
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2122
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1902
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1996
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2071
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1885
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1982
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1870
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2087
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2068
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2088
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2125
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2062
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "INSTANCING_ON",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1993
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1940
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1922
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1881
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2084
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1859
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2094
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1838
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1855
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2118
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2111
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2110
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2129
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2123
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2033
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1894
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH SHADOWS_SCREEN",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2150
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR INSTANCING_ON LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1827
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2032
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1934
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1919
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1841
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2076
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1988
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2100
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 4,
+          "m_PathID": 131
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 4,
+          "m_PathID": 250
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2082
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1945
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2156
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1912
+        },
+        {
+          "variants": [
+            {
+              "keywords": "BLOOM FINALPASS",
+              "passType": 0
+            },
+            {
+              "keywords": "BLOOM_LOW CHROMATIC_ABERRATION VIGNETTE",
+              "passType": 0
+            },
+            {
+              "keywords": "BLOOM_LOW VIGNETTE",
+              "passType": 0
+            },
+            {
+              "keywords": "FINALPASS",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1986
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 4,
+          "m_PathID": 165
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 4,
+          "m_PathID": 185
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 4,
+          "m_PathID": 189
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 4,
+          "m_PathID": 242
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1837
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2002
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 4,
+          "m_PathID": 130
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1980
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1917
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2152
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2037
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1872
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2053
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2080
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2155
+        },
+        {
+          "variants": [
+            {
+              "keywords": "DIRECTIONAL FOG_LINEAR LIGHTPROBE_SH",
+              "passType": 4
+            },
+            {
+              "keywords": "",
+              "passType": 8
+            },
+            {
+              "keywords": "SHADOWS_DEPTH",
+              "passType": 8
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1949
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1893
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2036
+        },
+        {
+          "variants": [
+            {
+              "keywords": "",
+              "passType": 0
+            }
+          ]
+        }
+      ]
+    ]
+  }
+}

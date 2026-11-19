@@ -1,0 +1,161 @@
+{
+  "m_Name": "Savanna",
+  "_meta": {
+    "path_id": 25506,
+    "file": "sharedassets1.assets",
+    "assembly": "Assembly-CSharp",
+    "namespace": "",
+    "class": "LevelInfo",
+    "odin_bytes": 2104,
+    "odin_consumed": 2104
+  },
+  "odin": {
+    "Assets": {
+      "$type": "LevelAssetSet, Assembly-CSharp",
+      "$id": 0,
+      "LabelAll": {
+        "$type": "UnityEngine.AddressableAssets.AssetLabelReference, Unity.Addressables",
+        "$id": 1,
+        "m_LabelString": "level_savanna"
+      },
+      "RefOuterTiles": {
+        "$type": "UnityEngine.AddressableAssets.AssetReferenceGameObject, Unity.Addressables",
+        "$id": 2,
+        "m_AssetGUID": "28a3a32bad7e5c14f9bc5b1c17aa0e83",
+        "m_SubObjectName": null,
+        "m_SubObjectType": null,
+        "m_SubObjectGUID": "",
+        "m_EditorAssetChanged": true
+      },
+      "LabelGridPieceObjs": {
+        "$type": "UnityEngine.AddressableAssets.AssetLabelReference, Unity.Addressables",
+        "$id": 3,
+        "m_LabelString": "level_savanna_gridpieceobj"
+      },
+      "LabelMeshControllers": {
+        "$type": "UnityEngine.AddressableAssets.AssetLabelReference, Unity.Addressables",
+        "$id": 4,
+        "m_LabelString": "level_savanna_enemymeshcontroller"
+      },
+      "RefExtraObjs": null,
+      "RefTexEnemies": {
+        "$type": "UnityEngine.AddressableAssets.AssetReferenceTexture, Unity.Addressables",
+        "$id": 5,
+        "m_AssetGUID": "4f59b18084db3de4e8be5f38ff5b6ebb",
+        "m_SubObjectName": null,
+        "m_SubObjectType": null,
+        "m_SubObjectGUID": "",
+        "m_EditorAssetChanged": true
+      },
+      "RefParticles": null
+    },
+    "ChantPatterns": {
+      "$type": "System.Boolean[,], mscorlib",
+      "$id": 6,
+      "$items": [
+        [
+          {
+            "ranks": "8|2"
+          },
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true,
+          false,
+          true
+        ]
+      ]
+    },
+    "ChantPatterns2": {
+      "$type": "System.Boolean[,], mscorlib",
+      "$id": 7,
+      "$items": [
+        [
+          {
+            "ranks": "8|2"
+          },
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          true
+        ]
+      ]
+    },
+    "ChantPatterns3": {
+      "$type": "System.Boolean[,], mscorlib",
+      "$id": 8,
+      "$items": [
+        [
+          {
+            "ranks": "8|2"
+          },
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false
+        ]
+      ]
+    },
+    "ChantPatternsBoss": {
+      "$type": "System.Boolean[,], mscorlib",
+      "$id": 9,
+      "$items": [
+        [
+          {
+            "ranks": "8|2"
+          },
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false
+        ]
+      ]
+    }
+  }
+}

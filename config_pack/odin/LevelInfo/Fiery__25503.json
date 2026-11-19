@@ -1,0 +1,186 @@
+{
+  "m_Name": "Fiery",
+  "_meta": {
+    "path_id": 25503,
+    "file": "sharedassets1.assets",
+    "assembly": "Assembly-CSharp",
+    "namespace": "",
+    "class": "LevelInfo",
+    "odin_bytes": 2805,
+    "odin_consumed": 2805
+  },
+  "odin": {
+    "Assets": {
+      "$type": "LevelAssetSet, Assembly-CSharp",
+      "$id": 0,
+      "LabelAll": {
+        "$type": "UnityEngine.AddressableAssets.AssetLabelReference, Unity.Addressables",
+        "$id": 1,
+        "m_LabelString": "level_fiery"
+      },
+      "RefOuterTiles": {
+        "$type": "UnityEngine.AddressableAssets.AssetReferenceGameObject, Unity.Addressables",
+        "$id": 2,
+        "m_AssetGUID": "56ad5bbd7f3df487fb4bc28d5d914b0b",
+        "m_SubObjectName": null,
+        "m_SubObjectType": null,
+        "m_SubObjectGUID": "",
+        "m_EditorAssetChanged": true
+      },
+      "LabelGridPieceObjs": {
+        "$type": "UnityEngine.AddressableAssets.AssetLabelReference, Unity.Addressables",
+        "$id": 3,
+        "m_LabelString": "level_fiery_gridpieceobj"
+      },
+      "LabelMeshControllers": {
+        "$type": "UnityEngine.AddressableAssets.AssetLabelReference, Unity.Addressables",
+        "$id": 4,
+        "m_LabelString": "level_fiery_enemymeshcontroller"
+      },
+      "RefExtraObjs": null,
+      "RefTexEnemies": {
+        "$type": "UnityEngine.AddressableAssets.AssetReferenceTexture, Unity.Addressables",
+        "$id": 5,
+        "m_AssetGUID": "8058f955a18581345ab1f2d5a1a5db47",
+        "m_SubObjectName": null,
+        "m_SubObjectType": null,
+        "m_SubObjectGUID": "",
+        "m_EditorAssetChanged": true
+      },
+      "RefParticles": {
+        "$type": "UnityEngine.AddressableAssets.AssetReferenceGameObject[], Unity.Addressables",
+        "$id": 6,
+        "$items": [
+          [
+            {
+              "$type": "UnityEngine.AddressableAssets.AssetReferenceGameObject, Unity.Addressables",
+              "$id": 7,
+              "m_AssetGUID": "e302e085f73ed6843abb35b3a02a4798",
+              "m_SubObjectName": null,
+              "m_SubObjectType": null,
+              "m_SubObjectGUID": "",
+              "m_EditorAssetChanged": true
+            },
+            {
+              "$type": "UnityEngine.AddressableAssets.AssetReferenceGameObject, Unity.Addressables",
+              "$id": 8,
+              "m_AssetGUID": "41025135a41c8bd41b6b5d9f8578ee59",
+              "m_SubObjectName": null,
+              "m_SubObjectType": null,
+              "m_SubObjectGUID": "",
+              "m_EditorAssetChanged": true
+            }
+          ]
+        ]
+      }
+    },
+    "ChantPatterns": {
+      "$type": "System.Boolean[,], mscorlib",
+      "$id": 9,
+      "$items": [
+        [
+          {
+            "ranks": "8|2"
+          },
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "ChantPatterns2": {
+      "$type": "System.Boolean[,], mscorlib",
+      "$id": 10,
+      "$items": [
+        [
+          {
+            "ranks": "8|2"
+          },
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false
+        ]
+      ]
+    },
+    "ChantPatterns3": {
+      "$type": "System.Boolean[,], mscorlib",
+      "$id": 11,
+      "$items": [
+        [
+          {
+            "ranks": "8|2"
+          },
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          true
+        ]
+      ]
+    },
+    "ChantPatternsBoss": {
+      "$type": "System.Boolean[,], mscorlib",
+      "$id": 12,
+      "$items": [
+        [
+          {
+            "ranks": "8|2"
+          },
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          false
+        ]
+      ]
+    }
+  }
+}

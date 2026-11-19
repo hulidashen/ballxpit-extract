@@ -1,0 +1,177 @@
+{
+  "m_Name": "Spire",
+  "_meta": {
+    "path_id": 25510,
+    "file": "sharedassets1.assets",
+    "assembly": "Assembly-CSharp",
+    "namespace": "",
+    "class": "LevelInfo",
+    "odin_bytes": 2535,
+    "odin_consumed": 2535
+  },
+  "odin": {
+    "Assets": {
+      "$type": "LevelAssetSet, Assembly-CSharp",
+      "$id": 0,
+      "LabelAll": {
+        "$type": "UnityEngine.AddressableAssets.AssetLabelReference, Unity.Addressables",
+        "$id": 1,
+        "m_LabelString": "level_void"
+      },
+      "RefOuterTiles": {
+        "$type": "UnityEngine.AddressableAssets.AssetReferenceGameObject, Unity.Addressables",
+        "$id": 2,
+        "m_AssetGUID": "78fe062dbbde8a74fa33a0887e061884",
+        "m_SubObjectName": null,
+        "m_SubObjectType": null,
+        "m_SubObjectGUID": "",
+        "m_EditorAssetChanged": true
+      },
+      "LabelGridPieceObjs": {
+        "$type": "UnityEngine.AddressableAssets.AssetLabelReference, Unity.Addressables",
+        "$id": 3,
+        "m_LabelString": "level_spire_gridpieceobj"
+      },
+      "LabelMeshControllers": {
+        "$type": "UnityEngine.AddressableAssets.AssetLabelReference, Unity.Addressables",
+        "$id": 4,
+        "m_LabelString": "level_spire_enemymeshcontroller"
+      },
+      "RefExtraObjs": {
+        "$type": "UnityEngine.AddressableAssets.AssetReferenceGameObject[], Unity.Addressables",
+        "$id": 5,
+        "$items": [
+          [
+            {
+              "$type": "UnityEngine.AddressableAssets.AssetReferenceGameObject, Unity.Addressables",
+              "$id": 6,
+              "m_AssetGUID": "8e31166589d69124e9f3a7390eae961f",
+              "m_SubObjectName": null,
+              "m_SubObjectType": null,
+              "m_SubObjectGUID": "",
+              "m_EditorAssetChanged": true
+            }
+          ]
+        ]
+      },
+      "RefTexEnemies": {
+        "$type": "UnityEngine.AddressableAssets.AssetReferenceTexture, Unity.Addressables",
+        "$id": 7,
+        "m_AssetGUID": "7e55a7785ae8c8a43bc094474fa0aff0",
+        "m_SubObjectName": null,
+        "m_SubObjectType": null,
+        "m_SubObjectGUID": "",
+        "m_EditorAssetChanged": true
+      },
+      "RefParticles": null
+    },
+    "ChantPatterns": {
+      "$type": "System.Boolean[,], mscorlib",
+      "$id": 8,
+      "$items": [
+        [
+          {
+            "ranks": "8|2"
+          },
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "ChantPatterns2": {
+      "$type": "System.Boolean[,], mscorlib",
+      "$id": 9,
+      "$items": [
+        [
+          {
+            "ranks": "8|2"
+          },
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "ChantPatterns3": {
+      "$type": "System.Boolean[,], mscorlib",
+      "$id": 10,
+      "$items": [
+        [
+          {
+            "ranks": "8|2"
+          },
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "ChantPatternsBoss": {
+      "$type": "System.Boolean[,], mscorlib",
+      "$id": 11,
+      "$items": [
+        [
+          {
+            "ranks": "8|2"
+          },
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ]
+    }
+  }
+}

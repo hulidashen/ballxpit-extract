@@ -1,0 +1,29 @@
+{
+  "m_Name": "CopperCottage",
+  "_meta": {
+    "path_id": 24900,
+    "file": "sharedassets1.assets",
+    "assembly": "Assembly-CSharp",
+    "namespace": "",
+    "class": "BuildingInfo",
+    "odin_bytes": 138,
+    "odin_consumed": 138
+  },
+  "odin": {
+    "InnerGrid": {
+      "$type": "System.Boolean[,], mscorlib",
+      "$id": 0,
+      "$items": [
+        [
+          {
+            "ranks": "2|2"
+          },
+          true,
+          true,
+          true,
+          false
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "m_Name": "CursedElixir",
+  "_meta": {
+    "path_id": 25526,
+    "file": "sharedassets1.assets",
+    "assembly": "Assembly-CSharp",
+    "namespace": "",
+    "class": "PassiveInfo",
+    "odin_bytes": 2833,
+    "odin_consumed": 2833
+  },
+  "odin": {
+    "MergeComponents": {
+      "$type": "UpgradeInfo[][], Assembly-CSharp",
+      "$id": 0,
+      "$items": [
+        []
+      ]
+    },
+    "Properties": {
+      "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+      "$id": 1,
+      "comparer": {
+        "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+        "$id": 2,
+        "$items": [
+          []
+        ]
+      },
+      "$items": [
+        [
+          {
+            "$k": 86,
+            "$v": 10,
+            "$k_name": "kZombieChance"
+          },
+          {
+            "$k": 81,
+            "$v": 240,
+            "$k_name": "kAllyHealth"
+          },
+          {
+            "$k": 84,
+            "$v": 10,
+            "$k_name": "kMinAllyDamage"
+          },
+          {
+            "$k": 85,
+            "$v": 20,
+            "$k_name": "kMaxAllyDamage"
+          }
+        ]
+      ]
+    },
+    "PropertiesByLvl": {
+      "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]][], mscorlib",
+      "$id": 3,
+      "$items": [
+        [
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 4,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 5,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 86,
+                  "$v": 10,
+                  "$k_name": "kZombieChance"
+                },
+                {
+                  "$k": 81,
+                  "$v": 240,
+                  "$k_name": "kAllyHealth"
+                },
+                {
+                  "$k": 84,
+                  "$v": 10,
+                  "$k_name": "kMinAllyDamage"
+                },
+                {
+                  "$k": 85,
+                  "$v": 20,
+                  "$k_name": "kMaxAllyDamage"
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 6,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 5,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 86,
+                  "$v": 15,
+                  "$k_name": "kZombieChance"
+                },
+                {
+                  "$k": 81,
+                  "$v": 400,
+                  "$k_name": "kAllyHealth"
+                },
+                {
+                  "$k": 84,
+                  "$v": 10,
+                  "$k_name": "kMinAllyDamage"
+                },
+                {
+                  "$k": 85,
+                  "$v": 20,
+                  "$k_name": "kMaxAllyDamage"
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 7,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 5,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 86,
+                  "$v": 20,
+                  "$k_name": "kZombieChance"
+                },
+                {
+                  "$k": 81,
+                  "$v": 560,
+                  "$k_name": "kAllyHealth"
+                },
+                {
+                  "$k": 84,
+                  "$v": 10,
+                  "$k_name": "kMinAllyDamage"
+                },
+                {
+                  "$k": 85,
+                  "$v": 20,
+                  "$k_name": "kMaxAllyDamage"
+                }
+              ]
+            ]
+          }
+        ]
+      ]
+    },
+    "Tiers": {
+      "$type": "UpgradeTier[], Assembly-CSharp",
+      "$id": 8,
+      "$items": [
+        [
+          {
+            "$type": "UpgradeTier, Assembly-CSharp",
+            "$id": 9,
+            "NewProperties": {
+              "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[UpgradeChange, Assembly-CSharp]], mscorlib",
+              "$id": 10,
+              "comparer": {
+                "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+                "$id": 11,
+                "$items": [
+                  []
+                ]
+              },
+              "$items": [
+                [
+                  {
+                    "$k": 86,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 5,
+                      "Type": 0
+                    },
+                    "$k_name": "kZombieChance"
+                  },
+                  {
+                    "$k": 81,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 160,
+                      "Type": 0
+                    },
+                    "$k_name": "kAllyHealth"
+                  }
+                ]
+              ]
+            }
+          },
+          {
+            "$type": "UpgradeTier, Assembly-CSharp",
+            "$id": 12,
+            "NewProperties": {
+              "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[UpgradeChange, Assembly-CSharp]], mscorlib",
+              "$id": 13,
+              "comparer": {
+                "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+                "$id": 11,
+                "$items": [
+                  []
+                ]
+              },
+              "$items": [
+                [
+                  {
+                    "$k": 86,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 5,
+                      "Type": 0
+                    },
+                    "$k_name": "kZombieChance"
+                  },
+                  {
+                    "$k": 81,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 160,
+                      "Type": 0
+                    },
+                    "$k_name": "kAllyHealth"
+                  }
+                ]
+              ]
+            }
+          }
+        ]
+      ]
+    }
+  }
+}

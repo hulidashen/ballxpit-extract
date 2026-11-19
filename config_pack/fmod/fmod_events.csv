@@ -1,0 +1,4 @@
+﻿bank,event_path
+Master.strings.bank,event:/
+Master.strings.bank,snapshot:/harvest
+Master.strings.bank,vca:/

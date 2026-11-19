@@ -1,0 +1,772 @@
+{
+  "m_Name": "Berserk",
+  "_meta": {
+    "path_id": 25386,
+    "file": "sharedassets1.assets",
+    "assembly": "Assembly-CSharp",
+    "namespace": "",
+    "class": "HeroInfo",
+    "odin_bytes": 7925,
+    "odin_consumed": 7925
+  },
+  "odin": {
+    "MergeComponents": {
+      "$type": "UpgradeInfo[][], Assembly-CSharp",
+      "$id": 0,
+      "$items": [
+        [
+          {
+            "$type": "UpgradeInfo[], Assembly-CSharp",
+            "$id": 1,
+            "$items": [
+              [
+                {
+                  "_ref_idx": 0,
+                  "_name": "Charm",
+                  "_file": "sharedassets1.assets",
+                  "_pid": 25394
+                },
+                {
+                  "_ref_idx": 1,
+                  "_name": "Burn",
+                  "_file": "sharedassets1.assets",
+                  "_pid": 25392
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "UpgradeInfo[], Assembly-CSharp",
+            "$id": 2,
+            "$items": [
+              [
+                {
+                  "_ref_idx": 0,
+                  "_name": "Charm",
+                  "_file": "sharedassets1.assets",
+                  "_pid": 25394
+                },
+                {
+                  "_ref_idx": 2,
+                  "_name": "Bleed",
+                  "_file": "sharedassets1.assets",
+                  "_pid": 25388
+                }
+              ]
+            ]
+          }
+        ]
+      ]
+    },
+    "Properties": {
+      "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+      "$id": 3,
+      "comparer": {
+        "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+        "$id": 4,
+        "$items": [
+          []
+        ]
+      },
+      "$items": [
+        [
+          {
+            "$k": 9,
+            "$v": 42,
+            "$k_name": "kBonusDamageMin"
+          },
+          {
+            "$k": 35,
+            "$v": 80,
+            "$k_name": "kBonusDamageMax"
+          },
+          {
+            "$k": 104,
+            "$v": 30,
+            "$k_name": "kBerserkChance"
+          },
+          {
+            "$k": 105,
+            "$v": 15,
+            "$k_name": "kMinBerserkDamage"
+          },
+          {
+            "$k": 106,
+            "$v": 24,
+            "$k_name": "kMaxBerserkDamage"
+          },
+          {
+            "$k": 107,
+            "$v": 6,
+            "$k_name": "kBerserkLength"
+          }
+        ]
+      ]
+    },
+    "PropertiesByLvl": {
+      "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]][], mscorlib",
+      "$id": 5,
+      "$items": [
+        [
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 6,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 7,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 9,
+                  "$v": 42,
+                  "$k_name": "kBonusDamageMin"
+                },
+                {
+                  "$k": 35,
+                  "$v": 80,
+                  "$k_name": "kBonusDamageMax"
+                },
+                {
+                  "$k": 104,
+                  "$v": 30,
+                  "$k_name": "kBerserkChance"
+                },
+                {
+                  "$k": 105,
+                  "$v": 15,
+                  "$k_name": "kMinBerserkDamage"
+                },
+                {
+                  "$k": 106,
+                  "$v": 24,
+                  "$k_name": "kMaxBerserkDamage"
+                },
+                {
+                  "$k": 107,
+                  "$v": 6,
+                  "$k_name": "kBerserkLength"
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 8,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 7,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 9,
+                  "$v": 42,
+                  "$k_name": "kBonusDamageMin"
+                },
+                {
+                  "$k": 35,
+                  "$v": 80,
+                  "$k_name": "kBonusDamageMax"
+                },
+                {
+                  "$k": 104,
+                  "$v": 30,
+                  "$k_name": "kBerserkChance"
+                },
+                {
+                  "$k": 105,
+                  "$v": 19,
+                  "$k_name": "kMinBerserkDamage"
+                },
+                {
+                  "$k": 106,
+                  "$v": 28,
+                  "$k_name": "kMaxBerserkDamage"
+                },
+                {
+                  "$k": 107,
+                  "$v": 9,
+                  "$k_name": "kBerserkLength"
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 9,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 7,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 9,
+                  "$v": 42,
+                  "$k_name": "kBonusDamageMin"
+                },
+                {
+                  "$k": 35,
+                  "$v": 80,
+                  "$k_name": "kBonusDamageMax"
+                },
+                {
+                  "$k": 104,
+                  "$v": 40,
+                  "$k_name": "kBerserkChance"
+                },
+                {
+                  "$k": 105,
+                  "$v": 23,
+                  "$k_name": "kMinBerserkDamage"
+                },
+                {
+                  "$k": 106,
+                  "$v": 32,
+                  "$k_name": "kMaxBerserkDamage"
+                },
+                {
+                  "$k": 107,
+                  "$v": 9,
+                  "$k_name": "kBerserkLength"
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 10,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 7,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 9,
+                  "$v": 42,
+                  "$k_name": "kBonusDamageMin"
+                },
+                {
+                  "$k": 35,
+                  "$v": 80,
+                  "$k_name": "kBonusDamageMax"
+                },
+                {
+                  "$k": 104,
+                  "$v": 40,
+                  "$k_name": "kBerserkChance"
+                },
+                {
+                  "$k": 105,
+                  "$v": 27,
+                  "$k_name": "kMinBerserkDamage"
+                },
+                {
+                  "$k": 106,
+                  "$v": 36,
+                  "$k_name": "kMaxBerserkDamage"
+                },
+                {
+                  "$k": 107,
+                  "$v": 12,
+                  "$k_name": "kBerserkLength"
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 11,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 7,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 9,
+                  "$v": 42,
+                  "$k_name": "kBonusDamageMin"
+                },
+                {
+                  "$k": 35,
+                  "$v": 80,
+                  "$k_name": "kBonusDamageMax"
+                },
+                {
+                  "$k": 104,
+                  "$v": 40,
+                  "$k_name": "kBerserkChance"
+                },
+                {
+                  "$k": 105,
+                  "$v": 31,
+                  "$k_name": "kMinBerserkDamage"
+                },
+                {
+                  "$k": 106,
+                  "$v": 40,
+                  "$k_name": "kMaxBerserkDamage"
+                },
+                {
+                  "$k": 107,
+                  "$v": 15,
+                  "$k_name": "kBerserkLength"
+                }
+              ]
+            ]
+          }
+        ]
+      ]
+    },
+    "Tiers": {
+      "$type": "UpgradeTier[], Assembly-CSharp",
+      "$id": 12,
+      "$items": [
+        [
+          {
+            "$type": "UpgradeTier, Assembly-CSharp",
+            "$id": 13,
+            "NewProperties": {
+              "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[UpgradeChange, Assembly-CSharp]], mscorlib",
+              "$id": 14,
+              "comparer": {
+                "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+                "$id": 15,
+                "$items": [
+                  []
+                ]
+              },
+              "$items": [
+                [
+                  {
+                    "$k": 105,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 4,
+                      "Type": 0
+                    },
+                    "$k_name": "kMinBerserkDamage"
+                  },
+                  {
+                    "$k": 106,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 4,
+                      "Type": 0
+                    },
+                    "$k_name": "kMaxBerserkDamage"
+                  },
+                  {
+                    "$k": 107,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 3,
+                      "Type": 0
+                    },
+                    "$k_name": "kBerserkLength"
+                  }
+                ]
+              ]
+            }
+          },
+          {
+            "$type": "UpgradeTier, Assembly-CSharp",
+            "$id": 16,
+            "NewProperties": {
+              "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[UpgradeChange, Assembly-CSharp]], mscorlib",
+              "$id": 17,
+              "comparer": {
+                "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+                "$id": 15,
+                "$items": [
+                  []
+                ]
+              },
+              "$items": [
+                [
+                  {
+                    "$k": 105,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 4,
+                      "Type": 0
+                    },
+                    "$k_name": "kMinBerserkDamage"
+                  },
+                  {
+                    "$k": 106,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 4,
+                      "Type": 0
+                    },
+                    "$k_name": "kMaxBerserkDamage"
+                  },
+                  {
+                    "$k": 104,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 10,
+                      "Type": 0
+                    },
+                    "$k_name": "kBerserkChance"
+                  }
+                ]
+              ]
+            }
+          },
+          {
+            "$type": "UpgradeTier, Assembly-CSharp",
+            "$id": 18,
+            "NewProperties": {
+              "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[UpgradeChange, Assembly-CSharp]], mscorlib",
+              "$id": 19,
+              "comparer": {
+                "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+                "$id": 15,
+                "$items": [
+                  []
+                ]
+              },
+              "$items": [
+                [
+                  {
+                    "$k": 105,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 4,
+                      "Type": 0
+                    },
+                    "$k_name": "kMinBerserkDamage"
+                  },
+                  {
+                    "$k": 106,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 4,
+                      "Type": 0
+                    },
+                    "$k_name": "kMaxBerserkDamage"
+                  },
+                  {
+                    "$k": 107,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 3,
+                      "Type": 0
+                    },
+                    "$k_name": "kBerserkLength"
+                  }
+                ]
+              ]
+            }
+          },
+          {
+            "$type": "UpgradeTier, Assembly-CSharp",
+            "$id": 20,
+            "NewProperties": {
+              "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[UpgradeChange, Assembly-CSharp]], mscorlib",
+              "$id": 21,
+              "comparer": {
+                "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+                "$id": 15,
+                "$items": [
+                  []
+                ]
+              },
+              "$items": [
+                [
+                  {
+                    "$k": 105,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 4,
+                      "Type": 0
+                    },
+                    "$k_name": "kMinBerserkDamage"
+                  },
+                  {
+                    "$k": 106,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 4,
+                      "Type": 0
+                    },
+                    "$k_name": "kMaxBerserkDamage"
+                  },
+                  {
+                    "$k": 107,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 3,
+                      "Type": 0
+                    },
+                    "$k_name": "kBerserkLength"
+                  }
+                ]
+              ]
+            }
+          }
+        ]
+      ]
+    },
+    "DefaultMatColors": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[HDRColor, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]][], mscorlib",
+      "$id": 22,
+      "$items": [
+        [
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[HDRColor, Assembly-CSharp]], mscorlib",
+            "$id": 23,
+            "comparer": {
+              "$type": "System.Collections.Generic.GenericEqualityComparer`1[[System.String, mscorlib]], mscorlib",
+              "$id": 24
+            },
+            "$items": [
+              [
+                {
+                  "$k": "_ColorBlend",
+                  "$v": {
+                    "$type": "HDRColor, Assembly-CSharp",
+                    "BaseColor": {
+                      "$type": "UnityEngine.Color, UnityEngine.CoreModule",
+                      "$items": [
+                        0.4745098054409027,
+                        0.7254902124404907,
+                        0.0784313753247261,
+                        0.0
+                      ]
+                    },
+                    "Intensity": 0.0
+                  }
+                },
+                {
+                  "$k": "_HitEffectColor",
+                  "$v": {
+                    "$type": "HDRColor, Assembly-CSharp",
+                    "BaseColor": {
+                      "$type": "UnityEngine.Color, UnityEngine.CoreModule",
+                      "$items": [
+                        0.7490196228027344,
+                        0.7490196228027344,
+                        0.7490196228027344,
+                        0.0
+                      ]
+                    },
+                    "Intensity": 2.416924476623535
+                  }
+                },
+                {
+                  "$k": "_CrackColor",
+                  "$v": {
+                    "$type": "HDRColor, Assembly-CSharp",
+                    "BaseColor": {
+                      "$type": "UnityEngine.Color, UnityEngine.CoreModule",
+                      "$items": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ]
+                    },
+                    "Intensity": 0.0
+                  }
+                },
+                {
+                  "$k": "_Tint",
+                  "$v": {
+                    "$type": "HDRColor, Assembly-CSharp",
+                    "BaseColor": {
+                      "$type": "UnityEngine.Color, UnityEngine.CoreModule",
+                      "$items": [
+                        1.0,
+                        1.0,
+                        1.0,
+                        0.0
+                      ]
+                    },
+                    "Intensity": 0.0
+                  }
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[HDRColor, Assembly-CSharp]], mscorlib",
+            "$id": 25,
+            "comparer": {
+              "$type": "System.Collections.Generic.GenericEqualityComparer`1[[System.String, mscorlib]], mscorlib",
+              "$id": 24
+            },
+            "$items": [
+              [
+                {
+                  "$k": "_ColorA",
+                  "$v": {
+                    "$type": "HDRColor, Assembly-CSharp",
+                    "BaseColor": {
+                      "$type": "UnityEngine.Color, UnityEngine.CoreModule",
+                      "$items": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ]
+                    },
+                    "Intensity": 0.0
+                  }
+                },
+                {
+                  "$k": "_ColorB",
+                  "$v": {
+                    "$type": "HDRColor, Assembly-CSharp",
+                    "BaseColor": {
+                      "$type": "UnityEngine.Color, UnityEngine.CoreModule",
+                      "$items": [
+                        0.7490196228027344,
+                        0.09019608050584793,
+                        0.0,
+                        0.0
+                      ]
+                    },
+                    "Intensity": 3.416924476623535
+                  }
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[HDRColor, Assembly-CSharp]], mscorlib",
+            "$id": 26,
+            "comparer": {
+              "$type": "System.Collections.Generic.GenericEqualityComparer`1[[System.String, mscorlib]], mscorlib",
+              "$id": 24
+            },
+            "$items": [
+              [
+                {
+                  "$k": "_ColorA",
+                  "$v": {
+                    "$type": "HDRColor, Assembly-CSharp",
+                    "BaseColor": {
+                      "$type": "UnityEngine.Color, UnityEngine.CoreModule",
+                      "$items": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ]
+                    },
+                    "Intensity": 0.0
+                  }
+                },
+                {
+                  "$k": "_ColorB",
+                  "$v": {
+                    "$type": "HDRColor, Assembly-CSharp",
+                    "BaseColor": {
+                      "$type": "UnityEngine.Color, UnityEngine.CoreModule",
+                      "$items": [
+                        0.7490196228027344,
+                        0.09019608050584793,
+                        0.0,
+                        0.0
+                      ]
+                    },
+                    "Intensity": 3.416924476623535
+                  }
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[HDRColor, Assembly-CSharp]], mscorlib",
+            "$id": 27,
+            "comparer": {
+              "$type": "System.Collections.Generic.GenericEqualityComparer`1[[System.String, mscorlib]], mscorlib",
+              "$id": 24
+            },
+            "$items": [
+              []
+            ]
+          }
+        ]
+      ]
+    },
+    "DefaultMatTextures": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[UnityEngine.Texture2D, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]][], mscorlib",
+      "$id": 28,
+      "$items": [
+        [
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[UnityEngine.Texture2D, UnityEngine.CoreModule]], mscorlib",
+            "$id": 29,
+            "comparer": {
+              "$type": "System.Collections.Generic.GenericEqualityComparer`1[[System.String, mscorlib]], mscorlib",
+              "$id": 24
+            },
+            "$items": [
+              [
+                {
+                  "$k": "_MainTex",
+                  "$v": {
+                    "_ref_idx": 3,
+                    "_name": "T_MasterBalls",
+                    "_file": "sharedassets1.assets",
+                    "_pid": 907
+                  }
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[UnityEngine.Texture2D, UnityEngine.CoreModule]], mscorlib",
+            "$id": 30,
+            "comparer": {
+              "$type": "System.Collections.Generic.GenericEqualityComparer`1[[System.String, mscorlib]], mscorlib",
+              "$id": 24
+            },
+            "$items": [
+              [
+                {
+                  "$k": "_Texture0",
+                  "$v": {
+                    "_ref_idx": 4,
+                    "_name": "BerserkRamp",
+                    "_file": "sharedassets1.assets",
+                    "_pid": 657
+                  }
+                }
+              ]
+            ]
+          }
+        ]
+      ]
+    },
+    "DefaultTrailTextures": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[UnityEngine.Texture2D, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]][], mscorlib",
+      "$id": 31,
+      "$items": [
+        []
+      ]
+    }
+  }
+}

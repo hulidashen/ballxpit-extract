@@ -1,0 +1,16 @@
+{
+  "m_Name": "SortingGroup",
+  "_file": "sharedassets1.assets",
+  "path_id": 24005,
+  "data": {
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 10045
+    },
+    "m_Enabled": 1,
+    "m_SortingLayerID": 1386130271,
+    "m_SortingLayer": 8,
+    "m_SortingOrder": 0,
+    "m_SortAtRoot": false
+  }
+}

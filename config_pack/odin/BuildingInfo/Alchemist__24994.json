@@ -1,0 +1,31 @@
+{
+  "m_Name": "Alchemist",
+  "_meta": {
+    "path_id": 24994,
+    "file": "sharedassets1.assets",
+    "assembly": "Assembly-CSharp",
+    "namespace": "",
+    "class": "BuildingInfo",
+    "odin_bytes": 142,
+    "odin_consumed": 142
+  },
+  "odin": {
+    "InnerGrid": {
+      "$type": "System.Boolean[,], mscorlib",
+      "$id": 0,
+      "$items": [
+        [
+          {
+            "ranks": "3|2"
+          },
+          true,
+          false,
+          true,
+          true,
+          true,
+          false
+        ]
+      ]
+    }
+  }
+}

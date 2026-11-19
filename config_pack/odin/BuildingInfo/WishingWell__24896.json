@@ -1,0 +1,26 @@
+{
+  "m_Name": "WishingWell",
+  "_meta": {
+    "path_id": 24896,
+    "file": "sharedassets1.assets",
+    "assembly": "Assembly-CSharp",
+    "namespace": "",
+    "class": "BuildingInfo",
+    "odin_bytes": 132,
+    "odin_consumed": 132
+  },
+  "odin": {
+    "InnerGrid": {
+      "$type": "System.Boolean[,], mscorlib",
+      "$id": 0,
+      "$items": [
+        [
+          {
+            "ranks": "1|1"
+          },
+          true
+        ]
+      ]
+    }
+  }
+}

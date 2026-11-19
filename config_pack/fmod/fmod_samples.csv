@@ -1,0 +1,17 @@
+﻿bank,offset,samples,name,bank_size
+DLC.bank,30208,41,�,488736
+Level_Alleys.bank,78944,109,�,8876352
+Level_Castle.bank,72480,104,�,9057440
+Level_Clouds.bank,40576,62,�,8868352
+Level_Desert.bank,94112,141,4,10130304
+Level_Fiery.bank,76768,119,�,11923904
+Level_Graveyard.bank,123936,144,@,9625216
+Level_Savanna.bank,83616,136, ,10474208
+Level_Sewers.bank,97216,166,�,10348800
+Level_Shroom.bank,64800,117,�,11420896
+Level_Snowy.bank,118144,147,L,10826816
+Level_Spire.bank,52384,65,,9405600
+Level_Void.bank,65760,84,P,14635840
+Master.bank,1078912,1790,�,15623488
+Master_DLC.bank,50432,69,,4542912
+Music.bank,13760,11,",",8627584

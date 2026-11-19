@@ -1,0 +1,749 @@
+{
+  "m_Name": "Armageddon",
+  "_meta": {
+    "path_id": 25420,
+    "file": "sharedassets1.assets",
+    "assembly": "Assembly-CSharp",
+    "namespace": "",
+    "class": "HeroInfo",
+    "odin_bytes": 7710,
+    "odin_consumed": 7710
+  },
+  "odin": {
+    "MergeComponents": {
+      "$type": "UpgradeInfo[][], Assembly-CSharp",
+      "$id": 0,
+      "$items": [
+        [
+          {
+            "$type": "UpgradeInfo[], Assembly-CSharp",
+            "$id": 1,
+            "$items": [
+              [
+                {
+                  "_ref_idx": 0,
+                  "_name": "Inferno",
+                  "_file": "sharedassets1.assets",
+                  "_pid": 25439
+                },
+                {
+                  "_ref_idx": 1,
+                  "_name": "Storm",
+                  "_file": "sharedassets1.assets",
+                  "_pid": 25490
+                }
+              ]
+            ]
+          }
+        ]
+      ]
+    },
+    "Properties": {
+      "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+      "$id": 2,
+      "comparer": {
+        "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+        "$id": 3,
+        "$items": [
+          []
+        ]
+      },
+      "$items": [
+        [
+          {
+            "$k": 9,
+            "$v": 48,
+            "$k_name": "kBonusDamageMin"
+          },
+          {
+            "$k": 35,
+            "$v": 92,
+            "$k_name": "kBonusDamageMax"
+          },
+          {
+            "$k": 3,
+            "$v": 5,
+            "$k_name": "kBurnLength"
+          },
+          {
+            "$k": 2,
+            "$v": 6,
+            "$k_name": "kMinBurnDamage"
+          },
+          {
+            "$k": 11,
+            "$v": 10,
+            "$k_name": "kMaxBurnDamage"
+          },
+          {
+            "$k": 125,
+            "$v": 5,
+            "$k_name": "kMaxBurnStacks"
+          },
+          {
+            "$k": 160,
+            "$v": 5,
+            "$k_name": "kArmageddonLen"
+          },
+          {
+            "$k": 158,
+            "$v": 30,
+            "$k_name": "kMinArmageddonDamage"
+          },
+          {
+            "$k": 159,
+            "$v": 50,
+            "$k_name": "kMaxArmageddonDamage"
+          },
+          {
+            "$k": 22,
+            "$v": 3,
+            "$k_name": "kRange"
+          }
+        ]
+      ]
+    },
+    "PropertiesByLvl": {
+      "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]][], mscorlib",
+      "$id": 4,
+      "$items": [
+        [
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 5,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 6,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 9,
+                  "$v": 48,
+                  "$k_name": "kBonusDamageMin"
+                },
+                {
+                  "$k": 35,
+                  "$v": 92,
+                  "$k_name": "kBonusDamageMax"
+                },
+                {
+                  "$k": 3,
+                  "$v": 5,
+                  "$k_name": "kBurnLength"
+                },
+                {
+                  "$k": 2,
+                  "$v": 6,
+                  "$k_name": "kMinBurnDamage"
+                },
+                {
+                  "$k": 11,
+                  "$v": 10,
+                  "$k_name": "kMaxBurnDamage"
+                },
+                {
+                  "$k": 125,
+                  "$v": 5,
+                  "$k_name": "kMaxBurnStacks"
+                },
+                {
+                  "$k": 160,
+                  "$v": 5,
+                  "$k_name": "kArmageddonLen"
+                },
+                {
+                  "$k": 158,
+                  "$v": 30,
+                  "$k_name": "kMinArmageddonDamage"
+                },
+                {
+                  "$k": 159,
+                  "$v": 50,
+                  "$k_name": "kMaxArmageddonDamage"
+                },
+                {
+                  "$k": 22,
+                  "$v": 3,
+                  "$k_name": "kRange"
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 7,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 6,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 9,
+                  "$v": 48,
+                  "$k_name": "kBonusDamageMin"
+                },
+                {
+                  "$k": 35,
+                  "$v": 92,
+                  "$k_name": "kBonusDamageMax"
+                },
+                {
+                  "$k": 3,
+                  "$v": 5,
+                  "$k_name": "kBurnLength"
+                },
+                {
+                  "$k": 2,
+                  "$v": 6,
+                  "$k_name": "kMinBurnDamage"
+                },
+                {
+                  "$k": 11,
+                  "$v": 10,
+                  "$k_name": "kMaxBurnDamage"
+                },
+                {
+                  "$k": 125,
+                  "$v": 5,
+                  "$k_name": "kMaxBurnStacks"
+                },
+                {
+                  "$k": 160,
+                  "$v": 5,
+                  "$k_name": "kArmageddonLen"
+                },
+                {
+                  "$k": 158,
+                  "$v": 40,
+                  "$k_name": "kMinArmageddonDamage"
+                },
+                {
+                  "$k": 159,
+                  "$v": 60,
+                  "$k_name": "kMaxArmageddonDamage"
+                },
+                {
+                  "$k": 22,
+                  "$v": 3,
+                  "$k_name": "kRange"
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 8,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 6,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 9,
+                  "$v": 48,
+                  "$k_name": "kBonusDamageMin"
+                },
+                {
+                  "$k": 35,
+                  "$v": 92,
+                  "$k_name": "kBonusDamageMax"
+                },
+                {
+                  "$k": 3,
+                  "$v": 5,
+                  "$k_name": "kBurnLength"
+                },
+                {
+                  "$k": 2,
+                  "$v": 6,
+                  "$k_name": "kMinBurnDamage"
+                },
+                {
+                  "$k": 11,
+                  "$v": 10,
+                  "$k_name": "kMaxBurnDamage"
+                },
+                {
+                  "$k": 125,
+                  "$v": 5,
+                  "$k_name": "kMaxBurnStacks"
+                },
+                {
+                  "$k": 160,
+                  "$v": 5,
+                  "$k_name": "kArmageddonLen"
+                },
+                {
+                  "$k": 158,
+                  "$v": 50,
+                  "$k_name": "kMinArmageddonDamage"
+                },
+                {
+                  "$k": 159,
+                  "$v": 70,
+                  "$k_name": "kMaxArmageddonDamage"
+                },
+                {
+                  "$k": 22,
+                  "$v": 3,
+                  "$k_name": "kRange"
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 9,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 6,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 9,
+                  "$v": 48,
+                  "$k_name": "kBonusDamageMin"
+                },
+                {
+                  "$k": 35,
+                  "$v": 92,
+                  "$k_name": "kBonusDamageMax"
+                },
+                {
+                  "$k": 3,
+                  "$v": 5,
+                  "$k_name": "kBurnLength"
+                },
+                {
+                  "$k": 2,
+                  "$v": 6,
+                  "$k_name": "kMinBurnDamage"
+                },
+                {
+                  "$k": 11,
+                  "$v": 10,
+                  "$k_name": "kMaxBurnDamage"
+                },
+                {
+                  "$k": 125,
+                  "$v": 5,
+                  "$k_name": "kMaxBurnStacks"
+                },
+                {
+                  "$k": 160,
+                  "$v": 5,
+                  "$k_name": "kArmageddonLen"
+                },
+                {
+                  "$k": 158,
+                  "$v": 60,
+                  "$k_name": "kMinArmageddonDamage"
+                },
+                {
+                  "$k": 159,
+                  "$v": 80,
+                  "$k_name": "kMaxArmageddonDamage"
+                },
+                {
+                  "$k": 22,
+                  "$v": 3,
+                  "$k_name": "kRange"
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+            "$id": 10,
+            "comparer": {
+              "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+              "$id": 6,
+              "$items": [
+                []
+              ]
+            },
+            "$items": [
+              [
+                {
+                  "$k": 9,
+                  "$v": 48,
+                  "$k_name": "kBonusDamageMin"
+                },
+                {
+                  "$k": 35,
+                  "$v": 92,
+                  "$k_name": "kBonusDamageMax"
+                },
+                {
+                  "$k": 3,
+                  "$v": 5,
+                  "$k_name": "kBurnLength"
+                },
+                {
+                  "$k": 2,
+                  "$v": 6,
+                  "$k_name": "kMinBurnDamage"
+                },
+                {
+                  "$k": 11,
+                  "$v": 10,
+                  "$k_name": "kMaxBurnDamage"
+                },
+                {
+                  "$k": 125,
+                  "$v": 5,
+                  "$k_name": "kMaxBurnStacks"
+                },
+                {
+                  "$k": 160,
+                  "$v": 5,
+                  "$k_name": "kArmageddonLen"
+                },
+                {
+                  "$k": 158,
+                  "$v": 70,
+                  "$k_name": "kMinArmageddonDamage"
+                },
+                {
+                  "$k": 159,
+                  "$v": 90,
+                  "$k_name": "kMaxArmageddonDamage"
+                },
+                {
+                  "$k": 22,
+                  "$v": 3,
+                  "$k_name": "kRange"
+                }
+              ]
+            ]
+          }
+        ]
+      ]
+    },
+    "Tiers": {
+      "$type": "UpgradeTier[], Assembly-CSharp",
+      "$id": 11,
+      "$items": [
+        [
+          {
+            "$type": "UpgradeTier, Assembly-CSharp",
+            "$id": 12,
+            "NewProperties": {
+              "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[UpgradeChange, Assembly-CSharp]], mscorlib",
+              "$id": 13,
+              "comparer": {
+                "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+                "$id": 14,
+                "$items": [
+                  []
+                ]
+              },
+              "$items": [
+                [
+                  {
+                    "$k": 158,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 10,
+                      "Type": 0
+                    },
+                    "$k_name": "kMinArmageddonDamage"
+                  },
+                  {
+                    "$k": 159,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 10,
+                      "Type": 0
+                    },
+                    "$k_name": "kMaxArmageddonDamage"
+                  }
+                ]
+              ]
+            }
+          },
+          {
+            "$type": "UpgradeTier, Assembly-CSharp",
+            "$id": 15,
+            "NewProperties": {
+              "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[UpgradeChange, Assembly-CSharp]], mscorlib",
+              "$id": 16,
+              "comparer": {
+                "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+                "$id": 14,
+                "$items": [
+                  []
+                ]
+              },
+              "$items": [
+                [
+                  {
+                    "$k": 158,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 10,
+                      "Type": 0
+                    },
+                    "$k_name": "kMinArmageddonDamage"
+                  },
+                  {
+                    "$k": 159,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 10,
+                      "Type": 0
+                    },
+                    "$k_name": "kMaxArmageddonDamage"
+                  }
+                ]
+              ]
+            }
+          },
+          {
+            "$type": "UpgradeTier, Assembly-CSharp",
+            "$id": 17,
+            "NewProperties": {
+              "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[UpgradeChange, Assembly-CSharp]], mscorlib",
+              "$id": 18,
+              "comparer": {
+                "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+                "$id": 14,
+                "$items": [
+                  []
+                ]
+              },
+              "$items": [
+                [
+                  {
+                    "$k": 158,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 10,
+                      "Type": 0
+                    },
+                    "$k_name": "kMinArmageddonDamage"
+                  },
+                  {
+                    "$k": 159,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 10,
+                      "Type": 0
+                    },
+                    "$k_name": "kMaxArmageddonDamage"
+                  }
+                ]
+              ]
+            }
+          },
+          {
+            "$type": "UpgradeTier, Assembly-CSharp",
+            "$id": 19,
+            "NewProperties": {
+              "$type": "System.Collections.Generic.Dictionary`2[[PropertyType, Assembly-CSharp],[UpgradeChange, Assembly-CSharp]], mscorlib",
+              "$id": 20,
+              "comparer": {
+                "$type": "System.Collections.Generic.EnumEqualityComparer`1[[PropertyType, Assembly-CSharp]], mscorlib",
+                "$id": 14,
+                "$items": [
+                  []
+                ]
+              },
+              "$items": [
+                [
+                  {
+                    "$k": 158,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 10,
+                      "Type": 0
+                    },
+                    "$k_name": "kMinArmageddonDamage"
+                  },
+                  {
+                    "$k": 159,
+                    "$v": {
+                      "$type": "UpgradeChange, Assembly-CSharp",
+                      "Value": 10,
+                      "Type": 0
+                    },
+                    "$k_name": "kMaxArmageddonDamage"
+                  }
+                ]
+              ]
+            }
+          }
+        ]
+      ]
+    },
+    "DefaultMatColors": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[HDRColor, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]][], mscorlib",
+      "$id": 21,
+      "$items": [
+        [
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[HDRColor, Assembly-CSharp]], mscorlib",
+            "$id": 22,
+            "comparer": {
+              "$type": "System.Collections.Generic.GenericEqualityComparer`1[[System.String, mscorlib]], mscorlib",
+              "$id": 23
+            },
+            "$items": [
+              []
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[HDRColor, Assembly-CSharp]], mscorlib",
+            "$id": 24,
+            "comparer": {
+              "$type": "System.Collections.Generic.GenericEqualityComparer`1[[System.String, mscorlib]], mscorlib",
+              "$id": 23
+            },
+            "$items": [
+              [
+                {
+                  "$k": "_Color2",
+                  "$v": {
+                    "$type": "HDRColor, Assembly-CSharp",
+                    "BaseColor": {
+                      "$type": "UnityEngine.Color, UnityEngine.CoreModule",
+                      "$items": [
+                        0.42352941632270813,
+                        0.42352941632270813,
+                        0.42352941632270813,
+                        0.0
+                      ]
+                    },
+                    "Intensity": 0.0
+                  }
+                },
+                {
+                  "$k": "_Color3",
+                  "$v": {
+                    "$type": "HDRColor, Assembly-CSharp",
+                    "BaseColor": {
+                      "$type": "UnityEngine.Color, UnityEngine.CoreModule",
+                      "$items": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ]
+                    },
+                    "Intensity": 0.0
+                  }
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[HDRColor, Assembly-CSharp]], mscorlib",
+            "$id": 25,
+            "comparer": {
+              "$type": "System.Collections.Generic.GenericEqualityComparer`1[[System.String, mscorlib]], mscorlib",
+              "$id": 23
+            },
+            "$items": [
+              []
+            ]
+          }
+        ]
+      ]
+    },
+    "DefaultMatTextures": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[UnityEngine.Texture2D, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]][], mscorlib",
+      "$id": 26,
+      "$items": [
+        [
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[UnityEngine.Texture2D, UnityEngine.CoreModule]], mscorlib",
+            "$id": 27,
+            "comparer": {
+              "$type": "System.Collections.Generic.GenericEqualityComparer`1[[System.String, mscorlib]], mscorlib",
+              "$id": 23
+            },
+            "$items": [
+              [
+                {
+                  "$k": "_TextureSample0",
+                  "$v": {
+                    "_ref_idx": 2,
+                    "_name": "IronColorRamp 1",
+                    "_file": "sharedassets1.assets",
+                    "_pid": 1016
+                  }
+                }
+              ]
+            ]
+          },
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[UnityEngine.Texture2D, UnityEngine.CoreModule]], mscorlib",
+            "$id": 28,
+            "comparer": {
+              "$type": "System.Collections.Generic.GenericEqualityComparer`1[[System.String, mscorlib]], mscorlib",
+              "$id": 23
+            },
+            "$items": [
+              [
+                {
+                  "$k": "_TextureSample0",
+                  "$v": {
+                    "_ref_idx": 3,
+                    "_name": "ArmageddonRamp",
+                    "_file": "sharedassets1.assets",
+                    "_pid": 1073
+                  }
+                }
+              ]
+            ]
+          }
+        ]
+      ]
+    },
+    "DefaultTrailTextures": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[UnityEngine.Texture2D, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]][], mscorlib",
+      "$id": 29,
+      "$items": [
+        [
+          {
+            "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[UnityEngine.Texture2D, UnityEngine.CoreModule]], mscorlib",
+            "$id": 30,
+            "comparer": {
+              "$type": "System.Collections.Generic.GenericEqualityComparer`1[[System.String, mscorlib]], mscorlib",
+              "$id": 23
+            },
+            "$items": [
+              [
+                {
+                  "$k": "_Texture0",
+                  "$v": {
+                    "_ref_idx": 4,
+                    "_name": "ArmageddonSmokeRamp",
+                    "_file": "sharedassets1.assets",
+                    "_pid": 664
+                  }
+                }
+              ]
+            ]
+          }
+        ]
+      ]
+    }
+  }
+}

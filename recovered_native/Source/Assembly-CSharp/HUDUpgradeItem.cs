@@ -1,0 +1,567 @@
+﻿// =====================================================================================
+// BALL x PIT (Unity 6000.0.62f1, Windows x64 IL2CPP) —— 反编译伪代码
+// 程序集: Assembly-CSharp    本文件类型: HUDUpgradeItem
+//
+// 说明:
+//  * 类型/字段/方法签名、字段偏移来自 global-metadata.dat (v31)。本构建无 il2cpp.usym 源码行号表。
+//  * 方法体由 Ghidra 11.0.3 反编译 GameAssembly.dll 机器码得到（伪 C，非原始 C# 源码）。
+//  * 字符串常量、结构字段、虚方法槽、静态构造/元数据初始化样板已整理；未整理原样见 Raw-C/。
+// =====================================================================================
+
+// Namespace: 
+public class HUDUpgradeItem : MonoBehaviour // TypeDefIndex: 1063
+{
+	// Fields
+	public CanvasGroup CvsGrp; // 0x20
+	public CoolButton Btn; // 0x28
+	public Image ImgBacking; // 0x30
+	public RectTransform Xfm; // 0x38
+	public Image ImgIcon; // 0x40
+	public TextMeshProUGUI TxtLvl; // 0x48
+	public int Idx; // 0x50
+	public bool IsHero; // 0x54
+	public Image ImgReadyMeter; // 0x58
+	public Sprite SprBackingNormal; // 0x60
+	public Sprite SprBackingCurBall; // 0x68
+	private CoroutineHandle _updateAnim; // 0x70
+
+	// Methods
+
+	// RVA: 0x52D930 Offset: 0x52CD30 VA: 0x18052D930
+	private void Awake()
+	{
+		// Ghidra: void HUDUpgradeItem__Awake(HUDUpgradeItem_o *this, MethodInfo *method)
+		ulonglong *puVar1;
+		ulonglong uVar2;
+		ulonglong uVar3;
+		CoolButton_o *pCVar4;
+		code *pcVar5;
+		System_Action_o *pSVar6;
+		DelegateUtl_NoArgsEvent_o *pDVar7;
+		DelegateUtl_NoArgsEvent_o *pDVar8;
+		DelegateUtl_NoArgsEvent_o *pDVar9;
+		DelegateUtl_NoArgsEvent_o *pDVar10;
+		uint uVar11;
+
+		if (DAT_1834426c1 == '\0') {
+			FUN_1802b54c0(&Method_HUDUpgradeItem_OnHoverExit__);
+			FUN_1802b54c0(&Method_HUDUpgradeItem_OnHover__);
+			FUN_1802b54c0(&DelegateUtl_NoArgsEvent_TypeInfo);
+			DAT_1834426c1 = '\x01';
+		}
+		pCVar4 = this->Btn;
+		if (pCVar4 != (CoolButton_o *)0x0) {
+			pDVar8 = pCVar4->OnHover;
+			pSVar6 = (System_Action_o *)thunk_FUN_1802f0450(DelegateUtl_NoArgsEvent_TypeInfo);
+			System_Action___ctor__ICF34(pSVar6,(Il2CppObject *)this,(intptr_t)Method_HUDUpgradeItem_OnHover__);
+			pDVar7 = (DelegateUtl_NoArgsEvent_o *)System_Delegate__Combine((System_Delegate_o *)pDVar8,(System_Delegate_o *)pSVar6);
+			pDVar10 = (DelegateUtl_NoArgsEvent_o *)0x0;
+			pDVar8 = pDVar10;
+			if (pDVar7 == (DelegateUtl_NoArgsEvent_o *)0x0) {
+				pCVar4->OnHover = (DelegateUtl_NoArgsEvent_o *)0x0;
+			}
+			else {
+				pDVar9 = pDVar10;
+				if (pDVar7->klass == DelegateUtl_NoArgsEvent_TypeInfo) {
+					pDVar9 = pDVar7;
+				}
+				if (pDVar9 == (DelegateUtl_NoArgsEvent_o *)0x0) {
+					FUN_1802b4830(pDVar7);
+					pcVar5 = (code *)swi(3);
+					(*pcVar5)();
+					return;
+				}
+				pCVar4->OnHover = pDVar9;
+				if (pDVar7->klass == DelegateUtl_NoArgsEvent_TypeInfo) {
+					pDVar8 = pDVar7;
+				}
+				if (pDVar8 == (DelegateUtl_NoArgsEvent_o *)0x0) {
+					FUN_1802b4830(pDVar7,DelegateUtl_NoArgsEvent_TypeInfo);
+					pcVar5 = (code *)swi(3);
+					(*pcVar5)();
+					return;
+				}
+			}
+			thunk_FUN_180331db0(&pCVar4->OnHover,pDVar8);
+			pCVar4 = this->Btn;
+			if (pCVar4 != (CoolButton_o *)0x0) {
+				pDVar8 = pCVar4->OnHoverExit;
+				pSVar6 = (System_Action_o *)thunk_FUN_1802f0450(DelegateUtl_NoArgsEvent_TypeInfo);
+				System_Action___ctor__ICF34(pSVar6,(Il2CppObject *)this,(intptr_t)Method_HUDUpgradeItem_OnHoverExit__);
+				pDVar8 = (DelegateUtl_NoArgsEvent_o *)System_Delegate__Combine((System_Delegate_o *)pDVar8,(System_Delegate_o *)pSVar6);
+				if (pDVar8 == (DelegateUtl_NoArgsEvent_o *)0x0) {
+					pCVar4->OnHoverExit = (DelegateUtl_NoArgsEvent_o *)0x0;
+				}
+				else {
+					pDVar7 = pDVar10;
+					if (pDVar8->klass == DelegateUtl_NoArgsEvent_TypeInfo) {
+						pDVar7 = pDVar8;
+					}
+					if (pDVar7 == (DelegateUtl_NoArgsEvent_o *)0x0) {
+						FUN_1802b4830(pDVar8);
+						pcVar5 = (code *)swi(3);
+						(*pcVar5)();
+						return;
+					}
+					pCVar4->OnHoverExit = pDVar7;
+					if (pDVar8->klass == DelegateUtl_NoArgsEvent_TypeInfo) {
+						pDVar10 = pDVar8;
+					}
+					if (pDVar10 == (DelegateUtl_NoArgsEvent_o *)0x0) {
+						FUN_1802b4830(pDVar8);
+						pcVar5 = (code *)swi(3);
+						(*pcVar5)();
+						return;
+					}
+				}
+				if (_DAT_183459b48 != 0) {
+					uVar11 = (uint)((ulonglong)&pCVar4->OnHoverExit >> 0xc);
+					puVar1 = (ulonglong *)((ulonglong)((uVar11 & 0x1fffff) >> 6) * 8 + 0x1834a2320);
+					do {
+						uVar3 = *puVar1;
+						LOCK();
+						uVar2 = *puVar1;
+						if (uVar3 == uVar2) {
+							*puVar1 = uVar3 | 1L << (uVar11 & 0x3f);
+						}
+						UNLOCK();
+					} while (uVar3 != uVar2);
+				}
+				return;
+			}
+		}
+		FUN_1802b5710();
+		pcVar5 = (code *)swi(3);
+		(*pcVar5)();
+		return;
+	}
+
+	// RVA: 0x52DB00 Offset: 0x52CF00 VA: 0x18052DB00
+	private float GetDefaultSize()
+	{
+		// Ghidra: float HUDUpgradeItem__GetDefaultSize(HUDUpgradeItem_o *this, MethodInfo *method)
+		return 50.0;
+	}
+
+	// RVA: 0x52E340 Offset: 0x52D740 VA: 0x18052E340
+	private void SetCanUpgrade(bool canUpgrade)
+	{
+		// Ghidra: void HUDUpgradeItem__SetCanUpgrade(HUDUpgradeItem_o *this, bool canUpgrade, MethodInfo *method)
+		TMPro_TextMeshProUGUI_o *pTVar1;
+		ColorMgr_o *__this_00;
+		code *pcVar2;
+		UnityEngine_Color_o *pUVar3;
+		int32_t c;
+		UnityEngine_Color_o UStack_18;
+
+		if (DAT_1834426c2 == '\0') {
+			FUN_1802b54c0(&ColorMgr_TypeInfo);
+			DAT_1834426c2 = '\x01';
+		}
+		pTVar1 = this->TxtLvl;
+		__this_00 = ColorMgr_TypeInfo->static_fields->I;
+		if (canUpgrade) {
+			if (__this_00 == (ColorMgr_o *)0x0) goto LAB_18052e3de;
+			c = 0;
+		}
+		else {
+			if (__this_00 == (ColorMgr_o *)0x0) goto LAB_18052e3de;
+			c = 4;
+		}
+		pUVar3 = ColorMgr__GetColor(&UStack_18,__this_00,c);
+		if (pTVar1 != (TMPro_TextMeshProUGUI_o *)0x0) {
+			UStack_18.r = pUVar3->r;
+			UStack_18.g = pUVar3->g;
+			UStack_18.b = pUVar3->b;
+			UStack_18.a = pUVar3->a;
+			pTVar1->set_color(&UStack_18) /*virtual slot 23*/;
+			return;
+		}
+	LAB_18052e3de:
+		FUN_1802b5710();
+		pcVar2 = (code *)swi(3);
+		(*pcVar2)();
+		return;
+	}
+
+	// RVA: 0x52DCE0 Offset: 0x52D0E0 VA: 0x18052DCE0
+	private void InitInternal()
+	{
+		// Ghidra: void HUDUpgradeItem__InitInternal(HUDUpgradeItem_o *this, MethodInfo *method)
+		UnityEngine_UI_Image_o *__this_00;
+		code *pcVar1;
+		UnityEngine_Transform_o *__this_01;
+		UnityEngine_Vector3_o UStack_18;
+
+		__this_01 = UnityEngine_Component__get_transform((UnityEngine_Component_o *)this);
+		if (__this_01 != (UnityEngine_Transform_o *)0x0) {
+			UStack_18.z = 0.0;
+			UStack_18.x = 0.0;
+			UStack_18.y = 0.0;
+			UnityEngine_Transform__set_localPosition(__this_01,&UStack_18);
+			__this_00 = this->ImgBacking;
+			if (__this_00 != (UnityEngine_UI_Image_o *)0x0) {
+				UnityEngine_Behaviour__set_enabled((UnityEngine_Behaviour_o *)__this_00,false);
+				return;
+			}
+		}
+		FUN_1802b5710();
+		pcVar1 = (code *)swi(3);
+		(*pcVar1)();
+		return;
+	}
+
+	// RVA: 0x52DD40 Offset: 0x52D140 VA: 0x18052DD40
+	public void Init(int idx, HeroInst h)
+	{
+		// Ghidra: void HUDUpgradeItem__Init(HUDUpgradeItem_o *this, int32_t idx, HeroInst_o *h, MethodInfo *method)
+		UnityEngine_UI_Image_o *pUVar1;
+		TMPro_TextMeshProUGUI_o *pTVar2;
+		BallMgr_o *__this_00;
+		code *pcVar3;
+		bool canUpgrade;
+		UnityEngine_Transform_o *pUVar4;
+		UnityEngine_GameObject_o *__this_01;
+		UnityEngine_RectTransform_o *pUVar5;
+		System_Action_o *__this_02;
+		int aiStack_48 [4];
+		UnityEngine_Vector3_o aUStack_38 [4];
+
+		if (DAT_1834426c3 == '\0') {
+			FUN_1802b54c0(&System_Action_TypeInfo);
+			FUN_1802b54c0(&Method_HUDUpgradeItem_MyUpdate__);
+			DAT_1834426c3 = '\x01';
+		}
+		pUVar4 = UnityEngine_Component__get_transform((UnityEngine_Component_o *)this);
+		if (pUVar4 != (UnityEngine_Transform_o *)0x0) {
+			aUStack_38[0].z = 0.0;
+			aUStack_38[0].x = 0.0;
+			aUStack_38[0].y = 0.0;
+			UnityEngine_Transform__set_localPosition(pUVar4,aUStack_38);
+			pUVar1 = this->ImgBacking;
+			if (pUVar1 != (UnityEngine_UI_Image_o *)0x0) {
+				UnityEngine_Behaviour__set_enabled((UnityEngine_Behaviour_o *)pUVar1,false);
+				pUVar1 = this->ImgIcon;
+				this->Idx = idx;
+				this->IsHero = true;
+				if (pUVar1 != (UnityEngine_UI_Image_o *)0x0) {
+					__this_01 = UnityEngine_Component__get_gameObject((UnityEngine_Component_o *)pUVar1);
+					if (__this_01 != (UnityEngine_GameObject_o *)0x0) {
+						UnityEngine_GameObject__SetActive(__this_01,true);
+						if (h != (HeroInst_o *)0x0) {
+							h->ApplyIcon(this->ImgIcon) /*virtual slot 13*/;
+							pTVar2 = this->TxtLvl;
+							aiStack_48[0] = h->super.Lvl + 1;
+							System_Int32__ToString((int32_t)aiStack_48);
+							if (pTVar2 != (TMPro_TextMeshProUGUI_o *)0x0) {
+								(*(pTVar2->klass->vtable)._66_set_text.methodPtr)(pTVar2);
+								pUVar4 = UnityEngine_Component__get_transform((UnityEngine_Component_o *)this);
+								if (pUVar4 != (UnityEngine_Transform_o *)0x0) {
+									UnityEngine_Transform__SetAsLastSibling(pUVar4);
+									pUVar5 = this->Xfm;
+									if (pUVar5 != (UnityEngine_RectTransform_o *)0x0) {
+										UnityEngine_RectTransform__set_sizeDelta(pUVar5,(UnityEngine_Vector2_o)0x42480000);
+										pUVar1 = this->ImgIcon;
+										if (pUVar1 != (UnityEngine_UI_Image_o *)0x0) {
+											pUVar5 = UnityEngine_UI_Graphic__get_rectTransform((UnityEngine_UI_Graphic_o *)pUVar1);
+											if (pUVar5 != (UnityEngine_RectTransform_o *)0x0) {
+												UnityEngine_RectTransform__set_sizeDelta(pUVar5,(UnityEngine_Vector2_o)0x4248000042480000);
+												canUpgrade = (bool)h->CanUpgrade() /*virtual slot 11*/;
+												HUDUpgradeItem__SetCanUpgrade(this,canUpgrade);
+												if (DAT_1834426c8 == '\0') {
+													FUN_1802b54c0(&BallMgr_TypeInfo);
+													DAT_1834426c8 = '\x01';
+												}
+												if (this->IsHero != false) {
+													__this_00 = BallMgr_TypeInfo->static_fields->I;
+													if (__this_00 == (BallMgr_o *)0x0) goto LAB_18052dfb2;
+													BallMgr__GetCurBallIdx(__this_00);
+												}
+												pUVar1 = this->ImgReadyMeter;
+												if (pUVar1 != (UnityEngine_UI_Image_o *)0x0) {
+													UnityEngine_UI_Image__set_fillAmount(pUVar1,0.0);
+													__this_02 = (System_Action_o *)thunk_FUN_1802f0450(System_Action_TypeInfo);
+													System_Action___ctor__ICF34(__this_02,(Il2CppObject *)this,(intptr_t)Method_HUDUpgradeItem_MyUpdate__);
+													MECUtl__RunEmulateUpdate(__this_02,(UnityEngine_MonoBehaviour_o *)this,&this->_updateAnim,0);
+													return;
+												}
+											}
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	LAB_18052dfb2:
+		FUN_1802b5710();
+		pcVar3 = (code *)swi(3);
+		(*pcVar3)();
+		return;
+	}
+
+	// RVA: 0x37CA50 Offset: 0x37BE50 VA: 0x18037CA50
+	private void MyUpdate()
+	{
+		// Ghidra: void Mathk__Log__ICF1633(Il2CppObject *msg, MethodInfo *method)
+		// 注意: 这段机器码被 6230 个方法共用（ICF 合并），函数名/参数可能来自其中另一个方法
+		return;
+	}
+
+	// RVA: 0x52DFC0 Offset: 0x52D3C0 VA: 0x18052DFC0
+	public void Init(int idx, PassiveInst p)
+	{
+		// Ghidra: void HUDUpgradeItem__Init(HUDUpgradeItem_o *this, int32_t idx, PassiveInst_o *p, MethodInfo *method)
+		MEC_CoroutineHandle_o handle;
+		UnityEngine_UI_Image_o *pUVar1;
+		TMPro_TextMeshProUGUI_o *pTVar2;
+		UnityEngine_CanvasGroup_o *__this_00;
+		code *pcVar3;
+		bool canUpgrade;
+		UnityEngine_Transform_o *pUVar4;
+		UnityEngine_GameObject_o *__this_01;
+		UnityEngine_RectTransform_o *pUVar5;
+		int aiStack_38 [4];
+		UnityEngine_Vector3_o aUStack_28 [2];
+
+		if (DAT_1834426c4 == '\0') {
+			FUN_1802b54c0(&MEC_Timing_TypeInfo);
+			DAT_1834426c4 = '\x01';
+		}
+		pUVar4 = UnityEngine_Component__get_transform((UnityEngine_Component_o *)this);
+		if (pUVar4 != (UnityEngine_Transform_o *)0x0) {
+			aUStack_28[0].z = 0.0;
+			aUStack_28[0].x = 0.0;
+			aUStack_28[0].y = 0.0;
+			UnityEngine_Transform__set_localPosition(pUVar4,aUStack_28);
+			pUVar1 = this->ImgBacking;
+			if (pUVar1 != (UnityEngine_UI_Image_o *)0x0) {
+				UnityEngine_Behaviour__set_enabled((UnityEngine_Behaviour_o *)pUVar1,false);
+				pUVar1 = this->ImgIcon;
+				this->Idx = idx;
+				this->IsHero = false;
+				if (pUVar1 != (UnityEngine_UI_Image_o *)0x0) {
+					__this_01 = UnityEngine_Component__get_gameObject((UnityEngine_Component_o *)pUVar1);
+					if (__this_01 != (UnityEngine_GameObject_o *)0x0) {
+						UnityEngine_GameObject__SetActive(__this_01,true);
+						if (p != (PassiveInst_o *)0x0) {
+							p->ApplyIcon(this->ImgIcon) /*virtual slot 13*/;
+							pTVar2 = this->TxtLvl;
+							aiStack_38[0] = p->super.Lvl + 1;
+							System_Int32__ToString((int32_t)aiStack_38);
+							if (pTVar2 != (TMPro_TextMeshProUGUI_o *)0x0) {
+								(*(pTVar2->klass->vtable)._66_set_text.methodPtr)(pTVar2);
+								__this_00 = this->CvsGrp;
+								if (__this_00 != (UnityEngine_CanvasGroup_o *)0x0) {
+									UnityEngine_CanvasGroup__set_alpha(__this_00,1.0);
+									pUVar4 = UnityEngine_Component__get_transform((UnityEngine_Component_o *)this);
+									if (pUVar4 != (UnityEngine_Transform_o *)0x0) {
+										UnityEngine_Transform__SetAsLastSibling(pUVar4);
+										canUpgrade = (bool)p->CanUpgrade() /*virtual slot 11*/;
+										HUDUpgradeItem__SetCanUpgrade(this,canUpgrade);
+										pUVar5 = this->Xfm;
+										if (pUVar5 != (UnityEngine_RectTransform_o *)0x0) {
+											UnityEngine_RectTransform__set_sizeDelta(pUVar5,(UnityEngine_Vector2_o)0x42480000);
+											pUVar1 = this->ImgIcon;
+											if (pUVar1 != (UnityEngine_UI_Image_o *)0x0) {
+												pUVar5 = UnityEngine_UI_Graphic__get_rectTransform((UnityEngine_UI_Graphic_o *)pUVar1);
+												if (pUVar5 != (UnityEngine_RectTransform_o *)0x0) {
+													UnityEngine_RectTransform__set_sizeDelta(pUVar5,(UnityEngine_Vector2_o)0x41d8000041d80000);
+													pUVar1 = this->ImgReadyMeter;
+													if (pUVar1 != (UnityEngine_UI_Image_o *)0x0) {
+														UnityEngine_UI_Image__set_fillAmount(pUVar1,0.0);
+														handle._id = (MEC_CoroutineHandle_Fields)this->_updateAnim._id;
+														MEC_Timing__KillCoroutines(handle);
+														return;
+													}
+												}
+											}
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+		FUN_1802b5710();
+		pcVar3 = (code *)swi(3);
+		(*pcVar3)();
+		return;
+	}
+
+	// RVA: 0x52DB10 Offset: 0x52CF10 VA: 0x18052DB10
+	public void InitEmpty()
+	{
+		// Ghidra: void HUDUpgradeItem__InitEmpty(HUDUpgradeItem_o *this, MethodInfo *method)
+		MEC_CoroutineHandle_o handle;
+		UnityEngine_UI_Image_o *pUVar1;
+		TMPro_TextMeshProUGUI_o *pTVar2;
+		UnityEngine_RectTransform_o *__this_00;
+		ColorMgr_o *__this_01;
+		code *pcVar3;
+		UnityEngine_Transform_o *__this_02;
+		UnityEngine_GameObject_o *__this_03;
+		UnityEngine_Color_o *pUVar4;
+		UnityEngine_Color_o aUStack_28 [2];
+
+		if (DAT_1834426c5 == '\0') {
+			FUN_1802b54c0(&MEC_Timing_TypeInfo);
+			FUN_1802b54c0(&StringLiteral_2694/*""*/);
+			DAT_1834426c5 = '\x01';
+		}
+		__this_02 = UnityEngine_Component__get_transform((UnityEngine_Component_o *)this);
+		if (__this_02 != (UnityEngine_Transform_o *)0x0) {
+			aUStack_28[0].b = 0.0;
+			aUStack_28[0].r = 0.0;
+			aUStack_28[0].g = 0.0;
+			UnityEngine_Transform__set_localPosition(__this_02,(UnityEngine_Vector3_o *)aUStack_28);
+			pUVar1 = this->ImgBacking;
+			if (pUVar1 != (UnityEngine_UI_Image_o *)0x0) {
+				UnityEngine_Behaviour__set_enabled((UnityEngine_Behaviour_o *)pUVar1,false);
+				pTVar2 = this->TxtLvl;
+				this->Idx = -1;
+				if (pTVar2 != (TMPro_TextMeshProUGUI_o *)0x0) {
+					(*(pTVar2->klass->vtable)._66_set_text.methodPtr)();
+					pUVar1 = this->ImgIcon;
+					if (pUVar1 != (UnityEngine_UI_Image_o *)0x0) {
+						__this_03 = UnityEngine_Component__get_gameObject((UnityEngine_Component_o *)pUVar1);
+						if (__this_03 != (UnityEngine_GameObject_o *)0x0) {
+							UnityEngine_GameObject__SetActive(__this_03,false);
+							pUVar1 = this->ImgReadyMeter;
+							if (pUVar1 != (UnityEngine_UI_Image_o *)0x0) {
+								UnityEngine_UI_Image__set_fillAmount(pUVar1,0.0);
+								__this_00 = this->Xfm;
+								if (__this_00 != (UnityEngine_RectTransform_o *)0x0) {
+									UnityEngine_RectTransform__set_sizeDelta(__this_00,(UnityEngine_Vector2_o)0x42480000);
+									if (DAT_1834426c2 == '\0') {
+										FUN_1802b54c0(&ColorMgr_TypeInfo);
+										DAT_1834426c2 = '\x01';
+									}
+									pTVar2 = this->TxtLvl;
+									__this_01 = ColorMgr_TypeInfo->static_fields->I;
+									if (__this_01 != (ColorMgr_o *)0x0) {
+										pUVar4 = ColorMgr__GetColor(aUStack_28,__this_01,0);
+										if (pTVar2 != (TMPro_TextMeshProUGUI_o *)0x0) {
+											aUStack_28[0].r = pUVar4->r;
+											aUStack_28[0].g = pUVar4->g;
+											aUStack_28[0].b = pUVar4->b;
+											aUStack_28[0].a = pUVar4->a;
+											pTVar2->set_color(aUStack_28) /*virtual slot 23*/;
+											handle._id = (MEC_CoroutineHandle_Fields)this->_updateAnim._id;
+											MEC_Timing__KillCoroutines(handle);
+											return;
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+		FUN_1802b5710();
+		pcVar3 = (code *)swi(3);
+		(*pcVar3)();
+		return;
+	}
+
+	// RVA: 0x52E230 Offset: 0x52D630 VA: 0x18052E230
+	private void OnHover()
+	{
+		// Ghidra: void HUDUpgradeItem__OnHover(HUDUpgradeItem_o *this, MethodInfo *method)
+		UnityEngine_UI_Image_o *__this_00;
+		GameMgr_o *pGVar1;
+		GameHoverPopup_o *__this_01;
+		code *pcVar2;
+		bool bVar3;
+		UnityEngine_GameObject_o *__this_02;
+
+		if (DAT_1834426c6 == '\0') {
+			FUN_1802b54c0(&GameHoverPopup_TypeInfo);
+			FUN_1802b54c0(&GameMgr_TypeInfo);
+			DAT_1834426c6 = '\x01';
+		}
+		__this_00 = this->ImgIcon;
+		if ((__this_00 != (UnityEngine_UI_Image_o *)0x0) && (__this_02 = UnityEngine_Component__get_gameObject((UnityEngine_Component_o *)__this_00),__this_02 != (UnityEngine_GameObject_o *)0x0)) {
+			bVar3 = UnityEngine_GameObject__get_activeSelf(__this_02);
+			if (!bVar3) {
+				return;
+			}
+			pGVar1 = GameMgr_TypeInfo->static_fields->I;
+			if (pGVar1 != (GameMgr_o *)0x0) {
+				if (pGVar1->CurState != 4) {
+					return;
+				}
+				__this_01 = GameHoverPopup_TypeInfo->static_fields->I;
+				if (__this_01 != (GameHoverPopup_o *)0x0) {
+					GameHoverPopup__HoverHUDEquipment(__this_01,this);
+					return;
+				}
+			}
+		}
+		FUN_1802b5710();
+		pcVar2 = (code *)swi(3);
+		(*pcVar2)();
+		return;
+	}
+
+	// RVA: 0x52E1E0 Offset: 0x52D5E0 VA: 0x18052E1E0
+	private void OnHoverExit()
+	{
+		// Ghidra: void HUDUpgradeItem__OnHoverExit(HUDUpgradeItem_o *this, MethodInfo *method)
+		GameHoverPopup_o *__this_00;
+		code *pcVar1;
+
+		if (DAT_1834426c7 == '\0') {
+			FUN_1802b54c0(&GameHoverPopup_TypeInfo);
+			DAT_1834426c7 = '\x01';
+		}
+		__this_00 = GameHoverPopup_TypeInfo->static_fields->I;
+		if (__this_00 != (GameHoverPopup_o *)0x0) {
+			GameHoverPopup__HoverHUDEquipment(__this_00,(HUDUpgradeItem_o *)0x0);
+			return;
+		}
+		FUN_1802b5710();
+		pcVar1 = (code *)swi(3);
+		(*pcVar1)();
+		return;
+	}
+
+	// RVA: 0x52E2E0 Offset: 0x52D6E0 VA: 0x18052E2E0
+	public void RefreshBallState()
+	{
+		// Ghidra: void HUDUpgradeItem__RefreshBallState(HUDUpgradeItem_o *this, MethodInfo *method)
+		BallMgr_o *__this_00;
+		code *pcVar1;
+
+		if (DAT_1834426c8 == '\0') {
+			FUN_1802b54c0(&BallMgr_TypeInfo);
+			DAT_1834426c8 = '\x01';
+		}
+		if (this->IsHero != false) {
+			__this_00 = BallMgr_TypeInfo->static_fields->I;
+			if (__this_00 != (BallMgr_o *)0x0) {
+				BallMgr__GetCurBallIdx(__this_00);
+				return;
+			}
+			FUN_1802b5710();
+			pcVar1 = (code *)swi(3);
+			(*pcVar1)();
+			return;
+		}
+		return;
+	}
+
+	// RVA: 0x37FCF0 Offset: 0x37F0F0 VA: 0x18037FCF0
+	public void .ctor()
+	{
+		// Ghidra: void FXMgr___ctor__ICF313(FXMgr_o *this, MethodInfo *method)
+		// 注意: 这段机器码被 313 个方法共用（ICF 合并），函数名/参数可能来自其中另一个方法
+		UnityEngine_Behaviour___ctor__ICF3((UnityEngine_Behaviour_o *)this);
+		return;
+	}
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "path_id": 637,
+    "file": "resources.assets",
+    "class": "GlobalSerializationConfig",
+    "assembly": "Sirenix.Serialization.Config.dll",
+    "error": "Expected to read 92 bytes, but only read 88 bytes"
+  },
+  {
+    "path_id": 651,
+    "file": "resources.assets",
+    "class": "ThaiFontDoctor",
+    "assembly": "PhEngine.ThaiTextCare.Editor",
+    "error": "failed to dump nodes raw"
+  },
+  {
+    "path_id": 668,
+    "file": "resources.assets",
+    "class": "ShapesImportState",
+    "assembly": "ShapesEditor",
+    "error": "failed to dump nodes raw"
+  },
+  {
+    "path_id": 11000,
+    "file": "unity default resources",
+    "class": "GUISkin",
+    "assembly": "UnityEngine",
+    "error": "failed to dump nodes raw"
+  }
+]
