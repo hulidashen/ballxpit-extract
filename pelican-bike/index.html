@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>鹈鹕骑行</title>
+<style>
+  html, body {
+    margin: 0;
+    height: 100%;
+    background: #0e141c;
+    overflow: hidden;
+  }
+  svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .motion { animation: none !important; }
+  }
+  @keyframes drift {
+    from { transform: translateX(0); }
+    to { transform: translateX(-420px); }
+  }
+</style>
+</head>
+<body>
+<svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="t d">
+  <title id="t">鹈鹕骑自行车</title>
+  <desc id="d">一只白鹈鹕在黄昏的海边木栈道上骑自行车。巨喙与喉囊随踏频轻轻晃动，黑翼初级飞羽贴着车把保持平衡，脚蹼踩着脚踏。</desc>
+
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#141a32"/>
+      <stop offset="28%" stop-color="#3a3358"/>
+      <stop offset="52%" stop-color="#c45a42"/>
+      <stop offset="72%" stop-color="#e89a55"/>
+      <stop offset="88%" stop-color="#f3d08a"/>
+      <stop offset="100%" stop-color="#f6e2b8"/>
+    </linearGradient>
+    <radialGradient id="sunCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff6d2"/>
+      <stop offset="35%" stop-color="#ffe08a"/>
+      <stop offset="70%" stop-color="#ffb45a" stop-opacity=".85"/>
+      <stop offset="100%" stop-color="#ff8a3a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sunBloom" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffd080" stop-opacity=".55"/>
+      <stop offset="55%" stop-color="#e07040" stop-opacity=".18"/>
+      <stop offset="100%" stop-color="#e07040" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="seaFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c98a62"/>
+      <stop offset="18%" stop-color="#6a7d8c"/>
+      <stop offset="100%" stop-color="#1c3d52"/>
+    </linearGradient>
+    <linearGradient id="seaNear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a5368"/>
+      <stop offset="100%" stop-color="#102230"/>
+    </linearGradient>
+    <linearGradient id="waveLit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0d8b0" stop-opacity=".55"/>
+      <stop offset="100%" stop-color="#f0d8b0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="island" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4a3a48"/>
+      <stop offset="100%" stop-color="#2a2438"/>
+    </linearGradient>
+    <linearGradient id="plank" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8a5a32"/>
+      <stop offset="40%" stop-color="#6a4022"/>
+      <stop offset="100%" stop-color="#3e2414"/>
+    </linearGradient>
+    <linearGradient id="plankEdge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c49a62" stop-opacity=".35"/>
+      <stop offset="50%" stop-color="#c49a62" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#1a0c08" stop-opacity=".4"/>
+    </linearGradient>
+    <linearGradient id="piling" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0%" stop-color="#2a1810"/>
+      <stop offset="35%" stop-color="#6a4030"/>
+      <stop offset="70%" stop-color="#8a5a38"/>
+      <stop offset="100%" stop-color="#3a2218"/>
+    </linearGradient>
+    <linearGradient id="bodyW" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffcf4"/>
+      <stop offset="38%" stop-color="#efe6d4"/>
+      <stop offset="100%" stop-color="#c8b8a0"/>
+    </linearGradient>
+    <linearGradient id="bodyShade" x1=".2" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d8cbb6" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#9a8b78" stop-opacity=".55"/>
+      <stop offset="100%" stop-color="#6a5e52" stop-opacity=".8"/>
+    </linearGradient>
+    <linearGradient id="breast" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fffef8"/>
+      <stop offset="100%" stop-color="#e8dcc8"/>
+    </linearGradient>
+    <linearGradient id="backWash" x1="0" y1="0" x2=".8" y2="1">
+      <stop offset="0%" stop-color="#6e675c"/>
+      <stop offset="100%" stop-color="#3e3a36"/>
+    </linearGradient>
+    <linearGradient id="billUp" x1="0" y1="0" x2="1" y2=".4">
+      <stop offset="0%" stop-color="#f2c56a"/>
+      <stop offset="42%" stop-color="#e09038"/>
+      <stop offset="78%" stop-color="#c45a22"/>
+      <stop offset="100%" stop-color="#8a3418"/>
+    </linearGradient>
+    <linearGradient id="billLow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d88840"/>
+      <stop offset="100%" stop-color="#9a3a1c"/>
+    </linearGradient>
+    <linearGradient id="keel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f6e08a"/>
+      <stop offset="100%" stop-color="#c46a28"/>
+    </linearGradient>
+    <linearGradient id="pouchG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0b8b0"/>
+      <stop offset="35%" stop-color="#d07078"/>
+      <stop offset="78%" stop-color="#a04858"/>
+      <stop offset="100%" stop-color="#6e3040"/>
+    </linearGradient>
+    <radialGradient id="pouchLit" cx="38%" cy="28%" r="70%">
+      <stop offset="0%" stop-color="#ffd0c8" stop-opacity=".55"/>
+      <stop offset="100%" stop-color="#ffd0c8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0c878"/>
+      <stop offset="100%" stop-color="#c47a38"/>
+    </linearGradient>
+    <linearGradient id="footG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0a050"/>
+      <stop offset="100%" stop-color="#b04820"/>
+    </linearGradient>
+    <linearGradient id="primaries" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3a3a42"/>
+      <stop offset="40%" stop-color="#16161c"/>
+      <stop offset="100%" stop-color="#08080c"/>
+    </linearGradient>
+    <linearGradient id="coverts" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ece4d4"/>
+      <stop offset="100%" stop-color="#8a8074"/>
+    </linearGradient>
+    <linearGradient id="frameG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2a6a68"/>
+      <stop offset="45%" stop-color="#143c3c"/>
+      <stop offset="100%" stop-color="#0a1c1c"/>
+    </linearGradient>
+    <linearGradient id="frameHi" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d8f0e8" stop-opacity=".55"/>
+      <stop offset="40%" stop-color="#d8f0e8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0e0a0"/>
+      <stop offset="45%" stop-color="#c4a050"/>
+      <stop offset="100%" stop-color="#6a4818"/>
+    </linearGradient>
+    <linearGradient id="tire" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3a3a40"/>
+      <stop offset="50%" stop-color="#121214"/>
+      <stop offset="100%" stop-color="#2a2a30"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e8dcc0"/>
+      <stop offset="50%" stop-color="#8a8070"/>
+      <stop offset="100%" stop-color="#d8ccb0"/>
+    </linearGradient>
+    <linearGradient id="leather" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6a3a28"/>
+      <stop offset="100%" stop-color="#2a1410"/>
+    </linearGradient>
+    <linearGradient id="vignette" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#120818" stop-opacity=".28"/>
+      <stop offset="40%" stop-color="#120818" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#08040c" stop-opacity=".45"/>
+    </linearGradient>
+    <linearGradient id="fog" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f3d0a0" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#f3d0a0" stop-opacity=".35"/>
+    </linearGradient>
+    <linearGradient id="godray" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffd090" stop-opacity=".22"/>
+      <stop offset="100%" stop-color="#ffd090" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fishG" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c8d8d4"/>
+      <stop offset="50%" stop-color="#7aa0a0"/>
+      <stop offset="100%" stop-color="#3a5858"/>
+    </linearGradient>
+
+    <filter id="sunGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="18" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.1"/>
+    </filter>
+    <filter id="softer" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+    <filter id="shadowBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <filter id="grainF">
+      <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0"/>
+    </filter>
+    <filter id="waterN" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".008 .03" numOctaves="2" seed="2" result="t">
+        <animate attributeName="baseFrequency" dur="14s" repeatCount="indefinite"
+                 values=".008 .03;.011 .04;.008 .03"/>
+      </feTurbulence>
+      <feDisplacementMap in="SourceGraphic" in2="t" scale="14" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <clipPath id="seaClip">
+      <rect x="0" y="560" width="1920" height="520"/>
+    </clipPath>
+    <clipPath id="pouchClip">
+      <path d="M 18 8 C 48 58 118 78 198 42 C 168 92 88 108 22 48 Z"/>
+    </clipPath>
+    <pattern id="woodGrain" width="42" height="18" patternUnits="userSpaceOnUse">
+      <rect width="42" height="18" fill="url(#plank)"/>
+      <path d="M0 4 C 10 3 18 6 42 3" fill="none" stroke="#2a160c" stroke-width=".4" opacity=".35"/>
+      <path d="M0 11 C 14 13 24 9 42 12" fill="none" stroke="#c49a62" stroke-width=".35" opacity=".2"/>
+      <path d="M0 16 H42" stroke="#1a0c08" stroke-width=".6" opacity=".4"/>
+    </pattern>
+    <pattern id="sparkle" width="220" height="40" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="18" r=".8" fill="#fff6d8" opacity=".55"/>
+      <circle cx="67" cy="8" r=".5" fill="#fff6d8" opacity=".35"/>
+      <circle cx="118" cy="22" r="1" fill="#fff6d8" opacity=".45"/>
+      <circle cx="171" cy="11" r=".6" fill="#fff6d8" opacity=".3"/>
+      <circle cx="198" cy="28" r=".4" fill="#fff6d8" opacity=".4"/>
+    </pattern>
+  </defs>
+
+  <!-- SKY -->
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+  <ellipse cx="310" cy="250" rx="520" ry="220" fill="url(#sunBloom)"/>
+  <g filter="url(#sunGlow)">
+    <circle cx="292" cy="238" r="78" fill="url(#sunCore)"/>
+  </g>
+  <g opacity=".55">
+    <polygon points="292,238 180,-40 230,-40" fill="url(#godray)"/>
+    <polygon points="292,238 40,-20 90,-20" fill="url(#godray)" opacity=".7"/>
+    <polygon points="292,238 340,-50 390,-50" fill="url(#godray)" opacity=".5"/>
+    <polygon points="292,238 -40,80 10,40" fill="url(#godray)" opacity=".35"/>
+  </g>
+
+  <!-- far cloud bank -->
+  <g fill="#f4d2b0" opacity=".28">
+    <g class="motion" style="animation: drift 90s linear infinite">
+      <ellipse cx="620" cy="168" rx="180" ry="28"/>
+      <ellipse cx="700" cy="150" rx="90" ry="22"/>
+      <ellipse cx="540" cy="158" rx="70" ry="18"/>
+      <ellipse cx="1280" cy="130" rx="220" ry="26"/>
+      <ellipse cx="1400" cy="118" rx="80" ry="16"/>
+      <ellipse cx="1680" cy="175" rx="140" ry="20"/>
+    </g>
+  </g>
+
+  <!-- islands -->
+  <g fill="url(#island)">
+    <path d="M -40 560 C 80 548 140 530 220 536 C 280 520 310 548 380 552 C 420 540 460 556 520 560 L -40 560 Z"/>
+    <path d="M 1480 558 C 1540 540 1590 548 1660 536 C 1740 522 1810 546 1980 558 L 1480 558 Z"/>
+  </g>
+  <g transform="translate(1688, 470)" fill="#2a2438">
+    <rect x="-7" y="20" width="14" height="70" rx="1"/>
+    <path d="M 7 22 L 7 -8 L 52 18 L 7 28 Z"/>
+    <rect x="-11" y="86" width="22" height="8"/>
+  </g>
+
+  <!-- sea -->
+  <rect x="0" y="558" width="1920" height="522" fill="url(#seaFar)"/>
+  <g clip-path="url(#seaClip)" filter="url(#waterN)">
+    <rect x="0" y="558" width="1920" height="400" fill="url(#seaNear)" opacity=".85"/>
+    <g fill="none" stroke="#d8c4a0" stroke-width="1.4" opacity=".35">
+      <path d="M -200 620 C 80 608 240 636 520 618 C 820 598 980 640 1280 616 C 1560 598 1760 632 2100 618">
+        <animate attributeName="d" dur="7s" repeatCount="indefinite"
+          values="M -200 620 C 80 608 240 636 520 618 C 820 598 980 640 1280 616 C 1560 598 1760 632 2100 618;
+                  M -200 624 C 80 640 240 608 520 628 C 820 648 980 604 1280 626 C 1560 644 1760 608 2100 622;
+                  M -200 620 C 80 608 240 636 520 618 C 820 598 980 640 1280 616 C 1560 598 1760 632 2100 618"/>
+      </path>
+      <path d="M -160 670 C 120 656 300 688 600 666 C 900 646 1100 690 1400 664 C 1680 646 1880 684 2140 668" opacity=".7">
+        <animate attributeName="d" dur="9s" repeatCount="indefinite"
+          values="M -160 670 C 120 656 300 688 600 666 C 900 646 1100 690 1400 664 C 1680 646 1880 684 2140 668;
+                  M -160 678 C 120 698 300 652 600 676 C 900 698 1100 650 1400 678 C 1680 696 1880 654 2140 672;
+                  M -160 670 C 120 656 300 688 600 666 C 900 646 1100 690 1400 664 C 1680 646 1880 684 2140 668"/>
+      </path>
+    </g>
+    <rect x="0" y="600" width="1920" height="80" fill="url(#sparkle)" opacity=".4"/>
+  </g>
+  <rect x="0" y="530" width="1920" height="80" fill="url(#fog)"/>
+
+  <!-- mid clouds, warmer -->
+  <g fill="#f8dec0" opacity=".42">
+    <g class="motion" style="animation: drift 55s linear infinite">
+      <ellipse cx="240" cy="310" rx="120" ry="22"/>
+      <ellipse cx="310" cy="298" rx="60" ry="16"/>
+      <ellipse cx="180" cy="304" rx="50" ry="14"/>
+      <ellipse cx="980" cy="280" rx="160" ry="24"/>
+      <ellipse cx="1088" cy="268" rx="70" ry="16"/>
+      <ellipse cx="1540" cy="330" rx="110" ry="18"/>
+    </g>
+  </g>
+
+  <!-- gulls -->
+  <g fill="none" stroke="#2a2430" stroke-width="1.6" stroke-linecap="round" opacity=".55">
+    <g class="motion" style="animation: gull 18s linear infinite">
+      <path d="M0 0 q12 -9 22 1 q10 9 22 -1">
+        <animateTransform attributeName="transform" type="translate" from="200 360" to="2100 300" dur="18s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <path d="M0 0 q9 -7 16 1 q8 7 17 0">
+      <animateTransform attributeName="transform" type="translate" from="-40 400" to="1960 340" dur="22s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0 0 q8 -6 14 1 q7 6 15 -1">
+      <animateTransform attributeName="transform" type="translate" from="400 390" to="2200 420" dur="26s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- scrolling pier -->
+  <g>
+    <g class="motion">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-960 0" dur="6.4s" repeatCount="indefinite"/>
+      <g id="pierUnit">
+        <!-- pilings in water -->
+        <g>
+          <rect x="70" y="792" width="28" height="210" fill="url(#piling)"/>
+          <rect x="350" y="792" width="26" height="230" fill="url(#piling)"/>
+          <rect x="640" y="792" width="30" height="200" fill="url(#piling)"/>
+          <rect x="910" y="792" width="24" height="220" fill="url(#piling)"/>
+          <ellipse cx="84" cy="1008" rx="36" ry="8" fill="#0a1820" opacity=".35"/>
+          <ellipse cx="363" cy="1026" rx="34" ry="7" fill="#0a1820" opacity=".35"/>
+        </g>
+        <!-- deck -->
+        <rect x="0" y="768" width="960" height="86" fill="url(#woodGrain)"/>
+        <g opacity=".9">
+          <rect x="0" y="768" width="960" height="8" fill="url(#plankEdge)"/>
+          <path d="M0 786 H960 M0 804 H960 M0 822 H960 M0 840 H960" stroke="#2a160c" stroke-width="1.2" opacity=".45"/>
+        </g>
+        <!-- rail -->
+        <rect x="0" y="700" width="960" height="8" fill="#4a2c18"/>
+        <rect x="0" y="742" width="960" height="6" fill="#3a2010"/>
+        <g fill="url(#piling)">
+          <rect x="40" y="688" width="10" height="80"/>
+          <rect x="180" y="688" width="10" height="80"/>
+          <rect x="320" y="688" width="10" height="80"/>
+          <rect x="460" y="688" width="10" height="80"/>
+          <rect x="600" y="688" width="10" height="80"/>
+          <rect x="740" y="688" width="10" height="80"/>
+          <rect x="880" y="688" width="10" height="80"/>
+        </g>
+        <!-- rope -->
+        <path d="M 40 708 Q 110 728 180 708 T 320 708 T 460 708 T 600 708 T 740 708 T 880 708"
+              fill="none" stroke="#c4a070" stroke-width="2.2"/>
+        <!-- lamp -->
+        <g transform="translate(250, 560)">
+          <rect x="-4" y="40" width="8" height="148" fill="#2a2018"/>
+          <path d="M -16 40 L 16 40 L 12 18 L -12 18 Z" fill="#3a2a20"/>
+          <ellipse cx="0" cy="12" rx="11" ry="14" fill="#f6d080" opacity=".9"/>
+          <ellipse cx="0" cy="12" rx="28" ry="22" fill="#f6d080" opacity=".18"/>
+        </g>
+        <g transform="translate(730, 560)">
+          <rect x="-4" y="40" width="8" height="148" fill="#2a2018"/>
+          <path d="M -16 40 L 16 40 L 12 18 L -12 18 Z" fill="#3a2a20"/>
+          <ellipse cx="0" cy="12" rx="11" ry="14" fill="#f6d080" opacity=".85"/>
+        </g>
+        <!-- barnacle marks on pilings -->
+        <g fill="#c8b8a0" opacity=".25">
+          <circle cx="82" cy="880" r="3"/><circle cx="90" cy="900" r="2"/>
+          <circle cx="360" cy="910" r="2.5"/><circle cx="654" cy="870" r="3"/>
+        </g>
+      </g>
+      <use href="#pierUnit" x="960"/>
+      <use href="#pierUnit" x="1920"/>
+    </g>
+  </g>
+
+  <!-- rider shadow on deck -->
+  <g class="motion">
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 3; 0 0" dur="1.1s" repeatCount="indefinite"/>
+    <ellipse cx="880" cy="776" rx="210" ry="16" fill="#1a0c08" opacity=".38" filter="url(#shadowBlur)"/>
+  </g>
+
+  <!-- ================= RIDER ================= -->
+  <g class="motion">
+    <animateTransform attributeName="transform" type="translate"
+      values="0 0; 0 6; 0 0" dur="0.55s" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="rotate"
+        values="-0.7 880 640; 0.8 880 640; -0.7 880 640" dur="1.1s" repeatCount="indefinite"/>
+
+      <!-- REAR WHEEL -->
+      <g transform="translate(742, 700)">
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="1.15s" repeatCount="indefinite"/>
+          <circle r="92" fill="none" stroke="url(#tire)" stroke-width="16"/>
+          <circle r="82" fill="none" stroke="#1a1a1c" stroke-width="2"/>
+          <circle r="74" fill="none" stroke="url(#rim)" stroke-width="5"/>
+          <g stroke="#c8bca8" stroke-width="1.15" opacity=".85">
+            <path d="M0 -72 V72 M-72 0 H72"/>
+            <path d="M -51 -51 L 51 51 M -51 51 L 51 -51"/>
+            <path d="M -28 -66 L 28 66 M 28 -66 L -28 66"/>
+            <path d="M -66 -28 L 66 28 M -66 28 L 66 -28"/>
+            <path d="M -12 -71 L 12 71 M 12 -71 L -12 71"/>
+            <path d="M -71 -12 L 71 12 M -71 12 L 71 -12"/>
+          </g>
+          <circle r="14" fill="url(#brass)"/>
+          <circle r="7" fill="#2a2010"/>
+          <circle r="2.2" fill="#f0e0a8"/>
+        </g>
+        <circle r="92" fill="none" stroke="#fff" stroke-width="2" opacity=".08" transform="rotate(-20)"/>
+      </g>
+
+      <!-- FRONT WHEEL -->
+      <g transform="translate(1088, 700)">
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="1.15s" repeatCount="indefinite"/>
+          <circle r="92" fill="none" stroke="url(#tire)" stroke-width="16"/>
+          <circle r="82" fill="none" stroke="#1a1a1c" stroke-width="2"/>
+          <circle r="74" fill="none" stroke="url(#rim)" stroke-width="5"/>
+          <g stroke="#c8bca8" stroke-width="1.15" opacity=".85">
+            <path d="M0 -72 V72 M-72 0 H72"/>
+            <path d="M -51 -51 L 51 51 M -51 51 L 51 -51"/>
+            <path d="M -28 -66 L 28 66 M 28 -66 L -28 66"/>
+            <path d="M -66 -28 L 66 28 M -66 28 L 66 -28"/>
+            <path d="M -12 -71 L 12 71 M 12 -71 L -12 71"/>
+            <path d="M -71 -12 L 71 12 M -71 12 L 71 -12"/>
+          </g>
+          <circle r="14" fill="url(#brass)"/>
+          <circle r="7" fill="#2a2010"/>
+          <circle r="2.2" fill="#f0e0a8"/>
+        </g>
+      </g>
+
+      <!-- FRAME -->
+      <g fill="none" stroke="url(#frameG)" stroke-linecap="round" stroke-linejoin="round">
+        <!-- chainstay -->
+        <path d="M 742 700 L 910 698" stroke-width="8"/>
+        <!-- seatstay -->
+        <path d="M 742 700 L 838 548" stroke-width="7"/>
+        <!-- downtube -->
+        <path d="M 910 698 L 1048 560" stroke-width="11"/>
+        <!-- seattube -->
+        <path d="M 910 698 L 838 530" stroke-width="9"/>
+        <!-- toptube -->
+        <path d="M 846 548 L 1042 548" stroke-width="8"/>
+        <!-- headtube -->
+        <path d="M 1048 575 L 1036 518" stroke-width="10"/>
+        <!-- fork -->
+        <path d="M 1044 560 Q 1060 620 1088 700" stroke-width="8"/>
+        <!-- highlight traces -->
+        <path d="M 856 542 L 1034 542" stroke="url(#frameHi)" stroke-width="2.2"/>
+        <path d="M 918 690 L 1040 568" stroke="url(#frameHi)" stroke-width="2"/>
+      </g>
+      <!-- head badge -->
+      <ellipse cx="1042" cy="546" rx="8" ry="11" fill="url(#brass)"/>
+      <ellipse cx="1042" cy="546" rx="4" ry="6" fill="#143c3c"/>
+
+      <!-- saddle -->
+      <g transform="translate(830, 528)">
+        <path d="M -28 8 C -36 -6 -10 -16 8 -14 C 28 -12 44 -4 48 8 C 20 6 6 18 -10 16 C -22 16 -26 12 -28 8 Z" fill="url(#leather)"/>
+        <path d="M -8 8 L 6 8" stroke="#c4a070" stroke-width="1.2" opacity=".4"/>
+        <rect x="-4" y="8" width="7" height="18" rx="1" fill="#2a2018"/>
+      </g>
+
+      <!-- handlebar -->
+      <g fill="none" stroke="#1a1814" stroke-width="7" stroke-linecap="round">
+        <path d="M 1036 522 C 1060 500 1095 498 1124 516"/>
+        <path d="M 1036 522 C 1018 518 1006 528 1000 548"/>
+      </g>
+      <path d="M 1110 508 C 1130 504 1142 518 1136 536" fill="none" stroke="#2a2218" stroke-width="9" stroke-linecap="round"/>
+      <path d="M 1118 510 C 1134 508 1140 520 1134 532" fill="none" stroke="#4a3020" stroke-width="5" stroke-linecap="round"/>
+      <!-- bell -->
+      <g transform="translate(1058, 508)">
+        <circle r="7" fill="url(#brass)"/>
+        <circle r="3" fill="#6a4818"/>
+        <rect x="-1.5" y="-12" width="3" height="6" fill="url(#brass)"/>
+      </g>
+
+      <!-- chainring + chain -->
+      <g transform="translate(910, 698)">
+        <circle r="28" fill="none" stroke="url(#brass)" stroke-width="5"/>
+        <circle r="22" fill="none" stroke="#8a6a30" stroke-width="1"/>
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="1.1s" repeatCount="indefinite"/>
+          <path d="M0 -26 L 4 -8 L -4 -8 Z M0 26 L 4 8 L -4 8 Z M26 0 L 8 4 L 8 -4 Z M-26 0 L -8 4 L -8 -4 Z" fill="#c4a050"/>
+        </g>
+        <circle r="8" fill="#2a2010"/>
+      </g>
+      <path id="chainPath" d="M 742 688 C 780 676 860 676 910 684 C 930 688 930 708 910 712 C 860 720 780 720 742 712 C 728 708 728 692 742 688"
+            fill="none" stroke="#c8b070" stroke-width="2.6" stroke-dasharray="5 4" stroke-linejoin="round">
+        <animate attributeName="stroke-dashoffset" from="0" to="-18" dur=".45s" repeatCount="indefinite"/>
+      </path>
+      <!-- rear cog -->
+      <circle cx="742" cy="700" r="16" fill="none" stroke="url(#brass)" stroke-width="4"/>
+
+      <!-- FAR LEG (left, behind frame) -->
+      <g transform="translate(910, 698)">
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="180" to="540" dur="1.1s" repeatCount="indefinite"/>
+          <rect x="-4.5" y="0" width="9" height="46" rx="3" fill="#1a1814"/>
+          <g transform="translate(0, 48)">
+            <g>
+              <animateTransform attributeName="transform" type="rotate" from="-180" to="-540" dur="1.1s" repeatCount="indefinite"/>
+              <!-- far webbed foot -->
+              <g transform="translate(6, 6) rotate(12)" opacity=".85">
+                <path d="M -6 -4 C -8 10 4 22 18 16 C 10 8 8 0 10 -6 C 4 -8 -4 -8 -6 -4 Z" fill="url(#footG)"/>
+                <path d="M 2 -4 L 20 8 M 0 2 L 16 16 M -2 8 L 8 20" stroke="#8a3418" stroke-width="1.1" fill="none"/>
+              </g>
+              <rect x="-16" y="-4" width="28" height="8" rx="3" fill="#2a2218"/>
+            </g>
+          </g>
+        </g>
+      </g>
+      <!-- far thigh from hip to a cycling arc, painted as a static-ish drumstick covering the gap -->
+      <path d="M 820 560 C 800 600 820 650 888 680" fill="none" stroke="#d8c8b0" stroke-width="22" stroke-linecap="round" opacity=".55"/>
+      <path d="M 820 560 C 800 600 820 650 888 680" fill="none" stroke="#b0a090" stroke-width="16" stroke-linecap="round" opacity=".7"/>
+
+      <!-- ================= PELICAN ================= -->
+      <g transform="translate(640, 430)">
+        <!-- tail -->
+        <g transform="translate(8, 86)">
+          <g class="motion">
+            <animateTransform attributeName="transform" type="rotate"
+              values="4 0 0; -3 0 0; 4 0 0" dur="1.8s" repeatCount="indefinite"/>
+            <path d="M 0 0 C -20 8 -70 4 -118 22 C -90 8 -86 -6 -40 -10 C -18 -12 -4 -8 0 0 Z" fill="url(#bodyW)"/>
+            <path d="M -30 4 C -60 10 -90 14 -124 28 L -100 8 C -70 -2 -40 -4 -30 4 Z" fill="url(#primaries)"/>
+            <path d="M -24 -2 C -50 0 -80 2 -108 16 L -88 -4 C -60 -10 -36 -10 -24 -2 Z" fill="#1a1a20"/>
+            <path d="M -18 -8 C -44 -10 -72 -6 -96 8 L -78 -12 C -52 -16 -28 -14 -18 -8 Z" fill="#2a2a32"/>
+            <path d="M -10 -8 C -8 -18 6 -16 10 -6" fill="#efe6d4"/>
+          </g>
+        </g>
+
+        <!-- far wing, along the back -->
+        <g transform="translate(70, 70)">
+          <path d="M 0 20 C 20 -10 90 -28 170 -8 C 130 8 80 28 20 36 C 6 36 -6 30 0 20 Z" fill="url(#coverts)"/>
+          <g fill="url(#primaries)">
+            <path d="M 150 -6 C 188 2 214 22 228 48 L 186 22 C 168 8 154 0 150 -6 Z"/>
+            <path d="M 142 4 C 180 16 206 38 218 64 L 176 32 C 160 16 146 8 142 4 Z"/>
+            <path d="M 132 16 C 170 30 192 54 200 80 L 162 44 C 146 28 134 20 132 16 Z"/>
+            <path d="M 118 28 C 154 44 172 68 176 92 L 146 54 C 130 40 120 32 118 28 Z"/>
+          </g>
+          <path d="M 20 8 C 60 -4 110 -6 150 6" fill="none" stroke="#fff8e8" stroke-width="1.4" opacity=".35"/>
+        </g>
+
+        <!-- BODY -->
+        <g>
+          <path d="M 36 92
+                   C 20 70 18 42 48 22
+                   C 88 -8 170 -16 248 18
+                   C 278 34 286 62 268 88
+                   C 246 118 170 138 96 132
+                   C 58 128 40 114 36 92 Z" fill="url(#bodyW)"/>
+          <path d="M 36 92
+                   C 20 70 18 42 48 22
+                   C 88 -8 170 -16 248 18
+                   C 278 34 286 62 268 88
+                   C 246 118 170 138 96 132
+                   C 58 128 40 114 36 92 Z" fill="url(#bodyShade)"/>
+          <!-- back mantle -->
+          <path d="M 54 40 C 90 8 160 0 230 28 C 180 18 120 22 70 48 C 58 52 50 48 54 40 Z" fill="url(#backWash)" opacity=".55"/>
+          <!-- breast -->
+          <path d="M 210 48 C 248 58 262 86 246 108 C 220 96 186 78 170 58 C 184 48 198 46 210 48 Z" fill="url(#breast)"/>
+          <!-- scapular feathers -->
+          <g fill="none" stroke="#8a7e70" stroke-width="1.05" opacity=".45">
+            <path d="M 80 44 C 110 32 150 30 190 42"/>
+            <path d="M 74 58 C 114 46 158 46 198 58"/>
+            <path d="M 70 72 C 116 62 160 62 204 74"/>
+            <path d="M 86 86 C 128 78 168 80 206 90"/>
+          </g>
+          <!-- warm rim light from the sun, left edge -->
+          <path d="M 48 28 C 28 48 30 86 44 108" fill="none" stroke="#f6c07a" stroke-width="3.2" opacity=".45" stroke-linecap="round"/>
+          <!-- belly divide -->
+          <path d="M 90 118 C 140 128 200 118 240 96" fill="none" stroke="#fff" stroke-width="2" opacity=".15"/>
+        </g>
+
+        <!-- NEAR WING, gripping the bars -->
+        <g transform="translate(210, 58)">
+          <g>
+            <animateTransform attributeName="transform" type="rotate"
+              values="-6 40 20; 3 40 20; -6 40 20" dur="1.8s" repeatCount="indefinite"/>
+            <!-- arm / coverts -->
+            <path d="M 8 18 C 24 -8 70 -16 118 8 C 96 18 60 36 22 38 C 8 36 2 28 8 18 Z" fill="url(#coverts)"/>
+            <path d="M 20 10 C 48 0 86 2 112 16" fill="none" stroke="#fff8e8" stroke-width="1.3" opacity=".4"/>
+            <!-- alula -->
+            <path d="M 108 10 C 128 -4 138 2 134 16 C 124 14 114 14 108 10 Z" fill="#ece4d4"/>
+            <!-- primaries draped over handlebar -->
+            <g fill="url(#primaries)">
+              <path d="M 110 14 C 150 8 196 28 218 64 L 168 36 C 146 22 124 16 110 14 Z"/>
+              <path d="M 104 24 C 148 22 190 46 206 80 L 158 48 C 136 34 116 26 104 24 Z"/>
+              <path d="M 98 34 C 140 36 176 62 186 94 L 148 58 C 128 44 108 36 98 34 Z"/>
+              <path d="M 90 44 C 128 50 156 74 162 102 L 136 68 C 116 54 98 46 90 44 Z"/>
+              <path d="M 80 52 C 114 62 136 84 138 108 L 118 76 C 100 64 86 54 80 52 Z"/>
+            </g>
+            <!-- sheen on black feathers -->
+            <path d="M 120 22 C 160 28 190 50 200 72" fill="none" stroke="#6a88a8" stroke-width="1.4" opacity=".28"/>
+            <!-- wrist on bar -->
+            <ellipse cx="128" cy="18" rx="16" ry="11" fill="#e8dcc8"/>
+            <ellipse cx="132" cy="16" rx="7" ry="5" fill="#fff8ec" opacity=".5"/>
+          </g>
+        </g>
+
+        <!-- NECK + HEAD + BILL + POUCH -->
+        <g transform="translate(236, 36)">
+          <g>
+            <animateTransform attributeName="transform" type="rotate"
+              values="-3 10 40; 3.5 10 40; -3 10 40" dur="2.2s" repeatCount="indefinite"/>
+
+            <!-- neck S, two lobes -->
+            <path d="M -6 48
+                     C -18 22 -8 -8 22 -28
+                     C 44 -44 78 -48 96 -32
+                     C 108 -22 104 -8 88 -4
+                     C 64 -18 40 -12 28 8
+                     C 18 28 16 52 8 64
+                     C 0 70 -4 64 -6 48 Z" fill="url(#bodyW)"/>
+            <path d="M 4 16 C 0 -4 18 -22 42 -26" fill="none" stroke="#8a7e70" stroke-width="1.2" opacity=".35"/>
+            <path d="M 10 40 C 2 18 14 2 34 -6" fill="none" stroke="#fff" stroke-width="2.5" opacity=".18"/>
+            <!-- nape shadow -->
+            <path d="M -4 20 C -8 0 8 -20 32 -28 C 20 -16 8 2 4 22 Z" fill="#9a8e80" opacity=".35"/>
+
+            <!-- HEAD -->
+            <g transform="translate(88, -38)">
+              <g>
+                <animateTransform attributeName="transform" type="rotate"
+                  values="0 20 12; 2.4 20 12; 0 20 12" dur="2.2s" repeatCount="indefinite"/>
+
+                <!-- cranium -->
+                <ellipse cx="22" cy="6" rx="28" ry="22" fill="url(#bodyW)"/>
+                <ellipse cx="16" cy="0" rx="18" ry="14" fill="#fffef8"/>
+                <!-- bare facial skin -->
+                <path d="M 18 8 C 28 2 48 6 58 16 C 46 22 28 20 18 14 Z" fill="url(#skin)"/>
+                <path d="M 22 10 C 34 8 48 12 56 18" fill="none" stroke="#f0d090" stroke-width="1.2" opacity=".6"/>
+
+                <!-- EYE -->
+                <g transform="translate(36, 8)">
+                  <ellipse cx="0" cy="0" rx="7.2" ry="6.4" fill="#f4e8c8"/>
+                  <ellipse cx="0.6" cy="0.4" rx="4.2" ry="4" fill="#2a1c10"/>
+                  <ellipse cx="0.6" cy="0.4" rx="2.4" ry="2.3" fill="#0a0808"/>
+                  <circle cx="-1.6" cy="-1.8" r="1.6" fill="#fff"/>
+                  <circle cx="1.8" cy="1.2" r=".6" fill="#fff" opacity=".5"/>
+                  <!-- blink -->
+                  <path d="M -7.4 0 C -4 -7 4 -7 7.4 0 C 4 1 -4 1 -7.4 0 Z" fill="#d8c8b0">
+                    <animate attributeName="d" dur="4.6s" repeatCount="indefinite"
+                      values="M -7.4 0 C -4 -7 4 -7 7.4 0 C 4 1 -4 1 -7.4 0 Z;
+                              M -7.4 0 C -4 -7 4 -7 7.4 0 C 4 1 -4 1 -7.4 0 Z;
+                              M -7.4 0 C -4 -7 4 -7 7.4 0 C 4 1 -4 1 -7.4 0 Z;
+                              M -7.4 0 C -4 -0.6 4 -0.6 7.4 0 C 4 0.6 -4 0.6 -7.4 0 Z;
+                              M -7.4 0 C -4 -7 4 -7 7.4 0 C 4 1 -4 1 -7.4 0 Z"/>
+                  </path>
+                  <path d="M -6.5 -4.5 C -1 -8 5 -7 7 -3" fill="none" stroke="#c47a38" stroke-width="1.3" stroke-linecap="round"/>
+                </g>
+
+                <!-- POUCH hanging from lower mandible -->
+                <g transform="translate(48, 18)">
+                  <g>
+                    <animateTransform attributeName="transform" type="scale"
+                      values="1 1; 1 1.07; 1 1" dur="0.55s" repeatCount="indefinite"/>
+                    <path fill="url(#pouchG)">
+                      <animate attributeName="d" dur="0.55s" repeatCount="indefinite"
+                        values="M 6 2 C 40 58 120 78 206 28 C 170 96 70 112 8 42 Z;
+                                M 6 2 C 46 70 126 92 208 34 C 174 110 68 126 8 50 Z;
+                                M 6 2 C 40 58 120 78 206 28 C 170 96 70 112 8 42 Z"/>
+                    </path>
+                    <path fill="url(#pouchLit)">
+                      <animate attributeName="d" dur="0.55s" repeatCount="indefinite"
+                        values="M 6 2 C 40 58 120 78 206 28 C 170 96 70 112 8 42 Z;
+                                M 6 2 C 46 70 126 92 208 34 C 174 110 68 126 8 50 Z;
+                                M 6 2 C 40 58 120 78 206 28 C 170 96 70 112 8 42 Z"/>
+                    </path>
+                    <!-- wrinkles -->
+                    <g fill="none" stroke="#8a3040" stroke-width="1.15" opacity=".35" stroke-linecap="round">
+                      <path d="M 24 28 C 70 62 130 58 186 32"/>
+                      <path d="M 20 40 C 72 78 128 76 178 46"/>
+                      <path d="M 28 16 C 80 44 140 40 190 20"/>
+                    </g>
+                    <!-- fish peeking out -->
+                    <g transform="translate(86, 62)">
+                      <g>
+                        <animateTransform attributeName="transform" type="rotate"
+                          values="-8 0 0; 10 0 0; -8 0 0" dur="0.7s" repeatCount="indefinite"/>
+                        <ellipse cx="18" cy="0" rx="22" ry="8" fill="url(#fishG)"/>
+                        <path d="M -2 0 L -18 -10 L -14 0 L -18 10 Z" fill="#5a7878"/>
+                        <circle cx="30" cy="-1" r="1.5" fill="#102018"/>
+                        <path d="M 8 -6 C 16 -14 22 -6 18 0" fill="#8ab0a8" opacity=".4"/>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+
+                <!-- LOWER MANDIBLE -->
+                <path d="M 50 16 C 110 8 170 14 236 36 C 228 44 160 28 96 28 C 70 28 54 24 50 16 Z" fill="url(#billLow)"/>
+
+                <!-- UPPER MANDIBLE -->
+                <path d="M 46 8
+                         C 100 -18 170 -8 248 22
+                         C 258 26 256 38 244 36
+                         C 176 8 110 -4 52 18
+                         C 48 16 46 12 46 8 Z" fill="url(#billUp)"/>
+                <!-- culmen ridge -->
+                <path d="M 54 10 C 110 -10 176 0 240 26" fill="none" stroke="#ffe6a8" stroke-width="2.2" opacity=".45" stroke-linecap="round"/>
+                <!-- tomium -->
+                <path d="M 56 18 C 120 4 180 14 242 34" fill="none" stroke="#8a3418" stroke-width="1.3" opacity=".55"/>
+                <!-- breeding keel -->
+                <path d="M 78 2 C 96 -22 128 -18 138 2 C 118 0 98 2 78 2 Z" fill="url(#keel)"/>
+                <path d="M 90 -2 C 108 -16 124 -10 128 2" fill="none" stroke="#fff0c0" stroke-width="1.1" opacity=".5"/>
+                <!-- nail / hook -->
+                <path d="M 236 22 C 252 18 266 28 258 40 C 250 36 244 34 238 34 C 240 28 236 24 236 22 Z" fill="#6a2a18"/>
+                <path d="M 242 24 C 250 22 256 28 252 34" fill="none" stroke="#c47848" stroke-width="1.1"/>
+                <!-- nostril groove -->
+                <path d="M 62 12 C 78 6 86 10 84 16" fill="none" stroke="#8a4818" stroke-width="1.4" stroke-linecap="round"/>
+
+                <!-- tiny head feathers -->
+                <g fill="none" stroke="#d8c8b0" stroke-width=".8" opacity=".7">
+                  <path d="M 8 -8 C 4 -16 10 -18 14 -10"/>
+                  <path d="M 16 -12 C 14 -20 22 -20 24 -12"/>
+                  <path d="M 2 -2 C -4 -10 0 -14 8 -6"/>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+
+      <!-- NEAR LEG -->
+      <g transform="translate(910, 698)">
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="1.1s" repeatCount="indefinite"/>
+          <rect x="-5" y="0" width="10" height="48" rx="3" fill="#2a2218"/>
+          <g transform="translate(0, 50)">
+            <g>
+              <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="1.1s" repeatCount="indefinite"/>
+              <rect x="-18" y="-5" width="32" height="10" rx="4" fill="#1a1612"/>
+              <rect x="-16" y="-3" width="28" height="6" rx="2" fill="#3a3228"/>
+              <!-- near webbed foot -->
+              <g transform="translate(10, 8) rotate(8)">
+                <path d="M -8 -6 C -12 12 8 28 28 18 C 16 8 14 -2 16 -8 C 6 -12 -4 -12 -8 -6 Z" fill="url(#footG)"/>
+                <path d="M 0 -6 L 26 6 M -2 2 L 22 18 M -4 10 L 12 26" stroke="#8a3418" stroke-width="1.25" fill="none"/>
+                <path d="M -4 -2 C 4 8 16 10 26 6" fill="none" stroke="#f0c080" stroke-width="1.1" opacity=".45"/>
+                <!-- claws -->
+                <g fill="#6a2a18">
+                  <path d="M 26 6 L 34 8 L 26 10 Z"/>
+                  <path d="M 22 18 L 30 22 L 20 21 Z"/>
+                  <path d="M 12 26 L 18 32 L 10 28 Z"/>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <!-- near thigh, connecting hip to crank side -->
+      <g>
+        <path d="M 828 552 C 850 600 870 640 900 672" fill="none" stroke="#efe6d4" stroke-width="26" stroke-linecap="round"/>
+        <path d="M 828 552 C 850 600 870 640 900 672" fill="none" stroke="#c8b8a0" stroke-width="18" stroke-linecap="round"/>
+        <path d="M 834 558 C 852 600 868 636 892 664" fill="none" stroke="#fff8ec" stroke-width="4" opacity=".28" stroke-linecap="round"/>
+      </g>
+
+      <!-- dust from rear tire -->
+      <g fill="#d8c4a0" opacity=".35">
+        <circle r="3">
+          <animate attributeName="cx" values="650; 560" dur="0.7s" repeatCount="indefinite"/>
+          <animate attributeName="cy" values="770; 750" dur="0.7s" repeatCount="indefinite"/>
+          <animate attributeName="r" values="2; 6" dur="0.7s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values=".4; 0" dur="0.7s" repeatCount="indefinite"/>
+        </circle>
+        <circle r="2">
+          <animate attributeName="cx" values="660; 580" dur="0.9s" begin=".2s" repeatCount="indefinite"/>
+          <animate attributeName="cy" values="772; 758" dur="0.9s" begin=".2s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values=".35; 0" dur="0.9s" begin=".2s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+    </g>
+  </g>
+
+  <!-- foreground posts, closer parallax -->
+  <g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-960 0" dur="4.2s" repeatCount="indefinite"/>
+      <g id="fore">
+        <rect x="40" y="820" width="18" height="280" fill="#1a100c"/>
+        <rect x="430" y="860" width="14" height="240" fill="#24160e"/>
+        <rect x="780" y="840" width="22" height="260" fill="#1a100c"/>
+        <path d="M 20 980 C 80 940 140 1000 40 1080 H 20 Z" fill="#1c2a18" opacity=".8"/>
+        <path d="M 760 1000 C 820 940 900 1020 820 1080 H 760 Z" fill="#162214" opacity=".85"/>
+      </g>
+      <use href="#fore" x="960"/>
+      <use href="#fore" x="1920"/>
+    </g>
+  </g>
+
+  <!-- grain + vignette -->
+  <rect width="1920" height="1080" filter="url(#grainF)" opacity=".07" style="mix-blend-mode:overlay"/>
+  <rect width="1920" height="1080" fill="url(#vignette)"/>
+
+  <!-- caption -->
+  <g font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" fill="#f4e6c8">
+    <text x="64" y="86" font-size="38" letter-spacing="8">鹈鹕骑行</text>
+    <text x="66" y="112" font-size="13" letter-spacing="6" fill="#e8c090" opacity=".75">PELECANUS  ·  VELOCIPEDE</text>
+  </g>
+</svg>
+</body>
+</html>
